@@ -15,8 +15,8 @@ const EXPERIENCE = [
     role: 'Intern', org: 'PharmaACE Innovations', when: 'June 2026 – Present',
     points: [
       'Engineered an NPI matching pilot (Python, Streamlit, Snowpark, rapidfuzz) for a Fortune 500 pharma client; auto-accepted 94% (163 of 174) of a real test batch and sent 11 records for review or rejection.',
-      'Developed a News Monitor pilot (Python, FastAPI, React, Playwright) tracking 1,200+ pharma newsrooms on a 30-minute schedule with a no-LLM scan and a GPT-4o-mini source-validation judge.',
-      'Currently building a Forecast Reporting Agent (Python, FastAPI, LLMs) that converts natural-language questions into SQL with execution-based validation, LLM self-correction, and chart recommendations.'
+      'Built two brand-specific NL-to-SQL agents end to end, covering workflow design, domain-config prompts on live PostgreSQL/Redshift databases.',
+      'Designed and built Agent Builder (Python, FastAPI), now used by the team to generate NL-to-SQL agent prompts in under 40 minutes instead of weeks, at ~85% accuracy vs 87% for hand-written prompts.'
     ]
   }
 ]

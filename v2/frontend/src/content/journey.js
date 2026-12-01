@@ -18,8 +18,8 @@ export const JOURNEY = [
         org: 'PharmaACE Innovations',
         points: [
           'Engineered an NPI matching pilot (Python, Streamlit, Snowpark, rapidfuzz) for a Fortune 500 pharma client that auto-accepted 94% (163 of 174) of a real test batch and routed 11 records for review.',
-          'Developed a News Monitor pilot (Python, FastAPI, React, Playwright) tracking 1,200+ pharma newsrooms every 30 minutes, with a no-LLM scan and a GPT-4o-mini source-validation judge.',
-          'Building a Forecast Reporting Agent (Python, FastAPI, LLMs) that turns natural-language questions into SQL with execution-based validation, LLM self-correction and chart recommendations.'
+          'Built two brand-specific NL-to-SQL agents end to end, covering workflow design and domain-config prompts on live PostgreSQL/Redshift databases.',
+          'Designed and built Agent Builder (Python, FastAPI), now used by the team to generate NL-to-SQL agent prompts in under 40 minutes instead of weeks, at ~85% accuracy vs 87% for hand-written prompts.'
         ],
         logo: '/static/logos/pharmaace.svg',
         href: 'https://www.pharmaace.com/'

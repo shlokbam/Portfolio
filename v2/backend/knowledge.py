@@ -28,6 +28,8 @@ SITE_NOTES = """
 - Everything on the site is also published as data at /portfolio.json, and through an MCP server for AI assistants.
 """.strip()
 
+OSS_SHOWN = 6  # open-source repositories listed by name in the prompt (merged work, most stars first); the rest are counted
+
 # Where each fact lives on the site. The assistant names the ids it used (rule 8) and main.py turns
 # them into the "From:" links under each reply. Hrefs must match routes and element ids in the frontend.
 BASE_SECTIONS = {
@@ -166,9 +168,15 @@ def facts(data: dict) -> str:
     if oss and oss.get('repos'):
         out += ['', f"## Open source — pull requests to other projects: {oss['merged']} merged, {oss['inReview']} in review"
                 + (f", {oss['closed']} closed" if oss['closed'] else '') + f" ({oss['page']})"]
-        for r in oss['repos']:
+        # capped: the list grows with every pull request, and the prompt has a size budget (Groq free tier).
+        # The strongest go first (merged work, then most stars); the full list is on the page and in
+        # the MCP tool get_open_source.
+        best = sorted(oss['repos'], key=lambda r: (not any(p['state'] == 'merged' for p in r['prs']), -(r.get('stars') or 0)))
+        for r in best[:OSS_SHOWN]:
             st = [p['state'] for p in r['prs']]
             out += [f"- {r['name']} ({_k(r['stars'])} stars): " + ', '.join(f"{st.count(k)} {label}" for k, label in (('merged', 'merged'), ('open', 'in review'), ('closed', 'closed')) if st.count(k))]
+        if len(oss['repos']) > OSS_SHOWN:
+            out += [f"- …and {len(oss['repos']) - OSS_SHOWN} more projects (full list: {oss['page']})"]
     ser = data.get('series')
     if ser and ser.get('posts'):
         out += ['', f"## LinkedIn series \"{ser['name']}\" ({ser['tag']}): his short posts on common LLM misconceptions. {ser['page']}"]

@@ -163,7 +163,7 @@ export default function About() {
                 <div>
                   <h2 style={{ margin: "0", fontSize: "28px", letterSpacing: "-.02em", fontWeight: "700" }}>Build</h2>
                   <p style={{ margin: "12px 0 0", color: "var(--muted)", fontSize: "18px", lineHeight: "1.65" }}>
-                    At PharmaACE Innovations I build healthcare-data and agentic AI pipelines for pharma clients: provider matching, newsroom monitoring and a natural-language-to-SQL reporting agent. Outside work: 21 projects across agents, evals, full-stack apps and cloud, and three patents as co-inventor.
+                    At PharmaACE Innovations I build healthcare-data and agentic AI pipelines for pharma clients: provider matching, natural-language-to-SQL agents for two brands, and Agent Builder, which the team now uses to create those agents' prompts in under 40 minutes instead of weeks. Outside work: 21 projects across agents, evals, full-stack apps and cloud, and three patents as co-inventor.
                   </p>
                 </div>
               </div>
@@ -174,7 +174,7 @@ export default function About() {
                 <div className="fb-title">Agentic AI for pharma</div>
                 <div className="fb-lines">
                   <span><b>94%</b> NPI matching</span>
-                  <span><b>1,200+</b> news sources</span>
+                  <span><b>40 min</b> agent prompts, not weeks</span>
                 </div>
               </FlipTile>
               <FlipTile label="Studying" front={<>B.Tech IT,<br />VIT Pune</>}>
