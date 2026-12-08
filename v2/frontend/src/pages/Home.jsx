@@ -178,7 +178,7 @@ export default function Home() {
               </h2>
             </div>
             <A className="btn mono" href="/work" style={{ border: "1px solid var(--text)" }}>
-              All 21 projects{" "}
+              All 24 projects{" "}
               <svg className="arr" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" aria-hidden="true">
                 <path d="M5 12h14M13 6l6 6-6 6" />
               </svg>
@@ -205,7 +205,7 @@ export default function Home() {
               </div>
               <div className="disp" style={{ fontSize: "clamp(38px, 3.1vw, 52px)" }}>DailyDiff</div>
               <p style={{ margin: "14px 0 0", color: "var(--muted)", fontSize: "16px", lineHeight: "1.55" }}>
-                A live LangGraph pipeline over 7 sources that emails a fact-checked tech brief three times a week: 185 briefs across 42 editions so far.
+                A live LangGraph pipeline over 7 sources that emails a fact-checked tech brief three times a week: 282 briefs across 63 editions so far.
               </p>
               <div className="mono" style={{ marginTop: "22px", display: "flex", justifyContent: "space-between", color: "var(--muted)" }}>
                 <span>LangGraph · FastAPI · React</span>

@@ -28,7 +28,25 @@ SITE_NOTES = """
 - Everything on the site is also published as data at /portfolio.json, and through an MCP server for AI assistants.
 """.strip()
 
-OSS_SHOWN = 6  # open-source repositories listed by name in the prompt (merged work, most stars first); the rest are counted
+# Prompt budget (Groq free tier): the five flagships keep their full write-up; the other projects are cut to
+# their first sentences, about DETAILS_SHORT characters. The MCP server and /portfolio.json keep everything.
+FLAGSHIPS_FULL = 5
+DETAILS_SHORT = 150
+
+
+def _short(text: str) -> str:
+    """The first whole sentences of text that fit in DETAILS_SHORT characters (at least one sentence)."""
+    out = ''
+    for s in re.split(r'(?<=[.!?])\s+', text.strip()):
+        if out and len(out) + 1 + len(s) > DETAILS_SHORT:
+            break
+        out = (out + ' ' + s).strip()
+    if len(out) > DETAILS_SHORT:  # one very long first sentence: cut at a word
+        out = out[:DETAILS_SHORT].rsplit(' ', 1)[0].rstrip(',;:') + '…'
+    return out
+
+
+OSS_SHOWN = 5  # open-source repositories listed by name in the prompt (merged work, most stars first); the rest are counted
 
 # Where each fact lives on the site. The assistant names the ids it used (rule 8) and main.py turns
 # them into the "From:" links under each reply. Hrefs must match routes and element ids in the frontend.
@@ -111,9 +129,11 @@ def facts(data: dict) -> str:
             f"- Website: {data['site']} · Journal: {links['journal']}",
             f"- Contact form: {contact['form']}"]
     now = data.get('now') or {}
-    if now.get('items'):
+    # only the blocks not already stated above (work, what he is open to and location are in Snapshot)
+    fresh = [b for b in now.get('items') or [] if b['topic'] not in ('At work', 'Looking for', 'Life')]
+    if fresh:
         out.append(f"- Right now (the \"On my radar\" section on the home page, updated {now['updated']}, in his own words): "
-                   + ' '.join(f"{b['topic']}: {b['text']}" for b in now['items']))
+                   + ' '.join(f"{b['topic']}: {b['text']}" for b in fresh))
 
     out += ['', '## Coding profiles', f"- LeetCode: {links['leetcode']}", f"- CodeChef: {links['codechef']}", f"- GitHub: {links['github']}"]
 
@@ -134,10 +154,12 @@ def facts(data: dict) -> str:
     out += ['', '## Education', _roles(data['education'])]
 
     out += ['', f'## Projects ({len(projects)}, in the Work page order; the first five are the flagships)']
-    for p in projects:
+    for i, p in enumerate(projects):
         l = p['links']
         where = ', '.join(x for x in [f"live at {l['live']}" if l['live'] else '', f"code {l['code']}" if l['code'] else 'repository is not public', 'has a journal post' if l['blog'] else ''] if x)
         about = p['details'] or f"{p['summary']} Stack: {', '.join(p['tech'])}."
+        if i >= FLAGSHIPS_FULL and len(about) > DETAILS_SHORT:
+            about = _short(about)  # the tech is listed under Skills ("Also used in projects")
         out.append(f"{p['rank']}. {p['title']} — {p['badge']} ({where}). {about}")
     out.append(f"All code is on {links['github']}.")
 
@@ -162,8 +184,8 @@ def facts(data: dict) -> str:
 
     w = data['writing']
     topics = ', '.join(dict.fromkeys(x['topic'] for x in w))
-    out += ['', f"## Writing — {len(w)} journal entries ({topics}): {links['journal']}. Newest three:"]
-    out += [f"- \"{x['title']}\" ({x['date']})" for x in w[:3]]
+    out += ['', f"## Writing — {len(w)} journal entries ({topics}): {links['journal']}. Newest two:"]
+    out += [f"- \"{x['title']}\" ({x['date']})" for x in w[:2]]
     oss = data.get('openSource')
     if oss and oss.get('repos'):
         out += ['', f"## Open source — pull requests to other projects: {oss['merged']} merged, {oss['inReview']} in review"
@@ -179,9 +201,12 @@ def facts(data: dict) -> str:
             out += [f"- …and {len(oss['repos']) - OSS_SHOWN} more projects (full list: {oss['page']})"]
     ser = data.get('series')
     if ser and ser.get('posts'):
-        out += ['', f"## LinkedIn series \"{ser['name']}\" ({ser['tag']}): his short posts on common LLM misconceptions. {ser['page']}"]
+        out += ['', f"## LinkedIn series \"{ser['name']}\" ({ser['tag']}): his short posts on common AI misconceptions. {ser['page']}"]
         out += ['- Arcs: ' + '; '.join(f"{a['number']}. {a['name']} ({a['status']})" for a in ser['arcs'])]
-        out += [f"- Part {p['part']} ({p['date']}, {p['topic']}): \"{p['title']}\"" for p in ser['posts']]
+        # one line for all parts (prompt budget); titles and links are on the page and in the MCP tool get_writing
+        posts = sorted(ser['posts'], key=lambda p: p['part'])
+        out += ['- Parts: ' + ' · '.join(f"{p['part']} {p['topic']}" for p in posts)
+                + f" ({posts[0]['date']} to {posts[-1]['date']}). Latest: \"{posts[-1]['title']}\""]
 
     out += ['', SITE_NOTES]
     return '\n'.join(out)

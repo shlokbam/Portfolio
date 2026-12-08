@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-08",
   "site": "https://shlokbam.in",
   "profile": {
     "name": "Shlok Bam",
@@ -36,7 +36,7 @@
       ],
       [
         "Build",
-        "At PharmaACE Innovations he builds healthcare-data and agentic AI pipelines for pharma clients. Outside work: 21 projects across agents, evals, full-stack apps and cloud, and three patents as co-inventor."
+        "At PharmaACE Innovations he builds healthcare-data and agentic AI pipelines for pharma clients. Outside work: 24 projects across agents, evals, full-stack apps and cloud, and three patents as co-inventor."
       ]
     ],
     "stats": {
@@ -63,11 +63,11 @@
     }
   },
   "now": {
-    "updated": "October 2026",
+    "updated": "December 2026",
     "items": [
       {
         "topic": "Building",
-        "text": "Agentic systems. I've learnt how agents plan, use tools and hand work to each other; now it's time to implement that in real projects."
+        "text": "Agent skills: an open-source set, one tested skill at a time. The first, Prompt Upgrader, turns a rough prompt into a structured one with an honest token report."
       },
       {
         "topic": "At work",
@@ -75,7 +75,7 @@
       },
       {
         "topic": "Learning",
-        "text": "RAG, in depth, and LLM evals: how to retrieve the right context, and how to measure whether an answer is actually right. I write up what breaks along the way."
+        "text": "Agent skills and what makes them reliable: when an agent should load one, which parts to do with code instead of the model, and how to test a skill so it gives the same output every time."
       },
       {
         "topic": "Looking for",
@@ -99,11 +99,11 @@
         "ai",
         "web"
       ],
-      "summary": "Live LangGraph pipeline over 7 sources that emails a fact-checked brief 3× a week: 185 briefs, 42 editions.",
-      "details": "Autonomous multi-agent tech curation: a live LangGraph pipeline over 7 sources (including GitHub, Hacker News and Dev.to) that emails a fact-checked brief three times a week, 185 briefs across 42 editions so far. Cut LLM calls per run from up to 22 to 4 and added a fail-closed publish gate. Per-agent evals over 3 runs on 25 golden cases: the Skeptic rejected 6-7 of 7 noise items (3 of 7 before the fix), the Verifier caught 14-15 of 16 bad items, the Analyst matched 13-14 of 15 verdicts, and the Editor's 5 of 5 briefs passed structure checks. Stack: Python, LangGraph, LangChain, FastAPI, Mistral AI, Gemini, PostgreSQL (Neon), React, Vite, GitHub Actions, Brevo. Has a full case study on the site.",
+      "summary": "Live LangGraph pipeline over 7 sources that emails a fact-checked brief 3× a week: 282 briefs, 63 editions.",
+      "details": "Autonomous multi-agent tech curation: a live LangGraph pipeline over 7 sources (including GitHub, Hacker News and Dev.to) that emails a fact-checked brief three times a week, 282 briefs across 63 editions so far. Cut LLM calls per run from up to 22 to 4 and added a fail-closed publish gate. Per-agent evals over 3 runs on 25 golden cases: the Skeptic rejected 6-7 of 7 noise items (3 of 7 before the fix), the Verifier caught 14-15 of 16 bad items, the Analyst matched 13-14 of 15 verdicts, and the Editor's 5 of 5 briefs passed structure checks. Stack: Python, LangGraph, LangChain, FastAPI, Mistral AI, Gemini, PostgreSQL (Neon), React, Vite, GitHub Actions, Brevo. Has a full case study on the site.",
       "highlights": [
         "7 sources incl. GitHub, Hacker News, Dev.to",
-        "185 briefs across 42 editions",
+        "282 briefs across 63 editions",
         "LLM calls per run cut from 22 to 4",
         "Per-agent evals on 25 golden cases"
       ],
@@ -281,9 +281,69 @@
       }
     },
     {
+      "slug": "rag-evaluation-suite",
+      "title": "RAG Evaluation Suite",
+      "rank": 7,
+      "flagship": false,
+      "badge": "Evals",
+      "field": "Evals",
+      "categories": [
+        "ai"
+      ],
+      "summary": "A real RAG pipeline scored on 20 metrics with regression gates: 0.98 faithfulness and 0.95 retrieval precision at $0.00065 a query.",
+      "details": "Scores a real RAG pipeline (8 lecture transcripts, bge-m3 embeddings in Chroma, open-mistral-7b answers) on 20 tracked metrics, using 6 hand-built golden sets of 15 cases each plus a synthetic set: retrieval, faithfulness, correctness, toxicity, leakage and scope. Latest snapshot: 0.98 faithfulness, 0.95 contextual precision, 0.73 recall, 0.97 answer relevancy, 15/15 on toxicity and scope, 100% success over 20 runs, at $0.00065 per query. It is honest about the misses: contextual relevancy is 0.60 (below its 0.70 gate) and p95 latency is 11.4 s against a 3 s target. Two-stage retrieval (top 23 by bi-encoder, top 6 after a cross-encoder) lifted precision from about 0.82 to 0.90; a 7B judge needed a JSON repair step; every metric has a gate and compare.py reports regressions against the saved baseline.",
+      "highlights": [
+        "6 hand-built golden sets of 15 cases, plus a synthetic set",
+        "Over-retrieve 23 chunks, cross-encoder rerank to 6",
+        "compare.py flags any metric that drops below its baseline"
+      ],
+      "tech": [
+        "LangChain",
+        "DeepEval",
+        "ChromaDB",
+        "bge-m3",
+        "Mistral"
+      ],
+      "links": {
+        "page": "https://shlokbam.in/work#rag-evaluation-suite",
+        "live": "",
+        "code": "https://github.com/shlokbam/LLM-RAG-Evaluation",
+        "blog": ""
+      }
+    },
+    {
+      "slug": "agent-skills",
+      "title": "Agent Skills",
+      "rank": 8,
+      "flagship": false,
+      "badge": "New",
+      "field": "Agents",
+      "categories": [
+        "ai"
+      ],
+      "summary": "Open-source skills for AI agents: each asks about your setup, does the exact parts with code, and returns the same structured output every time.",
+      "details": "An open-source collection of agent skills in the open Agent Skills format: each skill is a folder (SKILL.md, intake, scripts, references, templates, evals) that loads itself when the task matches. Unlike a prompt, a skill asks about your setup first, does exact work (counting, scanning, parsing) with code instead of guessing, and gives the same structured output every time. The first is Prompt Upgrader, which turns a rough prompt into a structured one with a side-by-side comparison and an honest token report. New skills ship when they are tested, not on a schedule.",
+      "highlights": [
+        "Skill 01: Prompt Upgrader",
+        "Works in the Claude app, Claude Code and other Agent Skills agents",
+        "MIT licensed, one tested skill at a time"
+      ],
+      "tech": [
+        "Python",
+        "Agent Skills",
+        "Claude"
+      ],
+      "links": {
+        "page": "https://shlokbam.in/work#agent-skills",
+        "live": "",
+        "code": "https://github.com/shlokbam/skills",
+        "blog": ""
+      }
+    },
+    {
       "slug": "rag-pdf-hub",
       "title": "RAG PDF Hub",
-      "rank": 7,
+      "rank": 9,
       "flagship": false,
       "badge": "Live",
       "field": "Retrieval",
@@ -312,7 +372,7 @@
     {
       "slug": "genetic-seating-optimiser",
       "title": "Genetic Seating Optimiser",
-      "rank": 8,
+      "rank": 10,
       "flagship": false,
       "badge": "Live",
       "field": "Optimisation",
@@ -339,7 +399,7 @@
     {
       "slug": "predictive-maintenance",
       "title": "Predictive Maintenance",
-      "rank": 9,
+      "rank": 11,
       "flagship": false,
       "badge": "Live",
       "field": "ML",
@@ -367,7 +427,7 @@
     {
       "slug": "inventory-management",
       "title": "Inventory Management",
-      "rank": 10,
+      "rank": 12,
       "flagship": false,
       "badge": "Live",
       "field": "Full-stack",
@@ -397,7 +457,7 @@
     {
       "slug": "ai-data-analyst",
       "title": "AI Data Analyst",
-      "rank": 11,
+      "rank": 13,
       "flagship": false,
       "badge": "Build log",
       "field": "Analytics",
@@ -427,7 +487,7 @@
     {
       "slug": "ci-cd-for-flask",
       "title": "CI/CD for Flask",
-      "rank": 12,
+      "rank": 14,
       "flagship": false,
       "badge": "Build log",
       "field": "DevOps",
@@ -456,9 +516,40 @@
       }
     },
     {
+      "slug": "7-day-devops-lab",
+      "title": "7-Day DevOps Lab",
+      "rank": 15,
+      "flagship": false,
+      "badge": "Build log",
+      "field": "DevOps",
+      "categories": [
+        "devops",
+        "cloud"
+      ],
+      "summary": "From one EC2 instance to a custom VPC, remote state, per-environment workspaces and Vault secrets, plus an Ansible playbook.",
+      "details": "A day-by-day infrastructure lab: a t2.micro EC2 instance, then a reusable EC2 module, remote state in an S3 backend, a custom VPC (subnet, internet gateway, routes, security group) with SSH provisioners that deploy a Flask app, Terraform workspaces that size the instance per environment (dev t2.micro, stage t2.medium, prod t2.xlarge), and HashiCorp Vault with AppRole auth reading a KV secret at plan time. Plus an Ansible playbook that upgrades OpenSSH/OpenSSL and installs Docker only when it is missing.",
+      "highlights": [
+        "Custom VPC, subnet, routes and a deployed Flask app",
+        "S3 remote state and dev / stage / prod workspaces",
+        "Vault AppRole secrets read at plan time"
+      ],
+      "tech": [
+        "Terraform",
+        "Ansible",
+        "AWS",
+        "HashiCorp Vault"
+      ],
+      "links": {
+        "page": "https://shlokbam.in/work#7-day-devops-lab",
+        "live": "",
+        "code": "https://github.com/shlokbam/Devops-Terraform-Ansible-Lab",
+        "blog": "https://journal-murex-three.vercel.app/journal/my-7-day-devops-lab-terraform-ansible-hashicorp-vault"
+      }
+    },
+    {
       "slug": "autovault",
       "title": "AutoVault",
-      "rank": 13,
+      "rank": 16,
       "flagship": false,
       "badge": "Serverless",
       "field": "Serverless",
@@ -488,7 +579,7 @@
     {
       "slug": "smart-tkph-monitor",
       "title": "Smart TKPH Monitor",
-      "rank": 14,
+      "rank": 17,
       "flagship": false,
       "badge": "IoT · ML",
       "field": "IoT · ML",
@@ -516,7 +607,7 @@
     {
       "slug": "formmate-ai",
       "title": "FormMate AI",
-      "rank": 15,
+      "rank": 18,
       "flagship": false,
       "badge": "Extension",
       "field": "Extension",
@@ -545,7 +636,7 @@
     {
       "slug": "indovate",
       "title": "Indovate",
-      "rank": 16,
+      "rank": 19,
       "flagship": false,
       "badge": "Fintech",
       "field": "Fintech",
@@ -574,7 +665,7 @@
     {
       "slug": "poaching-detection",
       "title": "Poaching Detection",
-      "rank": 17,
+      "rank": 20,
       "flagship": false,
       "badge": "Vision",
       "field": "Vision",
@@ -601,7 +692,7 @@
     {
       "slug": "notesvault",
       "title": "NotesVault",
-      "rank": 18,
+      "rank": 21,
       "flagship": false,
       "badge": "Web",
       "field": "Web",
@@ -629,7 +720,7 @@
     {
       "slug": "library-management",
       "title": "Library Management",
-      "rank": 19,
+      "rank": 22,
       "flagship": false,
       "badge": "Web",
       "field": "Web",
@@ -657,7 +748,7 @@
     {
       "slug": "sharelist",
       "title": "Sharelist",
-      "rank": 20,
+      "rank": 23,
       "flagship": false,
       "badge": "Web",
       "field": "Web",
@@ -684,7 +775,7 @@
     {
       "slug": "event-ticketing",
       "title": "Event Ticketing",
-      "rank": 21,
+      "rank": 24,
       "flagship": false,
       "badge": "Web",
       "field": "Web",
@@ -1112,23 +1203,72 @@
   "series": {
     "name": "Not What You Think",
     "tag": "#NotWhatYouThink",
-    "about": "Short posts on what people get wrong about LLMs, what is actually going on, and what it broke in my own builds.",
+    "about": "Short posts on what people get wrong about AI, what is actually going on, and what it broke in my own builds.",
     "where": "LinkedIn",
     "follow": "https://www.linkedin.com/in/shlokbam/recent-activity/all/",
     "page": "https://shlokbam.in/writing#series",
     "arcs": [
       {
         "number": 1,
-        "name": "Inside the model",
-        "status": "Complete"
-      },
-      {
-        "number": 2,
-        "name": "Can you trust the output?",
-        "status": "Starts after Diwali"
+        "name": "What AI really does, versus what we assume",
+        "status": "Complete · 10 posts"
       }
     ],
     "posts": [
+      {
+        "part": 10,
+        "arc": 1,
+        "date": "2026-12-03",
+        "topic": "Genetic algorithms",
+        "title": "When a search stops improving, shake it up",
+        "summary": "A genetic algorithm seated 60 students with no training data. Most of the gain came in the first 50 generations: more variety beats running longer.",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534104133704966144/"
+      },
+      {
+        "part": 9,
+        "arc": 1,
+        "date": "2026-12-01",
+        "topic": "Testing the steps",
+        "title": "A clean final output can hide a broken step",
+        "summary": "An end-to-end test let 0 of 6 bad items through, because my Skeptic agent was rejecting good ones too. Per-agent tests showed which step was weak.",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533379602531061760/"
+      },
+      {
+        "part": 8,
+        "arc": 1,
+        "date": "2026-11-26",
+        "topic": "Test sets",
+        "title": "A test set is a list of ways your AI could fail",
+        "summary": "My Skeptic scored 64%; doing nothing would have scored 72%. Why DailyDiff’s 25 hand-picked cases, traps and a dumb baseline beat 1,000 random ones.",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7531567792978878464/"
+      },
+      {
+        "part": 7,
+        "arc": 1,
+        "date": "2026-11-24",
+        "topic": "LLM judges",
+        "title": "An AI judge is a model, not a referee",
+        "summary": "Shortening one prompt made my judge keep 4 of 7 items it should reject. Test a judge against answers you already know.",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7530842922150227968/"
+      },
+      {
+        "part": 6,
+        "arc": 1,
+        "date": "2026-11-19",
+        "topic": "Self-correction",
+        "title": "An AI can’t grade its own homework",
+        "summary": "Asking a model to double-check can turn right answers wrong. DailyDiff checks every claim against the source documentation instead.",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7529031158727340032/"
+      },
+      {
+        "part": 5,
+        "arc": 1,
+        "date": "2026-11-17",
+        "topic": "Explanations",
+        "title": "Judge an AI by what it decides, not how it explains",
+        "summary": "My Analyst agent made the wrong call and its explanation still scored 1.0. I grade decisions against my own answers.",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7528305968464654337/"
+      },
       {
         "part": 4,
         "arc": 1,
@@ -1174,16 +1314,72 @@
       "emmabostian/developer-portfolios",
       "punkpeye/awesome-remote-mcp-servers"
     ],
-    "updated": "2026-12-01T13:29:53.653Z",
-    "merged": 14,
-    "inReview": 18,
+    "updated": "2026-12-08T17:14:03.390Z",
+    "merged": 18,
+    "inReview": 16,
     "closed": 1,
     "repos": [
       {
+        "name": "dynamiq-ai/dynamiq",
+        "url": "https://github.com/dynamiq-ai/dynamiq",
+        "stars": 1072,
+        "description": "Dynamiq is an orchestration framework for agentic AI and LLM applications",
+        "prs": [
+          {
+            "title": "fix(splitters): accept a tab after the # marker in MarkdownHeaderSplitter",
+            "state": "merged",
+            "number": 1192,
+            "created": "2026-12-05T04:44:24Z",
+            "merged": "2026-12-07T12:08:46Z",
+            "closed": "2026-12-07T12:08:46Z",
+            "url": "https://github.com/dynamiq-ai/dynamiq/pull/1192",
+            "note": ""
+          },
+          {
+            "title": "fix(splitters): drop the closing # sequence from MarkdownHeaderSplitter header text",
+            "state": "merged",
+            "number": 1190,
+            "created": "2026-12-05T04:38:10Z",
+            "merged": "2026-12-07T15:37:30Z",
+            "closed": "2026-12-07T15:37:30Z",
+            "url": "https://github.com/dynamiq-ai/dynamiq/pull/1190",
+            "note": ""
+          },
+          {
+            "title": "fix(splitters): don't read headers from indented code in MarkdownHeaderSplitter",
+            "state": "merged",
+            "number": 1174,
+            "created": "2026-11-27T17:59:26Z",
+            "merged": "2026-12-03T11:13:57Z",
+            "closed": "2026-12-03T11:13:57Z",
+            "url": "https://github.com/dynamiq-ai/dynamiq/pull/1174",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "pixeltable/pixeltable",
+        "url": "https://github.com/pixeltable/pixeltable",
+        "stars": 1671,
+        "description": "The backend agents build with - Multimodal database, orchestration, and serving in one file",
+        "prs": [
+          {
+            "title": "Keep document_splitter token chunks from starting inside a multi-byte character",
+            "state": "merged",
+            "number": 2071,
+            "created": "2026-11-29T05:16:23Z",
+            "merged": "2026-12-03T22:05:35Z",
+            "closed": "2026-12-03T22:05:35Z",
+            "url": "https://github.com/pixeltable/pixeltable/pull/2071",
+            "note": ""
+          }
+        ]
+      },
+      {
         "name": "HKUDS/DeepTutor",
         "url": "https://github.com/HKUDS/DeepTutor",
-        "stars": 64783,
-        "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
+        "stars": 66439,
+        "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info; Product for everyone: https://deeptutor.studio/.",
         "prs": [
           {
             "title": "fix: keep a code fence inside a fenced JSON string value",
@@ -1200,8 +1396,8 @@
       {
         "name": "trustgraph-ai/trustgraph",
         "url": "https://github.com/trustgraph-ai/trustgraph",
-        "stars": 3463,
-        "description": "The open source ontology hypergraph runtime for AI agents.",
+        "stars": 3522,
+        "description": "The open source ontology hypergraph toolkit for AI agents.",
         "prs": [
           {
             "title": "fix(agent): keep the space between words when a streamed thought is split",
@@ -1218,7 +1414,7 @@
       {
         "name": "openlit/openlit",
         "url": "https://github.com/openlit/openlit",
-        "stars": 3119,
+        "stars": 3141,
         "description": "Open-source intelligence layer for AI ROI: OpenTelemetry-native AI agent & LLM observability with evals, guardrails, prompt management, cost & GPU monitoring. Self-host free.",
         "prs": [
           {
@@ -1254,7 +1450,7 @@
       {
         "name": "apify/crawlee-python",
         "url": "https://github.com/apify/crawlee-python",
-        "stars": 9698,
+        "stars": 9719,
         "description": "Crawlee—A web scraping and browser automation library for Python to build reliable crawlers. Extract structured data with LLMs via Pydantic AI, or control the browser in natural language with Stagehand. Works with BeautifulSoup, Parsel, Playwright, and raw HTTP. Download HTML, PDF, images, and other files. Proxy rotation included.",
         "prs": [
           {
@@ -1282,7 +1478,7 @@
       {
         "name": "i-am-bee/beeai-framework",
         "url": "https://github.com/i-am-bee/beeai-framework",
-        "stars": 3461,
+        "stars": 3462,
         "description": "Build production-ready AI agents in both Python and Typescript.",
         "prs": [
           {
@@ -1300,7 +1496,7 @@
       {
         "name": "evalstate/fast-agent",
         "url": "https://github.com/evalstate/fast-agent",
-        "stars": 3983,
+        "stars": 3986,
         "description": "Code, Build and Evaluate agents - excellent Model and Skills/MCP/ACP/A2A Support",
         "prs": [
           {
@@ -1318,7 +1514,7 @@
       {
         "name": "docling-project/docling",
         "url": "https://github.com/docling-project/docling",
-        "stars": 71265,
+        "stars": 71632,
         "description": "Get your documents ready for gen AI",
         "prs": [
           {
@@ -1336,7 +1532,7 @@
       {
         "name": "qdrant/mcp-server-qdrant",
         "url": "https://github.com/qdrant/mcp-server-qdrant",
-        "stars": 1581,
+        "stars": 1585,
         "description": "An official Qdrant Model Context Protocol (MCP) server implementation",
         "prs": [
           {
@@ -1354,7 +1550,7 @@
       {
         "name": "open-compass/VLMEvalKit",
         "url": "https://github.com/open-compass/VLMEvalKit",
-        "stars": 4512,
+        "stars": 4514,
         "description": "Open-source evaluation toolkit of large multi-modality models (LMMs), support 220+ LMMs, 80+ benchmarks",
         "prs": [
           {
@@ -1372,7 +1568,7 @@
       {
         "name": "modelscope/evalscope",
         "url": "https://github.com/modelscope/evalscope",
-        "stars": 3759,
+        "stars": 3787,
         "description": "A streamlined and customizable framework for efficient large model (LLM, VLM, AIGC) evaluation and performance benchmarking.",
         "prs": [
           {
@@ -1408,31 +1604,13 @@
         ]
       },
       {
-        "name": "pixeltable/pixeltable",
-        "url": "https://github.com/pixeltable/pixeltable",
-        "stars": 1668,
-        "description": "The backend agents build with - Multimodal database, orchestration, and serving in one file",
-        "prs": [
-          {
-            "title": "Keep document_splitter token chunks from starting inside a multi-byte character",
-            "state": "open",
-            "number": 2071,
-            "created": "2026-11-29T05:16:23Z",
-            "merged": null,
-            "closed": null,
-            "url": "https://github.com/pixeltable/pixeltable/pull/2071",
-            "note": ""
-          }
-        ]
-      },
-      {
         "name": "eosphoros-ai/DB-GPT",
         "url": "https://github.com/eosphoros-ai/DB-GPT",
-        "stars": 20353,
+        "stars": 20388,
         "description": "Open-Source Product for Controlled Data Agents",
         "prs": [
           {
-            "title": "fix(rag): handle ~~~ and longer code fences in the markdown header splitter",
+            "title": "fix(rag): follow CommonMark block rules for code in the markdown header splitter",
             "state": "open",
             "number": 3450,
             "created": "2026-11-29T05:14:12Z",
@@ -1446,7 +1624,7 @@
       {
         "name": "yusufkaraaslan/Skill_Seekers",
         "url": "https://github.com/yusufkaraaslan/Skill_Seekers",
-        "stars": 15399,
+        "stars": 15430,
         "description": "Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection",
         "prs": [
           {
@@ -1464,7 +1642,7 @@
       {
         "name": "headroomlabs-ai/headroom",
         "url": "https://github.com/headroomlabs-ai/headroom",
-        "stars": 81239,
+        "stars": 81727,
         "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
         "prs": [
           {
@@ -1480,27 +1658,9 @@
         ]
       },
       {
-        "name": "dynamiq-ai/dynamiq",
-        "url": "https://github.com/dynamiq-ai/dynamiq",
-        "stars": 1072,
-        "description": "Dynamiq is an orchestration framework for agentic AI and LLM applications",
-        "prs": [
-          {
-            "title": "fix(splitters): don't read headers from indented code in MarkdownHeaderSplitter",
-            "state": "open",
-            "number": 1174,
-            "created": "2026-11-27T17:59:26Z",
-            "merged": null,
-            "closed": null,
-            "url": "https://github.com/dynamiq-ai/dynamiq/pull/1174",
-            "note": ""
-          }
-        ]
-      },
-      {
         "name": "taylorwilsdon/google_workspace_mcp",
         "url": "https://github.com/taylorwilsdon/google_workspace_mcp",
-        "stars": 3607,
+        "stars": 3646,
         "description": "Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search & Drive with AI - Comprehensive Google Workspace MCP Server & CLI Tool",
         "prs": [
           {
@@ -1536,7 +1696,7 @@
       {
         "name": "mozilla-ai/any-llm",
         "url": "https://github.com/mozilla-ai/any-llm",
-        "stars": 2270,
+        "stars": 2279,
         "description": "Communicate with an LLM provider using a single interface",
         "prs": [
           {
@@ -1554,7 +1714,7 @@
       {
         "name": "oraios/serena",
         "url": "https://github.com/oraios/serena",
-        "stars": 31869,
+        "stars": 32058,
         "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
         "prs": [
           {
@@ -1572,7 +1732,7 @@
       {
         "name": "open-webui/mcpo",
         "url": "https://github.com/open-webui/mcpo",
-        "stars": 4435,
+        "stars": 4441,
         "description": "A simple, secure MCP-to-OpenAPI proxy server",
         "prs": [
           {
@@ -1590,7 +1750,7 @@
       {
         "name": "strands-agents/harness-sdk",
         "url": "https://github.com/strands-agents/harness-sdk",
-        "stars": 9339,
+        "stars": 9427,
         "description": "Build an agent harness and control it end-to-end. Open-source SDK for production AI agents in Python & TypeScript - any model, any cloud.",
         "prs": [
           {
@@ -1626,7 +1786,7 @@
       {
         "name": "run-llama/llama_index",
         "url": "https://github.com/run-llama/llama_index",
-        "stars": 53094,
+        "stars": 53191,
         "description": "LlamaIndex is the document processing platform for AI",
         "prs": [
           {
@@ -1644,7 +1804,7 @@
       {
         "name": "truera/trulens",
         "url": "https://github.com/truera/trulens",
-        "stars": 3708,
+        "stars": 3718,
         "description": "Evaluation and Tracking for LLM Experiments and AI Agents",
         "prs": [
           {
@@ -1662,7 +1822,7 @@
       {
         "name": "open-compass/opencompass",
         "url": "https://github.com/open-compass/opencompass",
-        "stars": 7660,
+        "stars": 7683,
         "description": "OpenCompass is an LLM evaluation platform, supporting a wide range of models from OpenAI, Anthropic, Gemini, Qwen, GLM, DeepSeek, etc, across 100+ datasets covering knowledge, reasoning, coding, science, language, long-context, and safety.",
         "prs": [
           {
@@ -1680,7 +1840,7 @@
       {
         "name": "Unstructured-IO/unstructured",
         "url": "https://github.com/Unstructured-IO/unstructured",
-        "stars": 15811,
+        "stars": 15831,
         "description": "Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for transforming complex documents into clean, structured formats for language models.  Visit our website to learn more about our enterprise grade Platform product for production grade workflows, partitioning, enrichments, chunking and embedding.",
         "prs": [
           {
@@ -1726,7 +1886,7 @@
       {
         "name": "data-privacy-stack/presidio",
         "url": "https://github.com/data-privacy-stack/presidio",
-        "stars": 12141,
+        "stars": 12233,
         "description": "An open-source framework for detecting, redacting, masking, and anonymizing sensitive data (PII) across text, images, and structured data. Supports NLP, pattern matching, and customizable pipelines.",
         "prs": [
           {

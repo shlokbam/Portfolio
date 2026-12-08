@@ -19,7 +19,7 @@ const LOG = [
 ]
 
 const FACTS = [
-  ['185 briefs written by agents', 'See DailyDiff', '/work/dailydiff'],
+  ['282 briefs written by agents', 'See DailyDiff', '/work/dailydiff'],
   ['3 patents across India and South Africa', 'See the patents', '/recognition'],
   ['21 projects shipped, 5 of them flagships', 'Browse the work', '/work'],
   ['Founding Chair of ITSA: a 500+ attendee AI workshop', 'See the journey', '/journey'],

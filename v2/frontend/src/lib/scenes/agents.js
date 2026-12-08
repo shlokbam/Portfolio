@@ -7,7 +7,7 @@ export default function create(env) {
   const R = rng(185)
   const names = ['Skeptic', 'Verifier', 'Analyst', 'Editor', 'Inbox']
   const sources = ['GitHub', 'HN', 'Dev.to', '+4']
-  let src = [], stages = [], items = [], nextSpawn = 0, batch = 0, briefs = 185, flash = 0, region = null
+  let src = [], stages = [], items = [], nextSpawn = 0, batch = 0, briefs = 282, flash = 0, region = null
 
   function resize(e) {
     const b = band(e)

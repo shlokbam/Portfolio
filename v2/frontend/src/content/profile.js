@@ -16,7 +16,7 @@ export const PROFILE = {
   story: [
     ['Learn', 'Information Technology at VIT Pune: 9.01 / 10 CGPA, graduating May 2027. Programming, data-driven applications and cloud are where most of his curiosity goes.'],
     ['Lead', 'As Founding Chairperson of ITSA he led a 50+ member team: a 500+ attendee AI workshop, mock GD/PIs, an INR 1 lakh-budget event, and a QR attendance system used by 750+ attendees.'],
-    ['Build', 'At PharmaACE Innovations he builds healthcare-data and agentic AI pipelines for pharma clients. Outside work: 21 projects across agents, evals, full-stack apps and cloud, and three patents as co-inventor.']
+    ['Build', 'At PharmaACE Innovations he builds healthcare-data and agentic AI pipelines for pharma clients. Outside work: 24 projects across agents, evals, full-stack apps and cloud, and three patents as co-inventor.']
   ],
   stats: { googleArcadeBadges: '90+', studentsMentored: '100+', cgpa: '9.01 / 10' },
   contact: {

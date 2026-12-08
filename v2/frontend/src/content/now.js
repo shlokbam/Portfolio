@@ -1,13 +1,13 @@
 // Home "On my radar" (components/NowRadar.jsx): what Shlok is focused on this month.
 // Update monthly: change UPDATED, edit the blocks. A block with an empty `text` is not shown.
 // Keep PharmaACE to public, non-confidential wording.
-export const UPDATED = 'October 2026'
+export const UPDATED = 'December 2026'
 
 export const NOW = [
   {
     key: 'Building',
-    text: "Agentic systems. I've learnt how agents plan, use tools and hand work to each other; now it's time to implement that in real projects.",
-    link: ['See the work', '/work']
+    text: 'Agent skills: an open-source set, one tested skill at a time. The first, Prompt Upgrader, turns a rough prompt into a structured one with an honest token report.',
+    link: ['See the skills', '/work#agent-skills']
   },
   {
     key: 'At work',
@@ -16,7 +16,7 @@ export const NOW = [
   },
   {
     key: 'Learning',
-    text: 'RAG, in depth, and LLM evals: how to retrieve the right context, and how to measure whether an answer is actually right. I write up what breaks along the way.',
+    text: 'Agent skills and what makes them reliable: when an agent should load one, which parts to do with code instead of the model, and how to test a skill so it gives the same output every time.',
     link: ['Read the build logs', '/writing']
   },
   {

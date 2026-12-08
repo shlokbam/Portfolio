@@ -16,13 +16,13 @@ export const PAGES = {
     name: 'About'
   },
   '/work': {
-    title: 'Projects by Shlok Bam | 21 AI & Full-Stack Builds',
-    description: 'All 21 projects by Shlok Bam, including DailyDiff, ResearchOS, an enterprise workforce training platform, PaisaWise and PromptVault, spanning AI agents, RAG, full-stack web, cloud and DevOps, with live demos and code.',
+    title: 'Projects by Shlok Bam | 24 AI & Full-Stack Builds',
+    description: 'All 24 projects by Shlok Bam, including DailyDiff, ResearchOS, an enterprise workforce training platform, PaisaWise and PromptVault, spanning AI agents, RAG, full-stack web, cloud and DevOps, with live demos and code.',
     name: 'Work'
   },
   '/work/dailydiff': {
     title: 'DailyDiff Case Study | Multi-Agent AI Newsroom by Shlok Bam',
-    description: 'How DailyDiff works: a live LangGraph pipeline over 7 sources that emails a fact-checked tech brief three times a week (185 briefs, 42 editions, LLM calls cut from 22 to 4), with per-agent evals.',
+    description: 'How DailyDiff works: a live LangGraph pipeline over 7 sources that emails a fact-checked tech brief three times a week (282 briefs, 63 editions, LLM calls cut from 22 to 4), with per-agent evals.',
     name: 'DailyDiff case study',
     parent: '/work'
   },

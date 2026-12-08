@@ -62,7 +62,7 @@ fs.writeFileSync(path.join(dist, 'llms.txt'), `# Shlok Bam
 - Currently: Intern at PharmaACE Innovations (June 2026 to present), building healthcare-data and agentic AI pipelines for pharma clients.
 - Education: B.Tech in Information Technology, Vishwakarma Institute of Technology (VIT), Pune, 2023 to 2027 (expected). CGPA 9.01 / 10.
 - Leadership: Founding Chairperson of ITSA (Information Technology Students' Association), VIT Pune, July 2025 to June 2026.
-- 21 projects. Flagships: DailyDiff (autonomous multi-agent tech curation, live at https://dailydiff.in), ResearchOS (multi-agent research), the Enterprise Workforce Training Platform (industry-sponsored), PaisaWise (personal finance from bank SMS) and PromptVault (prompt version control).
+- 24 projects. Flagships: DailyDiff (autonomous multi-agent tech curation, live at https://dailydiff.in), ResearchOS (multi-agent research), the Enterprise Workforce Training Platform (industry-sponsored), PaisaWise (personal finance from bank SMS) and PromptVault (prompt version control).
 - Patents: three as co-inventor. A YOLO-based wildlife-protection system (granted, CIPC South Africa), a fruit and vegetable quality classifier (filed, CIPC South Africa) and a TKPH tyre-health system (published, IPO India).
 - Awards: winner of INDOvateAI Sprint 2025 among 200+ teams; Google Arcade Diamond League.
 - Skills: Python, LangGraph, LangChain, RAG, multi-agent systems, LLM evaluation (DeepEval, LangSmith), FastAPI, React, PostgreSQL, AWS, Docker, Terraform.
@@ -81,7 +81,7 @@ ${ROUTES.filter((r) => r !== '/privacy').map((r) => `- [${PAGES[r].name}](${SITE
 ## Data
 - [portfolio.json](${SITE}/portfolio.json): everything on this site as JSON (profile, projects, experience, patents, awards, certifications, writing, LinkedIn series, open-source contributions, skills)
 - MCP server: ${SITE}/mcp (Streamable HTTP, read-only tools: get_profile, list_projects, get_project, get_experience, get_achievements, get_skills, get_writing, get_resume, get_activity, get_open_source, search_portfolio)
-- MCP server listings: Glama (https://glama.ai/mcp/connectors/io.github.shlokbam/portfolio) and the official MCP Registry (io.github.shlokbam/portfolio, https://registry.modelcontextprotocol.io/v0/servers?search=io.github.shlokbam/portfolio)
+- MCP server listings: Glama (A, 4.4/5: https://glama.ai/mcp/connectors/io.github.shlokbam/portfolio), mcptry (100/100: https://mcptry.com/servers/io.github.shlokbam/portfolio), mcprush (grade A: https://mcprush.com/shlokbam/shlok-bam-s-portfolio-mcp) and the official MCP Registry (io.github.shlokbam/portfolio, https://registry.modelcontextprotocol.io/v0/servers?search=io.github.shlokbam/portfolio)
 - Open source: ${SITE}/work#open-source (pull requests to other projects, live from GitHub)
 
 ## Optional

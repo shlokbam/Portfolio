@@ -16,8 +16,8 @@ export default function CaseStudy() {
     ['[dispatch]', 'brevo → html briefing sent to subscribers']
   ]
   const stats = [
-    { value: '185', label: 'Briefs sent' },
-    { value: '42', label: 'Editions' },
+    { value: '282', label: 'Briefs sent' },
+    { value: '63', label: 'Editions' },
     { value: '7', label: 'Sources scanned' },
     { value: '22→4', label: 'LLM calls per run' }
   ]

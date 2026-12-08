@@ -11,10 +11,15 @@ import './Ai.css'
 const MCP_URL = 'https://shlokbam.in/mcp'
 const NAME = 'shlok-bam'
 const CURSOR = 'cursor://anysphere.cursor-deeplink/mcp/install?name=' + NAME + '&config=eyJ1cmwiOiJodHRwczovL3NobG9rYmFtLmluL21jcCJ9' // config = base64 of {"url": MCP_URL}
-// public listings of the server: shown under the address on this page (and in llms.txt, scripts/prerender.mjs)
+// public listings of the server, with each directory's own rating: shown under the address on this page
+// (and in llms.txt, scripts/prerender.mjs). Ratings are what each site showed on RATED_ON; they change, so
+// re-check them on the linked pages when updating. Empty rating = listed, not rated.
+const RATED_ON = '8 Dec 2026'
 const LISTED = [
-  ['glama', 'Glama', 'https://glama.ai/mcp/connectors/io.github.shlokbam/portfolio'],
-  ['registry', 'Official MCP Registry', 'https://registry.modelcontextprotocol.io/v0/servers?search=io.github.shlokbam/portfolio']
+  ['glama', 'Glama', 'https://glama.ai/mcp/connectors/io.github.shlokbam/portfolio', 'A · 4.4/5'],
+  ['mcptry', 'mcptry', 'https://mcptry.com/servers/io.github.shlokbam/portfolio', '100/100'],
+  ['mcprush', 'mcprush', 'https://mcprush.com/shlokbam/shlok-bam-s-portfolio-mcp', 'Grade A'],
+  ['registry', 'Official MCP Registry', 'https://registry.modelcontextprotocol.io/v0/servers?search=io.github.shlokbam/portfolio', '']
 ]
 const VSCODE = 'vscode:mcp/install?' + encodeURIComponent(JSON.stringify({ name: NAME, type: 'http', url: MCP_URL }))
 
@@ -92,9 +97,13 @@ export default function Ai() {
           </div>
           <p className="mono fade ai-listed" style={{ '--d': '.65s' }}>
             <span>Listed on</span>
-            {LISTED.map(([lid, name, url]) => (
-              <A key={lid} className="ai-listed-a" href={url} onClick={() => track('mcp_listing_click', { where: lid })}>{name} ↗</A>
+            {LISTED.map(([lid, name, url, rating]) => (
+              <span key={lid} className="ai-listed-i">
+                <A className="ai-listed-a" href={url} onClick={() => track('mcp_listing_click', { where: lid })}>{name} ↗</A>
+                {rating && <b className="ai-rate">{rating}</b>}
+              </span>
             ))}
+            <span className="ai-rated">Ratings as of {RATED_ON}</span>
           </p>
         </div>
       </section>
