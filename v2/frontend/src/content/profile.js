@@ -5,7 +5,7 @@ export const PROFILE = {
   title: 'AI / Generative AI Engineer',
   tagline: "I'm an IT student at VIT Pune who turns messy, real-world problems into systems that think, and ships them end to end: agents, retrieval, APIs, interfaces and the pipelines that deploy them.",
   summary: 'AI/Generative AI engineer with hands-on experience shipping agentic and LLM-powered systems to production, from multi-agent pipelines to LLM-as-judge evaluation frameworks, alongside full-stack (React/FastAPI) and DevOps (Docker/Terraform) delivery.',
-  current: 'Intern at PharmaACE Innovations (June 2026 to present), working on healthcare data and agentic AI pipelines for pharma clients.',
+  current: 'Associate AI Engineer at PharmaACE Innovations (from January 2027, after interning there since June 2026), on healthcare data and agentic AI pipelines for pharma clients.',
   education: 'B.Tech in Information Technology, Vishwakarma Institute of Technology (VIT), Pune, Sept 2023 to May 2027 (expected). CGPA 9.01 / 10.',
   focus: ['Agentic AI', 'LLM evaluation', 'RAG', 'Full-stack'],
   location: 'Pune, Maharashtra, India',

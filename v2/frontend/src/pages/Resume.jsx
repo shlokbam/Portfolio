@@ -12,7 +12,11 @@ const JOURNAL = 'https://journal-murex-three.vercel.app/journal/'
 
 const EXPERIENCE = [
   {
-    role: 'Intern', org: 'PharmaACE Innovations', when: 'June 2026 – Present',
+    role: 'Associate AI Engineer', org: 'PharmaACE Innovations', when: 'January 2027 – Present',
+    points: ['Healthcare data and agentic AI pipelines for pharma clients.']
+  },
+  {
+    role: 'Intern', org: 'PharmaACE Innovations', when: 'June 2026 – December 2026',
     points: [
       'Engineered an NPI matching pilot (Python, Streamlit, Snowpark, rapidfuzz) for a Fortune 500 pharma client; auto-accepted 94% (163 of 174) of a real test batch and sent 11 records for review or rejection.',
       'Built two brand-specific NL-to-SQL agents end to end, covering workflow design, domain-config prompts on live PostgreSQL/Redshift databases.',
@@ -103,10 +107,10 @@ export default function Resume() {
             <p>AI/Generative AI engineer with hands-on experience shipping agentic and LLM-powered systems to production, from multi-agent pipelines to LLM-as-judge evaluation frameworks alongside full-stack (React/FastAPI) and DevOps (Docker/Terraform) delivery. Currently interning at PharmaACE on healthcare data and agentic AI pipelines.</p>
 
             <h2>EXPERIENCE</h2>
-            {EXPERIENCE.map((r) => <Role key={r.org} r={r} />)}
+            {EXPERIENCE.map((r) => <Role key={r.role + r.org} r={r} />)}
 
             <h2>LEADERSHIP &amp; ACTIVITIES</h2>
-            {LEADERSHIP.map((r) => <Role key={r.org} r={r} />)}
+            {LEADERSHIP.map((r) => <Role key={r.role + r.org} r={r} />)}
 
             <h2>PROJECTS</h2>
             {PROJECTS.map((p) => (

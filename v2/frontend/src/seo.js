@@ -2,7 +2,7 @@
 // and by the client to update tags on in-app navigation. No browser APIs here.
 import { PROJECTS } from './content/projects.js'
 
-const PERSON_DESC = 'AI / Generative AI engineer from Pune, India shipping agentic and LLM-powered systems to production: multi-agent pipelines, LLM-as-judge evaluation, RAG and full-stack products. B.Tech IT at VIT Pune (9.01 CGPA), intern at PharmaACE Innovations, co-inventor on three patents.'
+const PERSON_DESC = 'AI / Generative AI engineer from Pune, India shipping agentic and LLM-powered systems to production: multi-agent pipelines, LLM-as-judge evaluation, RAG and full-stack products. Associate AI Engineer at PharmaACE Innovations, B.Tech IT at VIT Pune (9.01 CGPA), co-inventor on three patents.'
 
 export const PAGES = {
   '/': {
@@ -28,7 +28,7 @@ export const PAGES = {
   },
   '/journey': {
     title: 'Experience & Education | Shlok Bam',
-    description: 'Shlok Bam’s journey: intern at PharmaACE Innovations building healthcare-data and agentic AI pipelines for pharma clients, Founding Chairperson of ITSA, and a B.Tech in IT at VIT Pune.',
+    description: 'Shlok Bam’s journey: Associate AI Engineer (after a six-month internship) at PharmaACE Innovations building healthcare-data and agentic AI pipelines for pharma clients, Founding Chairperson of ITSA, and a B.Tech in IT at VIT Pune.',
     name: 'Journey'
   },
   '/recognition': {
@@ -53,7 +53,7 @@ export const PAGES = {
   },
   '/resume': {
     title: 'Résumé | Shlok Bam, AI / Generative AI Engineer',
-    description: 'Shlok Bam’s résumé: AI / Generative AI engineer, intern at PharmaACE Innovations, Founding Chairperson of ITSA, B.Tech IT at VIT Pune (9.01 CGPA). DailyDiff, an enterprise LMS, skills in LangGraph, RAG, LLM evals, FastAPI and AWS.',
+    description: 'Shlok Bam’s résumé: AI / Generative AI engineer, Associate AI Engineer at PharmaACE Innovations, Founding Chairperson of ITSA, B.Tech IT at VIT Pune (9.01 CGPA). DailyDiff, an enterprise LMS, skills in LangGraph, RAG, LLM evals, FastAPI and AWS.',
     name: 'Résumé',
     card: 'home'
   },

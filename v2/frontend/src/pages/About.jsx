@@ -110,7 +110,7 @@ export default function About() {
           </h1>
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: "32px", flexWrap: "wrap", marginTop: "32px" }}>
             <p className="serif fade" style={{ "--d": ".6s", margin: "0", fontSize: "clamp(28px, 3vw, 44px)", maxWidth: "720px", lineHeight: "1.1" }}>Curious by default, builder by habit.</p>
-            <p className="mono fade" style={{ "--d": ".7s", margin: "0", maxWidth: "280px", color: "var(--muted)", lineHeight: "1.8", textAlign: "right" }}>IT student · Founding Chair, ITSA · Intern, PharmaACE Innovations</p>
+            <p className="mono fade" style={{ "--d": ".7s", margin: "0", maxWidth: "280px", color: "var(--muted)", lineHeight: "1.8", textAlign: "right" }}>IT student · Founding Chair, ITSA · Associate AI Engineer, PharmaACE Innovations</p>
           </div>
           <div className="rule" style={{ marginTop: "44px" }} />
         </div>
@@ -169,8 +169,8 @@ export default function About() {
               </div>
             </div>
             <div className="g-tiles" style={{ marginTop: "48px" }}>
-              <FlipTile label="Now" front={<>Intern,<br />PharmaACE</>}>
-                <div className="fb-top mono"><span className="live-dot" /> Live · since Jun 2026</div>
+              <FlipTile label="Now" front={<>Associate AI Engineer,<br />PharmaACE</>}>
+                <div className="fb-top mono"><span className="live-dot" /> Live · since Jan 2027 · intern from Jun 2026</div>
                 <div className="fb-title">Agentic AI for pharma</div>
                 <div className="fb-lines">
                   <span><b>94%</b> NPI matching</span>

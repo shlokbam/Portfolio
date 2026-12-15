@@ -13,6 +13,7 @@ const STOPS = [
   { year: 2024, title: 'Club leadership', sub: 'Abhivriddhi · Catalyst · CSI' },
   { year: 2025, title: 'Founding chair', sub: 'ITSA · 50+ member team' },
   { year: 2026, title: 'PharmaACE', sub: 'Agentic AI intern' },
+  { year: 2027, title: 'Associate AI Engineer', sub: 'PharmaACE · from January' },
   { year: 2027, title: 'Next stop', sub: 'Graduating May 2027', future: true }
 ]
 

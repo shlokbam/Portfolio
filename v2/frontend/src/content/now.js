@@ -11,7 +11,7 @@ export const NOW = [
   },
   {
     key: 'At work',
-    text: 'Interning at PharmaACE Innovations since June 2026, on healthcare data and agentic AI pipelines for pharma clients. The details stay with the clients.',
+    text: 'Associate AI Engineer at PharmaACE Innovations from January 2027, after interning there since June 2026: healthcare data and agentic AI pipelines for pharma clients. The details stay with the clients.',
     link: ['See the journey', '/journey']
   },
   {

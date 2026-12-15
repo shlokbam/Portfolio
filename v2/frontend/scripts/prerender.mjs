@@ -59,7 +59,7 @@ fs.writeFileSync(path.join(dist, 'llms.txt'), `# Shlok Bam
 > Shlok Bam is an AI / Generative AI engineer from Pune, India who ships agentic and LLM-powered systems to production: multi-agent pipelines, LLM-as-judge evaluation, RAG and full-stack products. This is his portfolio, ${SITE}.
 
 ## Key facts
-- Currently: Intern at PharmaACE Innovations (June 2026 to present), building healthcare-data and agentic AI pipelines for pharma clients.
+- Currently: Associate AI Engineer at PharmaACE Innovations (January 2027 to present, after interning there from June 2026), building healthcare-data and agentic AI pipelines for pharma clients.
 - Education: B.Tech in Information Technology, Vishwakarma Institute of Technology (VIT), Pune, 2023 to 2027 (expected). CGPA 9.01 / 10.
 - Leadership: Founding Chairperson of ITSA (Information Technology Students' Association), VIT Pune, July 2025 to June 2026.
 - 24 projects. Flagships: DailyDiff (autonomous multi-agent tech curation, live at https://dailydiff.in), ResearchOS (multi-agent research), the Enterprise Workforce Training Platform (industry-sponsored), PaisaWise (personal finance from bank SMS) and PromptVault (prompt version control).

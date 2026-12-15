@@ -57,7 +57,7 @@ export default function Home() {
               <p className="fade" style={{ "--d": ".55s", margin: "0", maxWidth: "780px", fontSize: "clamp(22px, 2.2vw, 31px)", lineHeight: "1.3", letterSpacing: "-.01em" }}>
                 AI / Generative AI engineer. I ship{" "}
                 <span style={{ color: "var(--accent)" }}>agentic and LLM-powered systems</span>
-                {" "}to production, from multi-agent pipelines to LLM-as-judge evals, currently as an intern at PharmaACE Innovations.
+                {" "}to production, from multi-agent pipelines to LLM-as-judge evals, currently as an Associate AI Engineer at PharmaACE Innovations.
               </p>
               <div className="fade" style={{ "--d": ".7s", display: "flex", gap: "12px", flexWrap: "wrap", marginTop: "34px" }}>
                 <A className="btn mono" href={RESUME_PAGE} style={{ background: "var(--accent)", color: "var(--onaccent)", fontWeight: "500" }}>
@@ -98,7 +98,7 @@ export default function Home() {
           <div className="g-facts fade" style={{ "--d": ".9s", marginTop: "56px", borderTop: "1px solid var(--line)" }}>
             <div style={{ padding: "20px 20px 0 0" }}>
               <div className="mono" style={{ color: "var(--muted)" }}>Currently</div>
-              <div style={{ marginTop: "8px", fontSize: "17px", fontWeight: "600" }}>Intern, PharmaACE Innovations</div>
+              <div style={{ marginTop: "8px", fontSize: "17px", fontWeight: "600" }}>Associate AI Engineer, PharmaACE Innovations</div>
             </div>
             <div style={{ padding: "20px 20px 0", borderLeft: "1px solid var(--line)" }}>
               <div className="mono" style={{ color: "var(--muted)" }}>Education</div>
