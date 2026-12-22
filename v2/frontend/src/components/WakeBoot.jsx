@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react'
 import A from './A'
 import { useSite } from '../lib/site'
+import { PROJECTS } from '../content/projects'
+import { DAILYDIFF } from '../content/dailydiff'
 
 // Shown in the chat while the API wakes from a cold start (Render's free tier sleeps when idle):
 // a "booting the model" log with a time-based progress bar, rotating facts that link around the
@@ -19,9 +21,9 @@ const LOG = [
 ]
 
 const FACTS = [
-  ['282 briefs written by agents', 'See DailyDiff', '/work/dailydiff'],
+  [DAILYDIFF.briefs + ' briefs written by agents', 'See DailyDiff', '/work/dailydiff'],
   ['3 patents across India and South Africa', 'See the patents', '/recognition'],
-  ['21 projects shipped, 5 of them flagships', 'Browse the work', '/work'],
+  [PROJECTS.length + ' projects shipped, 5 of them flagships', 'Browse the work', '/work'],
   ['Founding Chair of ITSA: a 500+ attendee AI workshop', 'See the journey', '/journey'],
   ['100+ first-year students mentored', 'Meet the community', '/community'],
   ['9.01 CGPA in IT at VIT Pune', 'See the journey', '/journey']

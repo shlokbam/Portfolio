@@ -57,7 +57,7 @@ export default function Home() {
               <p className="fade" style={{ "--d": ".55s", margin: "0", maxWidth: "780px", fontSize: "clamp(22px, 2.2vw, 31px)", lineHeight: "1.3", letterSpacing: "-.01em" }}>
                 AI / Generative AI engineer. I ship{" "}
                 <span style={{ color: "var(--accent)" }}>agentic and LLM-powered systems</span>
-                {" "}to production, from multi-agent pipelines to LLM-as-judge evals, currently as an Associate AI Engineer at PharmaACE Innovations.
+                {" "}to production, from multi-agent pipelines to LLM-as-judge evals, currently at PharmaACE Innovations, as Associate AI Engineer from January 2027.
               </p>
               <div className="fade" style={{ "--d": ".7s", display: "flex", gap: "12px", flexWrap: "wrap", marginTop: "34px" }}>
                 <A className="btn mono" href={RESUME_PAGE} style={{ background: "var(--accent)", color: "var(--onaccent)", fontWeight: "500" }}>
@@ -84,11 +84,11 @@ export default function Home() {
                   <span style={{ fontWeight: "700" }}>{pf.name}</span>
                   <span>
                     <span className="disp" style={{ fontSize: "22px", letterSpacing: "-.02em" }}>{pf.va}</span>
-                    <span className="mono" style={{ display: "block", fontSize: "10px", color: "var(--muted)", marginTop: "4px" }}>{pf.a}</span>
+                    <span className="mono" style={{ display: "block", fontSize: "max(10px, var(--tmin))", color: "var(--muted)", marginTop: "4px" }}>{pf.a}</span>
                   </span>
                   <span>
                     <span className="disp" style={{ fontSize: "22px", letterSpacing: "-.02em" }}>{pf.vb}</span>
-                    <span className="mono" style={{ display: "block", fontSize: "10px", color: "var(--muted)", marginTop: "4px" }}>{pf.b}</span>
+                    <span className="mono" style={{ display: "block", fontSize: "max(10px, var(--tmin))", color: "var(--muted)", marginTop: "4px" }}>{pf.b}</span>
                   </span>
                   <ProfilePeek kind={pf.kind} data={pf.data} />
                 </A>
@@ -98,7 +98,7 @@ export default function Home() {
           <div className="g-facts fade" style={{ "--d": ".9s", marginTop: "56px", borderTop: "1px solid var(--line)" }}>
             <div style={{ padding: "20px 20px 0 0" }}>
               <div className="mono" style={{ color: "var(--muted)" }}>Currently</div>
-              <div style={{ marginTop: "8px", fontSize: "17px", fontWeight: "600" }}>Associate AI Engineer, PharmaACE Innovations</div>
+              <div style={{ marginTop: "8px", fontSize: "17px", fontWeight: "600" }}>PharmaACE Innovations · Associate AI Engineer from Jan 2027</div>
             </div>
             <div style={{ padding: "20px 20px 0", borderLeft: "1px solid var(--line)" }}>
               <div className="mono" style={{ color: "var(--muted)" }}>Education</div>
@@ -115,7 +115,7 @@ export default function Home() {
           </div>
         </div>
       </section>
-      <div className="marq-wrap" aria-label="Core skills" style={{ overflow: "hidden", borderBottom: "1px solid var(--line)", background: "var(--accent)", color: "var(--onaccent)", padding: "18px 0" }}>
+      <div className="marq-wrap" role="group" aria-label="Core skills" style={{ overflow: "hidden", borderBottom: "1px solid var(--line)", background: "var(--accent)", color: "var(--onaccent)", padding: "18px 0" }}>
         <div className="marq" style={{ "--dur": "55s" }}>
           {tape.map((x, x_i) => (
             <span key={x_i} className="disp" style={{ fontSize: "38px", display: "inline-flex", alignItems: "center", gap: "28px", paddingRight: "28px", whiteSpace: "nowrap" }}>
@@ -178,7 +178,7 @@ export default function Home() {
               </h2>
             </div>
             <A className="btn mono" href="/work" style={{ border: "1px solid var(--text)" }}>
-              All 24 projects{" "}
+              All projects{" "}
               <svg className="arr" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" aria-hidden="true">
                 <path d="M5 12h14M13 6l6 6-6 6" />
               </svg>
@@ -205,7 +205,7 @@ export default function Home() {
               </div>
               <div className="disp" style={{ fontSize: "clamp(38px, 3.1vw, 52px)" }}>DailyDiff</div>
               <p style={{ margin: "14px 0 0", color: "var(--muted)", fontSize: "16px", lineHeight: "1.55" }}>
-                A live LangGraph pipeline over 7 sources that emails a fact-checked tech brief three times a week: 282 briefs across 63 editions so far.
+                A live LangGraph pipeline over 7 sources that emails a fact-checked tech brief three times a week.
               </p>
               <div className="mono" style={{ marginTop: "22px", display: "flex", justifyContent: "space-between", color: "var(--muted)" }}>
                 <span>LangGraph · FastAPI · React</span>

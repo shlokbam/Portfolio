@@ -43,7 +43,7 @@ export default function create(env) {
     const dur = 13000, hold = 2600
     let p = (t - start) / dur
     if (p > 1 + hold / dur) { R = rng(Math.floor(t)); sample(); start = t; p = 0 }
-    p = Math.min(1, p)
+    p = e.reduced ? 1 : Math.max(0, Math.min(1, p)) // reduced motion: the finished chart
     const { x0, x1, y0, y1 } = region
     const X = (u) => x0 + (x1 - x0) * u, Y = (v) => y1 - (y1 - y0) * Math.min(1, v)
 

@@ -100,7 +100,7 @@ export function OpenSourceStrip() {
         <div className="ser-strip-head">
           <span className="mono" style={{ color: 'var(--muted)' }}>Open source</span>
           <span className="ser-strip-count">{v.merged} merged · {v.open} in review</span>
-          <span className="mono" style={{ color: 'var(--muted)', fontSize: '10px' }}>across {v.repos.length} projects</span>
+          <span className="mono" style={{ color: 'var(--muted)', fontSize: 'max(10px, var(--tmin))' }}>across {v.repos.length} projects</span>
         </div>
         <A className="ser-strip-post" href={p.url} onClick={click(p, 'home')}>
           <span className="mono" style={{ color: 'var(--accent)' }}>{p.state === 'merged' ? 'Latest merge' : LABEL[p.state]} · {p.repo}{repo && repo.stars != null ? ' · ★ ' + stars(repo.stars) : ''} · {ossDate(p.merged || p.created)}</span>

@@ -7,6 +7,7 @@ import { RESUME_PAGE, opt } from '../lib/links'
 import { useIstClock } from '../lib/clock'
 import SkillIcon, { hasIcon } from '../components/SkillIcon'
 import { useEffect, useRef, useState } from 'react'
+import { PROJECTS } from '../content/projects'
 import './About.css'
 
 // Toolkit levels (5 core · 4 strong · 3 working · 2 exploring), shared by the orbit and the cards.
@@ -110,7 +111,7 @@ export default function About() {
           </h1>
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: "32px", flexWrap: "wrap", marginTop: "32px" }}>
             <p className="serif fade" style={{ "--d": ".6s", margin: "0", fontSize: "clamp(28px, 3vw, 44px)", maxWidth: "720px", lineHeight: "1.1" }}>Curious by default, builder by habit.</p>
-            <p className="mono fade" style={{ "--d": ".7s", margin: "0", maxWidth: "280px", color: "var(--muted)", lineHeight: "1.8", textAlign: "right" }}>IT student · Founding Chair, ITSA · Associate AI Engineer, PharmaACE Innovations</p>
+            <p className="mono fade" style={{ "--d": ".7s", margin: "0", maxWidth: "280px", color: "var(--muted)", lineHeight: "1.8", textAlign: "right" }}>IT student · Founding Chair, ITSA · PharmaACE Innovations, Associate AI Engineer from Jan 2027</p>
           </div>
           <div className="rule" style={{ marginTop: "44px" }} />
         </div>
@@ -163,14 +164,14 @@ export default function About() {
                 <div>
                   <h2 style={{ margin: "0", fontSize: "28px", letterSpacing: "-.02em", fontWeight: "700" }}>Build</h2>
                   <p style={{ margin: "12px 0 0", color: "var(--muted)", fontSize: "18px", lineHeight: "1.65" }}>
-                    At PharmaACE Innovations I build healthcare-data and agentic AI pipelines for pharma clients: provider matching, natural-language-to-SQL agents for two brands, and Agent Builder, which the team now uses to create those agents' prompts in under 40 minutes instead of weeks. Outside work: 24 projects across agents, evals, full-stack apps and cloud, and three patents as co-inventor.
+                    At PharmaACE Innovations I build healthcare-data and agentic AI pipelines for pharma clients: provider matching, natural-language-to-SQL agents for two brands, and Agent Builder, which the team now uses to create those agents' prompts in under 40 minutes instead of weeks. Outside work: {PROJECTS.length} projects across agents, evals, full-stack apps and cloud, and three patents as co-inventor.
                   </p>
                 </div>
               </div>
             </div>
             <div className="g-tiles" style={{ marginTop: "48px" }}>
-              <FlipTile label="Now" front={<>Associate AI Engineer,<br />PharmaACE</>}>
-                <div className="fb-top mono"><span className="live-dot" /> Live · since Jan 2027 · intern from Jun 2026</div>
+              <FlipTile label="Now" front={<>AI engineering,<br />PharmaACE</>}>
+                <div className="fb-top mono"><span className="live-dot" style={{ flex: "none" }} /> Intern · Associate from Jan 2027</div>
                 <div className="fb-title">Agentic AI for pharma</div>
                 <div className="fb-lines">
                   <span><b>94%</b> NPI matching</span>
@@ -221,7 +222,7 @@ export default function About() {
             </div>
           </div>
           <div className="orbit-box orbit-in" style={{ marginTop: "32px", display: "flex", justifyContent: "center" }}>
-            <div className="orbit" ref={orbitRef} onPointerMove={nearCheck} onPointerLeave={() => { if (orbitRef.current) orbitRef.current.classList.remove('near'); if (coreRef.current) { coreRef.current.style.setProperty('--px', '0px'); coreRef.current.style.setProperty('--py', '0px') } }} aria-label="Skills arranged in orbit by proficiency. Move close to pause" style={{ position: "relative", width: "900px", height: "900px" }}>
+            <div className="orbit" ref={orbitRef} onPointerMove={nearCheck} onPointerLeave={() => { if (orbitRef.current) orbitRef.current.classList.remove('near'); if (coreRef.current) { coreRef.current.style.setProperty('--px', '0px'); coreRef.current.style.setProperty('--py', '0px') } }} role="group" aria-label="Skills arranged in orbit by proficiency. Move close to pause" style={{ position: "relative", width: "900px", height: "900px" }}>
               <div aria-hidden="true" style={{ position: "absolute", left: "290px", top: "290px", width: "320px", height: "320px", borderRadius: "50%", border: "1px dashed var(--line)" }} />
               <div aria-hidden="true" style={{ position: "absolute", left: "170px", top: "170px", width: "560px", height: "560px", borderRadius: "50%", border: "1px dashed var(--line)" }} />
               <div aria-hidden="true" style={{ position: "absolute", left: "60px", top: "60px", width: "780px", height: "780px", borderRadius: "50%", border: "1px dashed var(--line)" }} />

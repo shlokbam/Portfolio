@@ -204,7 +204,7 @@ export default function NotFound() {
         </div>
         <div className="wrap">
           <div ref={stage} className="nf-stage">
-            <div className="nf-glyphs" aria-label="404">
+            <div className="nf-glyphs" role="img" aria-label="404">
               <span className="disp nf-glyph" data-piece="glyph" aria-hidden="true">4</span>
               <span className="disp nf-glyph accent" data-piece="glyph" aria-hidden="true" title="Click me">0</span>
               <span className="disp nf-glyph" data-piece="glyph" aria-hidden="true">4</span>

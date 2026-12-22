@@ -28,7 +28,7 @@ function Projects() {
   const cur = hi >= 0 ? PROJECTS[hi] : null
   return (
     <Tile className="t-proj" onPointerLeave={() => setHi(-1)}>
-      <div className="tnum disp"><span className="count" style={{ '--to': '21' }} /></div>
+      <div className="tnum disp"><span className="count" style={{ '--to': PROJECTS.length }} /></div>
       <div className="mono tlab">Projects shipped</div>
       <div className="pgrid" aria-hidden="true">
         {PROJECTS.map((p, i) => (
@@ -89,7 +89,7 @@ function Patents() {
     <Tile className="t-pat">
       <div className="tnum disp"><span className="count" style={{ '--to': '3' }} /></div>
       <div className="mono tlab">Patents co-invented</div>
-      <div className="hand" aria-label="Patents">
+      <div className="hand" role="group" aria-label="Patents">
         {PATENTS.map(([c, s, t], i) => (
           <div key={t} className={'pcard' + (s === 'Granted' ? ' on' : '')} style={{ '--i': i }}>
             <span className="mono">{s} · {c}</span>

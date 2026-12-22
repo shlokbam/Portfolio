@@ -68,7 +68,7 @@ export default function create(env) {
       ctx.fillStyle = rgba(p.c === 0 ? colors.accent : colors.muted, p.c === 0 ? 0.8 : 0.6)
       ctx.beginPath(); ctx.arc(p.x, p.y, 2.6, 0, Math.PI * 2); ctx.fill()
       ctx.fillStyle = rgba(colors.muted2, 0.75)
-      ctx.fillText(p.label, p.x + 6, p.y + 3)
+      if (!e.mobile) ctx.fillText(p.label, p.x + 6, p.y + 3) // no room on phones: cluster names only
     }
     centers.forEach((c, i) => {
       ctx.strokeStyle = rgba(colors.accent, 0.5)

@@ -96,6 +96,8 @@ Everything the site says about Shlok lives as plain data in `frontend/src/conten
   from it (`backend/knowledge.py`). So a content change needs only a frontend push: no backend redeploy.
 - If the live file can't be fetched, the backend uses `backend/portfolio.snapshot.json`. A local `npm run build` refreshes
   it; commit it along with content changes. `CONTENT_URL=snapshot` makes a local backend use only that copy.
+- DailyDiff's brief and edition counts come from its public history file at build time (`scripts/dailydiff.mjs` →
+  `content/dailydiff.snapshot.json`), and project totals from the length of `projects.js`: never type either by hand.
 - To add a project: add an entry to `content/projects.js` (`details` and `blog` are optional). Its Work-page row,
   the assistant's answers and its source link all follow.
 - The Résumé page (`pages/Resume.jsx`) is the exception: it copies the PDF word for word, so edit it with the PDF.

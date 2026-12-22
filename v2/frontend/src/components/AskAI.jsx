@@ -91,7 +91,7 @@ export default function AskAI() {
             <BotMark size={46} />
             <div style={{ flex: '1', minWidth: '0' }}>
               <div style={{ fontWeight: '700', fontSize: '17px', lineHeight: '1.2' }}>Shlok's AI assistant</div>
-              <div className="mono" style={{ color: 'var(--muted)', fontSize: '10px', marginTop: '7px' }}>
+              <div className="mono" style={{ color: 'var(--muted)', fontSize: 'max(10px, var(--tmin))', marginTop: '7px' }}>
                 <span className={'ask-led' + (busy || waking ? ' on' : '')} aria-hidden="true" />
                 {busy ? STAGES[stage] : waking ? 'Booting · cold start' : streaming ? 'Streaming reply' : 'Online · answers drawn from his portfolio'}
               </div>
@@ -114,7 +114,7 @@ export default function AskAI() {
             })}
             {waking && <WakeBoot />}
             {busy && (
-              <div className="ask-think" aria-label={STAGES[stage]}>
+              <div className="ask-think" role="status" aria-label={STAGES[stage]}>
                 <svg viewBox="0 0 120 44" width="120" height="44" aria-hidden="true">
                   {[0, 1, 2, 3].map((r) => [0, 1, 2].map((c) => <circle key={r + '-' + c} cx={14 + c * 46} cy={6 + r * 11} r="3.2" style={{ '--d': (c * 0.22 + r * 0.06) + 's' }} />))}
                 </svg>

@@ -46,7 +46,7 @@ export default function HeaderClock() {
 
   return (
     <span className={'hclock' + (hot ? ' hot' : '')} tabIndex={0} onMouseEnter={open} onMouseLeave={close} onFocus={open} onBlur={close}
-      aria-label={t ? 'Time in Pune: ' + digits + ' IST' : 'Time in Pune'}>
+      role="group" aria-label={t ? 'Time in Pune: ' + digits + ' IST' : 'Time in Pune'}>
       <span className="pulse hclock-dot" aria-hidden="true" />
       <span className="hclock-digits" aria-hidden="true" key={spin}>
         {digits.split('').map((ch, i) => (

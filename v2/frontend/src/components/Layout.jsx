@@ -4,6 +4,7 @@ import ChatWidget from './ChatWidget'
 import McpNudge from './McpNudge'
 import { useSite } from '../lib/site'
 import { css } from '../lib/css'
+import { PROJECTS } from '../content/projects'
 import { RESUME_PAGE } from '../lib/links'
 import HeaderClock from './HeaderClock'
 import { siCodechef } from 'simple-icons'
@@ -13,7 +14,7 @@ import { track } from '../lib/track'
 const PAGES = [
   ['00', 'Home', '/', 'Index', 'home'],
   ['01', 'About', '/about', 'Story & toolkit', 'about'],
-  ['02', 'Work', '/work', '21 projects', 'work'],
+  ['02', 'Work', '/work', PROJECTS.length + ' projects', 'work'],
   ['03', 'Journey', '/journey', 'Work · lead · study', 'journey'],
   ['04', 'Recognition', '/recognition', 'Patents & awards', 'recognition'],
   ['05', 'Community', '/community', 'Beyond code', 'community'],

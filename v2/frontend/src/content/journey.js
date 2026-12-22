@@ -12,11 +12,11 @@ export const JOURNEY = [
     label: 'Industry',
     items: [
       {
-        when: '2027 → Now',
+        when: 'Jan 2027',
         kind: 'Job',
         role: 'Associate AI Engineer',
         org: 'PharmaACE Innovations',
-        points: ['From January 2027, after the internship; graduating May 2027.'],
+        points: ['From 5 January 2027, after the internship; graduating May 2027.'],
         logo: '/static/logos/pharmaace.svg',
         href: 'https://www.pharmaace.com/'
       },
@@ -32,18 +32,6 @@ export const JOURNEY = [
         ],
         logo: '/static/logos/pharmaace.svg',
         href: 'https://www.pharmaace.com/'
-      },
-      {
-        when: '2024',
-        kind: 'Offer',
-        role: 'Data Annotation Intern',
-        org: 'Qualitas Global',
-        points: [
-          'Selected for the role in second year, first semester.',
-          'Could not proceed because of the academic schedule.'
-        ],
-        logo: '/static/logos/qualitas-global.svg',
-        href: 'https://www.qualitasglobal.com/'
       },
       {
         when: '2023',

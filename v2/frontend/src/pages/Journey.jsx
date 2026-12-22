@@ -2,7 +2,7 @@ import Layout from '../components/Layout'
 import A from '../components/A'
 import AIBackdrop from '../components/AIBackdrop'
 import { css } from '../lib/css'
-import { opt, thumb } from '../lib/links'
+import { opt, thumb, dims } from '../lib/links'
 import { useLightbox } from '../lib/lightbox'
 import JourneyRoute from '../components/JourneyRoute'
 import { JOURNEY } from '../content/journey'
@@ -81,7 +81,7 @@ export default function Journey() {
                       <div style={{ flex: "1 1 360px", minWidth: "0" }}>
                         <div className="orghead">
                           {it.logo
-                            ? <span className="orgmark" aria-hidden="true"><img loading="lazy" decoding="async" src={it.logo} alt={it.org + ' logo'} /></span>
+                            ? <span className="orgmark" aria-hidden="true"><img loading="lazy" decoding="async" src={it.logo} width="52" height="52" alt={it.org + ' logo'} /></span>
                             : <span className="orgmark mono" aria-hidden="true">{it.mono}</span>}
                           <div style={{ minWidth: "0" }}>
                             <h3 style={{ margin: "0", fontSize: "clamp(22px, 2.2vw, 30px)", letterSpacing: "-.02em", fontWeight: "700" }}>{it.role}</h3>
@@ -100,10 +100,10 @@ export default function Journey() {
                         </ul>
                       </div>
                       {it.hasThumbs && (
-                        <div className="fan" aria-label="Certificate">
+                        <div className="fan" role="group" aria-label="Certificate">
                           {it.thumbs.map((th, th_i) => (
                             <button key={th_i} type="button" className="th" onClick={th.open} aria-label="Open certificate" style={css(th.style)}>
-                              <img loading="lazy" decoding="async" src={thumb(th.src)} alt={'Certificate: ' + it.role + ', ' + it.org} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
+                              <img loading="lazy" decoding="async" src={thumb(th.src)} {...dims(th.src)} alt={'Certificate: ' + it.role + ', ' + it.org} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
                             </button>
                           ))}
                         </div>

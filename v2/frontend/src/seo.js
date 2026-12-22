@@ -1,39 +1,41 @@
 // Search & social metadata for every route. Used by the prerender script (full <head> per page)
 // and by the client to update tags on in-app navigation. No browser APIs here.
 import { PROJECTS } from './content/projects.js'
+import { DAILYDIFF } from './content/dailydiff.js'
 
-const PERSON_DESC = 'AI / Generative AI engineer from Pune, India shipping agentic and LLM-powered systems to production: multi-agent pipelines, LLM-as-judge evaluation, RAG and full-stack products. Associate AI Engineer at PharmaACE Innovations, B.Tech IT at VIT Pune (9.01 CGPA), co-inventor on three patents.'
+const PERSON_DESC = 'AI / Generative AI engineer from Pune, India shipping agentic and LLM-powered systems to production: multi-agent pipelines, LLM-as-judge evaluation, RAG and full-stack products. At PharmaACE Innovations (Associate AI Engineer from January 2027), B.Tech IT at VIT Pune (9.01 CGPA), co-inventor on three patents.'
 
+// Keep each description under 160 characters: search results cut off the rest.
 export const PAGES = {
   '/': {
     title: 'Shlok Bam | AI / Generative AI Engineer in Pune, India',
-    description: 'Shlok Bam is an ' + PERSON_DESC,
+    description: 'AI / Generative AI engineer in Pune shipping agentic and LLM-powered systems to production. Builder of DailyDiff, co-inventor on three patents.',
     name: 'Home'
   },
   '/about': {
     title: 'About Shlok Bam | Story, Skills & Toolkit',
-    description: 'Who Shlok Bam is: an IT student at VIT Pune and Founding Chair of ITSA who builds agentic AI, LLM evaluation and full-stack systems with Python, LangGraph, LangChain, FastAPI and React.',
+    description: 'Shlok Bam builds agentic AI, LLM evaluation and full-stack systems. Final-year IT student at VIT Pune and Founding Chair of ITSA.',
     name: 'About'
   },
   '/work': {
-    title: 'Projects by Shlok Bam | 24 AI & Full-Stack Builds',
-    description: 'All 24 projects by Shlok Bam, including DailyDiff, ResearchOS, an enterprise workforce training platform, PaisaWise and PromptVault, spanning AI agents, RAG, full-stack web, cloud and DevOps, with live demos and code.',
+    title: `Projects by Shlok Bam | ${PROJECTS.length} AI & Full-Stack Builds`,
+    description: `${PROJECTS.length} projects by Shlok Bam across AI agents, RAG, full-stack web, cloud and DevOps, including DailyDiff, ResearchOS and PaisaWise, with demos and code.`,
     name: 'Work'
   },
   '/work/dailydiff': {
     title: 'DailyDiff Case Study | Multi-Agent AI Newsroom by Shlok Bam',
-    description: 'How DailyDiff works: a live LangGraph pipeline over 7 sources that emails a fact-checked tech brief three times a week (282 briefs, 63 editions, LLM calls cut from 22 to 4), with per-agent evals.',
+    description: `How DailyDiff works: a LangGraph pipeline that emails a fact-checked tech brief three times a week. ${DAILYDIFF.briefs} briefs, ${DAILYDIFF.editions} editions, with per-agent evals.`,
     name: 'DailyDiff case study',
     parent: '/work'
   },
   '/journey': {
     title: 'Experience & Education | Shlok Bam',
-    description: 'Shlok Bam’s journey: Associate AI Engineer (after a six-month internship) at PharmaACE Innovations building healthcare-data and agentic AI pipelines for pharma clients, Founding Chairperson of ITSA, and a B.Tech in IT at VIT Pune.',
+    description: 'Shlok Bam’s experience and education: agentic AI at PharmaACE Innovations, Founding Chairperson of ITSA, and a B.Tech in IT at VIT Pune.',
     name: 'Journey'
   },
   '/recognition': {
     title: 'Patents, Awards & Certifications | Shlok Bam',
-    description: 'Three patents co-invented by Shlok Bam (granted and filed in South Africa, published in India), winning INDOvateAI Sprint 2025 among 200+ teams, Google Arcade Diamond League and nine certifications.',
+    description: 'Three patents co-invented by Shlok Bam, a win at INDOvateAI Sprint 2025 among 200+ teams, Google Arcade Diamond League and his certifications.',
     name: 'Recognition'
   },
   '/community': {
@@ -43,29 +45,29 @@ export const PAGES = {
   },
   '/writing': {
     title: 'Writing & Build Logs | Shlok Bam',
-    description: '12 build logs by Shlok Bam on multi-agent systems with LangGraph, RAG with LangChain and ChromaDB, LangSmith tracing, the Model Context Protocol, DevOps with Terraform and Ansible, and full-stack builds.',
+    description: 'Build logs by Shlok Bam on multi-agent systems with LangGraph, RAG, LangSmith tracing, the Model Context Protocol, DevOps and full-stack builds.',
     name: 'Writing'
   },
   '/contact': {
     title: 'Contact Shlok Bam | Hire an AI / Generative AI Engineer',
-    description: 'Get in touch with Shlok Bam about full-time roles, internships, collaboration or freelance work. Email shlokbam19103@gmail.com. Based in Pune, open to relocation.',
+    description: 'Get in touch with Shlok Bam about full-time roles, internships, collaboration or freelance work. Email shlokbam19103@gmail.com. Pune, open to relocation.',
     name: 'Contact'
   },
   '/resume': {
     title: 'Résumé | Shlok Bam, AI / Generative AI Engineer',
-    description: 'Shlok Bam’s résumé: AI / Generative AI engineer, Associate AI Engineer at PharmaACE Innovations, Founding Chairperson of ITSA, B.Tech IT at VIT Pune (9.01 CGPA). DailyDiff, an enterprise LMS, skills in LangGraph, RAG, LLM evals, FastAPI and AWS.',
+    description: 'Shlok Bam’s résumé: AI / Generative AI engineer at PharmaACE Innovations. LangGraph, RAG, LLM evals, FastAPI and AWS. B.Tech IT, VIT Pune.',
     name: 'Résumé',
     card: 'home'
   },
   '/ai': {
     title: 'Ask Your AI About Shlok Bam | MCP Server',
-    description: 'Add Shlok Bam’s portfolio to Claude, ChatGPT, Cursor or VS Code as an MCP server (https://shlokbam.in/mcp) and ask about his projects, experience, skills and patents. Free, read-only, always current.',
+    description: 'Add Shlok Bam’s portfolio to Claude, ChatGPT, Cursor or VS Code as an MCP server and ask about his projects, experience and skills. Free, read-only.',
     name: 'Ask your AI',
     card: 'home'
   },
   '/privacy': {
     title: 'Privacy | Shlok Bam',
-    description: 'What shlokbam.in collects and why: Google Analytics visit counts, questions sent to the AI assistant, contact-form messages, and the theme and game scores kept in your browser.',
+    description: 'What shlokbam.in collects and why: Google Analytics visits, AI assistant questions, contact messages, and settings kept in your browser.',
     name: 'Privacy',
     card: 'home'
   }
