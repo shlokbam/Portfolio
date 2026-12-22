@@ -4,12 +4,12 @@
 .ai-copy { min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid var(--line); background: transparent; color: var(--text); cursor: pointer; transition: background-color .25s, color .25s; }
 .ai-copy:hover { background: var(--text); color: var(--bg); }
 .ai-url .ai-copy { background: var(--accent); color: var(--onaccent); border-color: var(--accent); }
-.ai-listed { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin: 16px 0 0 22px; font-size: 11px; color: var(--muted); }
+.ai-listed { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin: 16px 0 0 22px; font-size: max(11px, var(--tmin)); color: var(--muted); }
 .ai-listed-a { color: var(--text); border-bottom: 1px solid var(--line); padding-bottom: 2px; transition: color .2s, border-color .2s; }
 .ai-listed-a:hover { color: var(--accent); border-color: var(--accent); }
 .ai-listed-i { display: inline-flex; align-items: center; gap: 8px; }
 .ai-rate { padding: 3px 8px; border-radius: 999px; background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent); font-weight: 500; white-space: nowrap; }
-.ai-rated { flex-basis: 100%; font-size: 10px; color: var(--muted2); }
+.ai-rated { flex-basis: 100%; font-size: max(10px, var(--tmin)); color: var(--muted); }
 
 .ai-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
 .ai-tab { min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--line); background: transparent; color: var(--text); cursor: pointer; }

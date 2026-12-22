@@ -1,13 +1,14 @@
 // Case study: DailyDiff's agent pipeline as a live message graph. Items stream in from the
 // sources; the Skeptic and Verifier reject some (they drop away); the Editor batches the
 // survivors into a brief that goes out to the inbox.
+import { DAILYDIFF } from '../../content/dailydiff.js'
 import { rng, rgba, MONO, band } from './util.js'
 
 export default function create(env) {
   const R = rng(185)
   const names = ['Skeptic', 'Verifier', 'Analyst', 'Editor', 'Inbox']
   const sources = ['GitHub', 'HN', 'Dev.to', '+4']
-  let src = [], stages = [], items = [], nextSpawn = 0, batch = 0, briefs = 282, flash = 0, region = null
+  let src = [], stages = [], items = [], nextSpawn = 0, batch = 0, briefs = DAILYDIFF.briefs, flash = 0, region = null
 
   function resize(e) {
     const b = band(e)

@@ -78,7 +78,7 @@ export default function ChatWidget({ greeting }) {
             <BotMark size={44} />
             <div style={{ flex: '1' }}>
               <div style={{ fontWeight: '700', lineHeight: '1.2' }}>Shlok's AI</div>
-              <div className="mono" style={{ color: 'var(--muted)', fontSize: '10px', marginTop: '6px' }}>Answers from his résumé</div>
+              <div className="mono" style={{ color: 'var(--muted)', fontSize: 'max(10px, var(--tmin))', marginTop: '6px' }}>Answers from his résumé</div>
             </div>
             <button type="button" onClick={() => setOpen(false)} aria-label="Close chat" style={{ width: '44px', height: '44px', borderRadius: '50%', border: '1px solid var(--line)', background: 'transparent', color: 'var(--text)', cursor: 'pointer', display: 'inline-flex', alignItems: 'center', justifyContent: 'center' }}>
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19" /></svg>
@@ -90,11 +90,11 @@ export default function ChatWidget({ greeting }) {
               ? <div key={i} data-msg={i} style={{ alignSelf: 'flex-end', maxWidth: '85%', background: 'var(--accent)', color: 'var(--onaccent)', borderRadius: '18px 18px 4px 18px', padding: '12px 14px', fontSize: '15px', lineHeight: '1.5' }}>{m.text}{m.queued && <span className="q-tag">Queued · sends when I'm awake</span>}</div>
               : <div key={i} data-msg={i} style={{ alignSelf: 'flex-start', maxWidth: '92%', background: 'var(--surface)', borderRadius: '18px 18px 18px 4px', padding: '14px 16px', fontSize: '15px', lineHeight: '1.5' }}><Md text={m.text} /><Sources items={m.sources} onGo={() => { if (innerWidth < 720) setOpen(false) }} /></div>)}
             {waking && <WakeBoot compact />}
-            {busy && <div className="mono" style={{ color: 'var(--muted)', fontSize: '11px' }}><span className="typing">{slow ? 'Waking up the assistant, first reply takes a moment' : 'Thinking'}</span></div>}
+            {busy && <div className="mono" style={{ color: 'var(--muted)', fontSize: 'max(11px, var(--tmin))' }}><span className="typing">{slow ? 'Waking up the assistant, first reply takes a moment' : 'Thinking'}</span></div>}
             {!msgs.length && (
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
                 {CHIPS.map(([c, answer, src]) => (
-                  <button key={c} type="button" className="pill mono" onClick={() => send(c, answer, src)} disabled={busy} style={{ minHeight: '40px', padding: '0 12px', borderRadius: '999px', border: '1px solid var(--line)', background: 'transparent', color: 'var(--text)', fontSize: '10.5px', cursor: 'pointer' }}>{c}</button>
+                  <button key={c} type="button" className="pill mono" onClick={() => send(c, answer, src)} disabled={busy} style={{ minHeight: '40px', padding: '0 12px', borderRadius: '999px', border: '1px solid var(--line)', background: 'transparent', color: 'var(--text)', fontSize: 'max(10.5px, var(--tmin))', cursor: 'pointer' }}>{c}</button>
                 ))}
               </div>
             )}

@@ -73,7 +73,7 @@
 .pg-about .ocore-pupil{position:relative;width:16px;height:16px;border-radius:50%;background:#0B0B0A;transition:transform .35s cubic-bezier(.16,1,.3,1)}
 .pg-about .ocore-pupil::after{content:"";position:absolute;width:5px;height:5px;border-radius:50%;background:#fff;top:2px;left:3px;opacity:.9}
 .pg-about .orbit.near .ocore-pupil{transform:scale(1.55)}
-.pg-about .ocore-lab{position:relative;font-size:9px;letter-spacing:.1em;display:grid;text-align:center}
+.pg-about .ocore-lab{position:relative;font-size: max(9px, var(--tmin));letter-spacing:.1em;display:grid;text-align:center}
 .pg-about .ocore-lab span{grid-area:1/1;transition:opacity .3s}
 .pg-about .ocore-lab .l2,.pg-about .orbit.near .ocore-lab .l1{opacity:0}
 .pg-about .orbit.near .ocore-lab .l2{opacity:1}
@@ -123,7 +123,7 @@
 .pg-about .fhint{position:absolute;right:20px;top:18px;color:var(--muted);font-size:16px;transition:transform .6s}
 .pg-about .ftile:hover .fhint{transform:rotate(180deg)}
 .pg-about .fface.back{transform:rotateY(180deg);background:var(--accent);color:var(--onaccent);justify-content:flex-start;gap:8px}
-.pg-about .fb-top{font-size:10px;display:flex;align-items:center;gap:8px;opacity:.85}
+.pg-about .fb-top{font-size: max(10px, var(--tmin));display:flex;align-items:center;gap:8px;opacity:.85}
 .pg-about .fb-title{font-size:18px;line-height:1.15;font-weight:800;letter-spacing:-.01em;display:flex;align-items:baseline;gap:8px}
 .pg-about .fb-lines{display:flex;flex-direction:column;gap:3px;font-size:13.5px;margin-top:auto}
 .pg-about .fb-lines b{font-weight:800}
@@ -140,7 +140,7 @@
 /* ---- Orbit: logo bubbles, ring style = level */
 .pg-about .bub{display:inline-flex;flex-direction:column;align-items:center;gap:7px}
 .pg-about .bub-c{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:var(--bg);color:var(--text);transition:transform .4s cubic-bezier(.16,1,.3,1),color .3s,box-shadow .3s}
-.pg-about .bub-l{font-size:11.5px;font-weight:600;white-space:nowrap;color:var(--text);background:color-mix(in srgb,var(--surface) 80%,transparent);padding:2px 7px;border-radius:999px}
+.pg-about .bub-l{font-size: max(11.5px, var(--tmin));font-weight:600;white-space:nowrap;color:var(--text);background:color-mix(in srgb,var(--surface) 80%,transparent);padding:2px 7px;border-radius:999px}
 .pg-about .bub{position:relative;cursor:default;transition:opacity .3s}
 .pg-about .orbit:has(.bub:hover) .bub:not(:hover){opacity:.4}
 .pg-about .bub-c{position:relative}
@@ -149,7 +149,7 @@
 .pg-about .bub:hover .bub-c::after{animation:about-bubping 1.1s ease-out infinite}
 @keyframes about-bubping{from{transform:scale(1);opacity:.9}to{transform:scale(1.6);opacity:0}}
 .pg-about .bub:hover .bub-l{background:var(--accent);color:var(--onaccent)}
-.pg-about .bub-t{position:absolute;bottom:calc(100% + 10px);left:50%;transform:translate(-50%,6px);font-size:9px;padding:4px 8px;border-radius:999px;background:var(--text);color:var(--bg);white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .25s,transform .35s cubic-bezier(.16,1,.3,1)}
+.pg-about .bub-t{position:absolute;bottom:calc(100% + 10px);left:50%;transform:translate(-50%,6px);font-size: max(9px, var(--tmin));padding:4px 8px;border-radius:999px;background:var(--text);color:var(--bg);white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .25s,transform .35s cubic-bezier(.16,1,.3,1)}
 .pg-about .bub:hover .bub-t{opacity:1;transform:translate(-50%,0)}
 .pg-about .bub:hover .sk-ic{color:var(--brand,var(--accent))}
 .pg-about .lv5 .bub-c,.pg-about .lg.lv5{border:3px solid var(--accent);box-shadow:0 0 0 5px color-mix(in srgb,var(--accent) 14%,transparent)}

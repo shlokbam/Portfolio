@@ -7,6 +7,7 @@ import { useAvailability } from '../lib/site'
 import { PROJECTS, slug } from '../content/projects'
 import { demoState, DEMO_NOTE, DEMO_LABEL } from '../lib/demo'
 import { OpenSourceSection } from '../components/OpenSource'
+import { DAILYDIFF } from '../content/dailydiff'
 import './Work.css'
 
 export default function Work() {
@@ -47,7 +48,7 @@ export default function Work() {
           </div>
           <div className="rule" style={{ marginTop: "44px" }} />
           <div className="mono fade" style={{ "--d": ".8s", display: "flex", justifyContent: "space-between", gap: "16px", flexWrap: "wrap", marginTop: "14px", color: "var(--muted)" }}>
-            <span>24 projects</span>
+            <span>{PROJECTS.length} projects</span>
             <span>7 deployed</span>
             <span>5 flagship</span>
             <span>2023 → now</span>
@@ -92,9 +93,9 @@ export default function Work() {
               </div>
               <h3 className="disp" style={{ margin: "0", fontSize: "42px" }}>DailyDiff</h3>
               <p style={{ margin: "12px 0 0", color: "var(--muted)", fontSize: "15px", lineHeight: "1.55" }}>
-                A live LangGraph pipeline over 7 sources that emails a fact-checked brief three times a week: 282 briefs, 63 editions. LLM calls cut from up to 22 to 4, behind a fail-closed publish gate.
+                A live LangGraph pipeline over 7 sources that emails a fact-checked brief three times a week: {DAILYDIFF.briefs} briefs, {DAILYDIFF.editions} editions. LLM calls cut from up to 22 to 4, behind a fail-closed publish gate.
               </p>
-              <div className="mono" style={{ marginTop: "16px", color: "var(--muted)", lineHeight: "1.8" }}>LangGraph · LangChain · FastAPI · Mistral · Gemini · Neon Postgres · React · GitHub Actions</div>
+              <div className="mono" style={{ marginTop: "16px", color: "var(--muted)", lineHeight: "1.8" }}>LangGraph · LangChain · FastAPI · Groq · Mistral · Neon Postgres · React · GitHub Actions</div>
               <div style={{ display: "flex", gap: "10px", flexWrap: "wrap", marginTop: "20px" }}>
                 <A className="pill mono" href="/work/dailydiff" style={{ height: "44px", padding: "0 18px", borderRadius: "999px", background: "var(--accent)", color: "var(--onaccent)", display: "inline-flex", alignItems: "center" }}>Case study →</A>
                 {demoState(avail, "https://dailydiff.in/") === 'down'
@@ -280,7 +281,7 @@ export default function Work() {
                 </span>
                 <div className="peek" aria-hidden="true">
                   <div className="mono pk-top">
-                    <span>{p.n} / 21 · {p.field}</span>
+                    <span>{p.n} / {PROJECTS.length} · {p.field}</span>
                     {p.badge && <span className="pk-badge">{p.badge}</span>}
                   </div>
                   <div className="pk-title">{p.title}</div>

@@ -2,6 +2,7 @@ import Layout from '../components/Layout'
 import A from '../components/A'
 import AIBackdrop from '../components/AIBackdrop'
 import { css } from '../lib/css'
+import { DAILYDIFF } from '../content/dailydiff'
 import './CaseStudy.css'
 
 export default function CaseStudy() {
@@ -12,12 +13,12 @@ export default function CaseStudy() {
     ['[scout]', 'querying hacker news api'],
     ['[scout]', 'reading dev.to latest posts'],
     ['[graph]', 'langgraph: merge, dedupe, validate state'],
-    ['[curate]', 'mistral → eli5 summary + use cases'],
+    ['[curate]', 'groq / mistral → eli5 summary + use cases'],
     ['[dispatch]', 'brevo → html briefing sent to subscribers']
   ]
   const stats = [
-    { value: '282', label: 'Briefs sent' },
-    { value: '63', label: 'Editions' },
+    { value: String(DAILYDIFF.briefs), label: 'Briefs sent' },
+    { value: String(DAILYDIFF.editions), label: 'Editions' },
     { value: '7', label: 'Sources scanned' },
     { value: '22→4', label: 'LLM calls per run' }
   ]
@@ -216,7 +217,7 @@ export default function CaseStudy() {
                 <span>
                   <b>Curator</b>
                   <br />
-                  Mistral / Gemini · ELI5
+                  Groq / Mistral · ELI5
                 </span>
               </div>
               <div className="node" style={{ position: "absolute", left: "1016px", top: "176px", width: "176px", height: "96px", boxSizing: "border-box", padding: "10px", display: "flex", alignItems: "center", justifyContent: "center", textAlign: "center", background: "var(--text)", color: "var(--bg)", border: "1px solid var(--text)", borderRadius: "14px", fontSize: "15px", lineHeight: "20px" }}>
@@ -233,7 +234,7 @@ export default function CaseStudy() {
               <span style={{ width: "11px", height: "11px", borderRadius: "50%", background: "#FF5A1F" }} />
               <span style={{ width: "11px", height: "11px", borderRadius: "50%", background: "#57544C" }} />
               <span style={{ width: "11px", height: "11px", borderRadius: "50%", background: "#57544C" }} />
-              <span className="mono" style={{ marginLeft: "12px", color: "#A19D92", fontSize: "11px" }}>dailydiff · run sequence (illustrative)</span>
+              <span className="mono" style={{ marginLeft: "12px", color: "#A19D92", fontSize: "max(11px, var(--tmin))" }}>dailydiff · run sequence (illustrative)</span>
             </div>
             <div style={{ padding: "20px 24px 24px", fontFamily: "'JetBrains Mono', monospace", fontSize: "14px", lineHeight: "2" }}>
               {log.map((lg, lg_i) => (
@@ -292,7 +293,7 @@ export default function CaseStudy() {
               <span className="mono" style={{ color: "var(--muted)", marginTop: "24px" }}>04 · Curation &amp; delivery</span>
               <h3 style={{ margin: "10px 0 0", fontSize: "24px", letterSpacing: "-.02em" }}>Curator + dispatch</h3>
               <p style={{ margin: "12px 0 0", color: "var(--muted)", fontSize: "15px", lineHeight: "1.6" }}>
-                Mistral / Gemini write ELI5 explanations and use cases as structured markdown; Brevo delivers the HTML briefing to subscribers.
+                Groq / Mistral models write ELI5 explanations and use cases as structured markdown; Brevo delivers the HTML briefing to subscribers.
               </p>
             </article>
           </div>

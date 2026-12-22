@@ -12,7 +12,7 @@ const JOURNAL = 'https://journal-murex-three.vercel.app/journal/'
 
 const EXPERIENCE = [
   {
-    role: 'Associate AI Engineer', org: 'PharmaACE Innovations', when: 'January 2027 – Present',
+    role: 'Associate AI Engineer', org: 'PharmaACE Innovations', when: 'From January 2027',
     points: ['Healthcare data and agentic AI pipelines for pharma clients.']
   },
   {

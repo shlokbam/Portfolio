@@ -57,7 +57,7 @@ export default function Recognition() {
                 <div className="shrink g-patent" style={{ border: "1px solid var(--line)", borderRadius: "28px", background: "var(--surface)", padding: "26px", boxShadow: "0 -16px 50px rgba(0,0,0,.22)" }}>
                   <div data-stamp style={{ position: "relative", borderRadius: "18px", background: "var(--surface2)", minHeight: "420px", display: "flex", alignItems: "center", justifyContent: "center", padding: "20px" }}>
                     <span className={'stamp st-' + p.short.toLowerCase()} aria-hidden="true"><b>{p.short}</b><i>{p.office.split(' · ')[0]} · {p.date.match(/\d{4}/)[0]}</i></span>
-                    <img loading={p_i === 0 ? "eager" : "lazy"} fetchpriority={p_i === 0 ? "high" : undefined} decoding="async" {...sized(p.img)} sizes="(max-width: 900px) 70vw, 440px" alt={p.alt} style={{ maxWidth: "100%", maxHeight: "400px", objectFit: "contain", borderRadius: "8px", display: "block" }} />
+                    <img loading={p_i === 0 ? "eager" : "lazy"} fetchpriority={p_i === 0 ? "high" : undefined} decoding="async" {...sized(p.img)} sizes="(max-width: 900px) 70vw, 440px" alt={p.alt} style={{ width: "auto", height: "auto", maxWidth: "100%", maxHeight: "400px", objectFit: "contain", borderRadius: "8px", display: "block" }} />
                   </div>
                   <div style={{ display: "flex", flexDirection: "column", padding: "6px 4px" }}>
                     <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", gap: "16px" }}>
@@ -66,7 +66,7 @@ export default function Recognition() {
                         <br />
                         {p.date}
                       </div>
-                      <div aria-label={p.status} style={{ position: "relative", width: "112px", height: "112px", flex: "none" }}>
+                      <div role="img" aria-label={p.status} style={{ position: "relative", width: "112px", height: "112px", flex: "none" }}>
                         <svg className="spin" viewBox="0 0 120 120" style={{ "--dur": "28s", position: "absolute", inset: "0", width: "112px", height: "112px" }} aria-hidden="true">
                           <defs>
                             <path id={p.pid} d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0" />
@@ -104,10 +104,10 @@ export default function Recognition() {
                   {a.images.map(([src, alt], i) => (
                     <img key={src} loading="lazy" decoding="async" className={a.images.length > 1 ? (i ? "b" : "a") : undefined} {...sized(opt(src))} sizes="(max-width: 900px) 92vw, 360px" alt={alt} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: a.imageTop ? "top" : undefined, display: "block" }} />
                   ))}
-                  {a.images.length > 1 && <span className="mono" style={{ position: "absolute", left: "14px", bottom: "14px", background: "var(--bg)", padding: "7px 12px", borderRadius: "999px", fontSize: "10px" }}>Hover · official post</span>}
+                  {a.images.length > 1 && <span className="mono" style={{ position: "absolute", left: "14px", bottom: "14px", background: "var(--bg)", padding: "7px 12px", borderRadius: "999px", fontSize: "max(10px, var(--tmin))" }}>Hover · official post</span>}
                 </div>
                 <div style={{ padding: "24px", display: "flex", flexDirection: "column", gap: "12px", flex: "1" }}>
-                  <div className="mono" style={{ display: "flex", justifyContent: "space-between", color: "var(--muted)", fontSize: "11px" }}>
+                  <div className="mono" style={{ display: "flex", justifyContent: "space-between", color: "var(--muted)", fontSize: "max(11px, var(--tmin))" }}>
                     <span>{a.org}</span>
                     <span>{a.date}</span>
                   </div>

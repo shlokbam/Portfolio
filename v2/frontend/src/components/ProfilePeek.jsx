@@ -85,7 +85,7 @@ function Facts({ items }) {
       {items.map(([k, v]) => (
         <div key={k}>
           <div style={{ fontWeight: '700', fontSize: '15px' }}>{fmt(v)}</div>
-          <div className="mono" style={{ fontSize: '10px', color: 'var(--muted)', marginTop: '3px' }}>{k}</div>
+          <div className="mono" style={{ fontSize: 'max(10px, var(--tmin))', color: 'var(--muted)', marginTop: '3px' }}>{k}</div>
         </div>
       ))}
     </div>
@@ -105,7 +105,7 @@ export default function ProfilePeek({ kind, data = {} }) {
           <span style={{ width: (m / t) * 100 + '%', background: '#e7a42c' }} />
           <span style={{ width: (h / t) * 100 + '%', background: '#e5484d' }} />
         </div>
-        <div className="mono" style={{ display: 'flex', justifyContent: 'space-between', fontSize: '10px', color: 'var(--muted)', marginTop: '6px' }}>
+        <div className="mono" style={{ display: 'flex', justifyContent: 'space-between', fontSize: 'max(10px, var(--tmin))', color: 'var(--muted)', marginTop: '6px' }}>
           <span>Easy {e}</span><span>Medium {m}</span><span>Hard {h}</span>
         </div>
       </>
