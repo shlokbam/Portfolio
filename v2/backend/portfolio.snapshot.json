@@ -1162,7 +1162,7 @@
       "url": "https://shlokbam.in/work/dailydiff"
     },
     {
-      "title": "LangChain basics: loaders, ChromaDB and LCEL",
+      "title": "LangChain: loaders, ChromaDB and LCEL",
       "date": "Sep 2026",
       "topic": "RAG",
       "summary": "Hands-on RAG practice: loaders, splitters, ChromaDB vector stores and LCEL runnables.",
@@ -1197,7 +1197,7 @@
       "url": "https://shlokbam.in/writing/my-7-day-devops-lab-terraform-ansible-hashicorp-vault"
     },
     {
-      "title": "Inventory system: oldest stock goes first",
+      "title": "Inventory: oldest stock goes first",
       "date": "Jul 2026",
       "topic": "Architecture",
       "summary": "FIFO batch allocation, concurrency-safe PostgreSQL transactions, ReportLab invoices and instant Telegram alerts.",
@@ -1360,7 +1360,7 @@
       "emmabostian/developer-portfolios",
       "punkpeye/awesome-remote-mcp-servers"
     ],
-    "updated": "2026-12-25T15:01:10.363Z",
+    "updated": "2026-12-25T15:02:15.332Z",
     "merged": 22,
     "inReview": 12,
     "closed": 2,

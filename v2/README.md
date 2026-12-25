@@ -9,7 +9,7 @@ v2/
     public/static/   résumé, certificates, patents, photos (originals; WebP display copies in opt/)
     public/og/       one share card per page
     src/routes.jsx   the route list; each page is its own chunk
-    src/pages/       one component + stylesheet per page (Home, About, Work, CaseStudy, Journey,
+    src/pages/       one component + stylesheet per page (Home, About, Work, Article, Journey,
                      Recognition, Community, Writing, Contact, Resume, Privacy, NotFound)
     src/components/  Layout (header, menu, footer), AskAI + ChatWidget (assistant), Sources, NowRadar,
                      Shipping, A (smart link), Md (chat markdown), arcade/ games, …
@@ -166,7 +166,7 @@ scenes in `src/lib/scenes/`):
 | Home | `nn` | feed-forward net, tanh forward pass; input follows the pointer |
 | About | `embed` | skills clustering in an embedding space (k = 4), re-fit every 10 s |
 | Work | `gd` | gradient descent with momentum on a 2-D loss surface + live loss curve |
-| Case study | `agents` | DailyDiff pipeline: Skeptic / Verifier reject, Editor batches briefs |
+| Articles | one each, `articles.js` (DailyDiff: `agents`) | a small drawing about the article's subject, set by `scene` in `content/writing.js` |
 | Journey | `train` | train/val loss curve with the years as epochs |
 | Recognition | `cv` | 3×3 Sobel convolution scanning a pixel strip, then detections |
 | Community | `graph` | message passing over a k-NN graph |

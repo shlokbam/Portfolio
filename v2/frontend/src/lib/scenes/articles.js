@@ -9,7 +9,7 @@ function scene(draw, still = 6000) {
       const b = band(e)
       box = e.mobile
         ? { x: b.x0, y: b.y0, w: b.x1 - b.x0, h: b.y1 - b.y0 }
-        : { x: e.w * 0.6, y: 112, w: e.w * 0.36, h: Math.max(140, e.h - 270) }
+        : { x: e.w * 0.63, y: 112, w: e.w * 0.32, h: Math.max(140, e.h - 270) }
     }
     const frame = (e, now) => {
       const { ctx, colors } = e
