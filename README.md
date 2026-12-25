@@ -5,7 +5,7 @@
 <img src="https://img.shields.io/badge/live-shlokbam.in-FF5A1F?style=flat-square&labelColor=2A2926" alt="live: shlokbam.in">
 <img src="https://img.shields.io/badge/mcp-shlokbam.in%2Fmcp-FF5A1F?style=flat-square&labelColor=2A2926" alt="mcp: shlokbam.in/mcp">
 <img src="https://img.shields.io/badge/mcp%20tools-10%20read--only-F2EFE7?style=flat-square&labelColor=2A2926" alt="mcp tools: 10 read-only">
-<img src="https://img.shields.io/badge/pages-9%20prerendered-F2EFE7?style=flat-square&labelColor=2A2926" alt="pages: 9 prerendered">
+<img src="https://img.shields.io/badge/pages-25%20prerendered-F2EFE7?style=flat-square&labelColor=2A2926" alt="pages: 25 prerendered">
 <img src="https://img.shields.io/badge/front%20end-React%2018%20%2B%20Vite-F2EFE7?style=flat-square&labelColor=2A2926" alt="front end: React 18 + Vite">
 <img src="https://img.shields.io/badge/api-FastAPI-F2EFE7?style=flat-square&labelColor=2A2926" alt="api: FastAPI">
 

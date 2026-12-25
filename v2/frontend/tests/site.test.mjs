@@ -137,3 +137,9 @@ test('articles open with the text: no box on top, and the clock stays in the hea
     assert.match(html, /class="a-body">(<aside[\s\S]*?<\/aside>)?<div>/, w.url + ' starts with text')
   }
 })
+
+test('each result of the Mukhauta attack test says which run it is from', () => {
+  const html = page('/work/mukhauta')
+  assert.match(html, /<td>[^<]*first run[^<]*<\/td>\s*<td>(<strong>)?36 of 155/i)
+  assert.match(html, /<td>[^<]*after fixes[^<]*<\/td>\s*<td>(<strong>)?16 of 155/i)
+})

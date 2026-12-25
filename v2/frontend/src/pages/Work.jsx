@@ -117,7 +117,7 @@ export default function Work() {
               </div>
               <h3 className="disp" style={{ margin: "0", fontSize: "42px" }}>DailyDiff</h3>
               <p style={{ margin: "12px 0 0", color: "var(--muted)", fontSize: "15px", lineHeight: "1.55" }}>
-                A newsroom of AI agents that turns 50 to 60 developer headlines into five checked stories, three times a week: {DAILYDIFF.briefs} briefs, {DAILYDIFF.editions} editions. Its new team needs an exact quote behind every sentence.
+                A newsroom of AI agents that turns 50 to 60 developer headlines into up to five checked stories, three times a week: {DAILYDIFF.briefs} briefs, {DAILYDIFF.editions} editions. Its new team needs an exact quote behind every sentence.
               </p>
               <div className="mono" style={{ marginTop: "16px", color: "var(--muted)", lineHeight: "1.8" }}>LangGraph · LangChain · FastAPI · Groq · Mistral · Neon Postgres · React · GitHub Actions</div>
               <div style={{ display: "flex", gap: "10px", flexWrap: "wrap", marginTop: "20px" }}>

@@ -57,7 +57,7 @@ Stricter rules didn't help. Even two models that compared the sentence with its 
 
 Across 25 saved editions, 345 stories came from Product Hunt, Reddit and new releases. The number kept was **0**. My code simply took the first 10 answers, so sources further down the list never got in.
 
-Now each source has a fair number of places, and at most 2 stories in the final five come from the same one. Product Hunt and Reddit are gone, because neither gave us pages that could be proven.
+Now each source has a fair number of places, and at most 2 stories in the final five come from the same one, unless that would leave fewer than 3. Product Hunt and Reddit are gone, because neither gave us pages that could be proven.
 
 ### The model that was retired
 
@@ -94,7 +94,7 @@ These scores are from **October 2026. They measure the earlier pipeline**, befor
 | Analyst | How useful its "why it matters" was, scored by an AI judge | **0.49** out of 1 |
 | Editor | Numbers found in the source | 5 of 5 |
 
-The weak rows are why the team exists. Trick instructions got past the fact-checker twice, and the advice was too general. In the full end-to-end test the Verifier rejected every story, so nothing came out at all.
+The weak rows matter most. Trick instructions got past the fact-checker twice, and the advice was too general. In the full end-to-end test the Verifier rejected every story, so nothing came out at all.
 
 The tests are small, 25 normal cases and 13 traps, so each number is a rough guide.
 

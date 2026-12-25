@@ -90,7 +90,7 @@ def build(get_content: Callable[[], Awaitable[dict]], fetch_activity: Callable[[
     async def get_profile() -> dict:
         """Overview of Shlok Bam: summary, current role, education, location and time zone, what he is open to
         (roles, relocation), story, headline numbers, what he is focused on this month, contact details (email,
-        phone, contact form) and links (résumé, LinkedIn, GitHub, LeetCode, journal). Takes no input.
+        phone, contact form) and links (résumé, LinkedIn, GitHub, LeetCode, writing). Takes no input.
         Call it first for any general question, or for contact details. For his work use list_projects and
         get_project; for jobs and clubs, get_experience; for anything specific, search_portfolio.
         Data comes from the live site, refreshed about every 10 minutes. Pay is not included."""

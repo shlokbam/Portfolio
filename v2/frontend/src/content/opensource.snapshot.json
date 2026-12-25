@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T15:09:04.573Z",
+  "updated": "2026-12-25T15:14:38.714Z",
   "prs": [
     {
       "repo": "taylorwilsdon/google_workspace_mcp",
@@ -402,7 +402,7 @@
       "url": "https://github.com/pixeltable/pixeltable"
     },
     "HKUDS/DeepTutor": {
-      "stars": 69183,
+      "stars": 69186,
       "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Home: https://deeptutor.info",
       "language": "Python",
       "url": "https://github.com/HKUDS/DeepTutor"
@@ -414,7 +414,7 @@
       "url": "https://github.com/eosphoros-ai/DB-GPT"
     },
     "yusufkaraaslan/Skill_Seekers": {
-      "stars": 15550,
+      "stars": 15551,
       "description": "Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection",
       "language": "Python",
       "url": "https://github.com/yusufkaraaslan/Skill_Seekers"
@@ -456,7 +456,7 @@
       "url": "https://github.com/vespa-engine/pyvespa"
     },
     "evalstate/fast-agent": {
-      "stars": 4019,
+      "stars": 4020,
       "description": "Code, Build and Evaluate agents - excellent Model and Skills/MCP/ACP/A2A Support",
       "language": "Python",
       "url": "https://github.com/evalstate/fast-agent"
@@ -468,7 +468,7 @@
       "url": "https://github.com/i-am-bee/beeai-framework"
     },
     "oraios/serena": {
-      "stars": 32520,
+      "stars": 32521,
       "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
       "language": "Python",
       "url": "https://github.com/oraios/serena"
@@ -480,7 +480,7 @@
       "url": "https://github.com/open-webui/mcpo"
     },
     "docling-project/docling": {
-      "stars": 72437,
+      "stars": 72438,
       "description": "Get your documents ready for gen AI",
       "language": "Python",
       "url": "https://github.com/docling-project/docling"
@@ -534,7 +534,7 @@
       "url": "https://github.com/open-compass/opencompass"
     },
     "Unstructured-IO/unstructured": {
-      "stars": 16029,
+      "stars": 16030,
       "description": "Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for transforming complex documents into clean, structured formats for language models.  Visit our website to learn more about our enterprise grade Platform product for production grade workflows, partitioning, enrichments, chunking and embedding.",
       "language": "HTML",
       "url": "https://github.com/Unstructured-IO/unstructured"
@@ -552,13 +552,13 @@
       "url": "https://github.com/modelscope/evalscope"
     },
     "data-privacy-stack/presidio": {
-      "stars": 12553,
+      "stars": 12570,
       "description": "An open-source framework for detecting, redacting, masking, and anonymizing sensitive data (PII) across text, images, and structured data. Supports NLP, pattern matching, and customizable pipelines.",
       "language": "Python",
       "url": "https://github.com/data-privacy-stack/presidio"
     },
     "punkpeye/awesome-remote-mcp-servers": {
-      "stars": 6707,
+      "stars": 6711,
       "description": "A collection of remote MCP servers.",
       "language": "",
       "url": "https://github.com/punkpeye/awesome-remote-mcp-servers"

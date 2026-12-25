@@ -46,7 +46,7 @@ Each page header runs a small, **real computation** on a canvas: not a looping v
 | Recognition | 3×3 Sobel convolution scanning a pixel strip |
 | Community | Message passing over a k-NN graph |
 | Writing | Next-token sampling with attention arcs |
-| Case study | The DailyDiff agent pipeline, step by step |
+| Mukhauta, DailyDiff | A page each: how it works, what went wrong, results and limits |
 
 </td>
 <td width="50%" valign="top">

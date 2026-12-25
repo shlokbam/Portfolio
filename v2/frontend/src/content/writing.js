@@ -23,7 +23,7 @@ export const POSTS = [
     group: 'ai',
     title: 'DailyDiff: every sentence needs proof',
     scene: 'agents',
-    blurb: 'How a team of AI agents turns 50 to 60 developer headlines into five checked stories, what went wrong on the way, and the scores, weak ones included.',
+    blurb: 'How a team of AI agents turns 50 to 60 developer headlines into up to five checked stories, what went wrong on the way, and the scores, weak ones included.',
     published: '2026-12-25',
     repo: 'shlokbam/DailyDiff',
     live: ['Live site', 'https://dailydiff.in/'],

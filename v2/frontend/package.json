@@ -8,7 +8,7 @@
     "build": "node scripts/opensource.mjs && node scripts/dailydiff.mjs && node scripts/articles.mjs && node scripts/image-sizes.mjs && vite build && vite build --ssr src/entry-server.jsx --outDir dist-ssr && node scripts/prerender.mjs",
     "build:spa": "node scripts/articles.mjs && vite build",
     "preview": "serve dist -l 4173",
-    "test": "node --test tests/content.test.mjs",
+    "test": "node --test tests/content.test.mjs tests/links.test.mjs",
     "test:site": "node --test tests/site.test.mjs",
     "indexnow": "node scripts/indexnow.mjs"
   },

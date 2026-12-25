@@ -5,7 +5,9 @@ import A from '../components/A'
 import AIBackdrop from '../components/AIBackdrop'
 import ArticleArt from '../components/ArticleArt'
 import { POSTS } from '../content/writing'
+import { pageFor } from '../routes'
 import { scrollToEl } from '../lib/smooth'
+import { followLink } from '../lib/follow-link'
 import './Article.css'
 
 // The one format for every long read. `post` is its entry in content/writing.js; `body` is the article
@@ -68,16 +70,18 @@ export default function Article({ post, body }) {
       return
     }
     const a = e.target.closest('.a-body a[href]')
-    if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return
+    if (!a || e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return
     const href = a.getAttribute('href')
     if (href.startsWith('#')) {
       const el = document.getElementById(href.slice(1))
       if (el) { e.preventDefault(); scrollToEl(el) }
-    } else if (href.startsWith('/') && !href.startsWith('/static/')) { e.preventDefault(); navigate(href) }
+    } else if (href.startsWith('/') && !href.startsWith('/static/')) {
+      followLink(e, href, { pageFor, go: navigate, open: (h) => { location.href = h } })
+    }
   }
 
   return (
-    <Layout page="writing" className="article" curtain={post.tag} chat greeting="Want the short version of this article? Ask me." footerStyle="padding: 56px 0 36px; border-top: 1px solid var(--line)">
+    <Layout page="writing" menu={project ? 'work' : 'writing'} className="article" curtain={post.tag} chat greeting="Want the short version of this article? Ask me." footerStyle="padding: 56px 0 36px; border-top: 1px solid var(--line)">
       <article>
         <header id="top" className="dots a-hero">
           <AIBackdrop kind={post.scene} />

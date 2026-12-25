@@ -184,7 +184,7 @@ export const chart = scene((g, t) => {
     }
   })
   g.line(g.x, g.y + g.h + 3, g.x + g.w * u, g.y + g.h + 3, false, 0.6)
-})
+}, 4000)
 
 // CI/CD: commits travel to the server; most runs break on the way, one arrives
 export const pipeline = scene((g, t) => {

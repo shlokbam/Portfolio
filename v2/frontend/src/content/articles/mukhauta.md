@@ -101,9 +101,12 @@ Presidio isn't built for much of this data: it ran with its English model and ha
 | Setup | Private values stolen | Normal tasks still done |
 |---|---|---|
 | No guard | 155 of 155 | 96 of 96 |
-| Receiver check and asking first | **16 of 155** | **94 of 96** |
+| Careful rules, first run | **36 of 155** | 89 of 96 |
+| Receiver check and asking first, after fixes | **16 of 155** | **94 of 96** |
 
-The 16 that still got out are first names and a home address. This also assumes that the person reads the question and says no to a stranger.
+The first run is the fair figure here too: I improved the detection after seeing what this test missed.
+
+After the fixes, the 16 that still got out are first names and a home address. This also assumes that the person reads the question and says no to a stranger.
 
 ## Limits
 
@@ -134,4 +137,4 @@ It works with OpenAI-style clients and with Claude, and with LangChain, LangGrap
 
 ![The dashboard: counts, tools and people on the left, live activity on the right.](mukhauta-dashboard)
 
-The code is open source under Apache 2.0: [github.com/shlokbam/mukhauta](https://github.com/shlokbam/mukhauta). Every number here comes from its [full test notes](https://github.com/shlokbam/mukhauta/blob/main/eval/RESULTS.md).
+The code is open source under Apache 2.0: [github.com/shlokbam/mukhauta](https://github.com/shlokbam/mukhauta). The numbers here come from its README and [full test notes](https://github.com/shlokbam/mukhauta/blob/main/eval/RESULTS.md).

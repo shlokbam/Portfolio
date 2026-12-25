@@ -112,7 +112,7 @@ function ToTop({ chat }) {
   )
 }
 
-export default function Layout({ page, curtain, chat, greeting = GREETING, footerStyle, className = '', children }) {
+export default function Layout({ page, menu = page, curtain, chat, greeting = GREETING, footerStyle, className = '', children }) {
   const { toggleTheme } = useSite()
   const [menuOpen, setMenuOpen] = useState(false)
   const root = useRef(null)
@@ -151,7 +151,7 @@ export default function Layout({ page, curtain, chat, greeting = GREETING, foote
 
   const openMenu = () => setMenuOpen(true)
   const closeMenu = () => setMenuOpen(false)
-  const current = (PAGES.find((p) => p[4] === page) || PAGES[2])[4]
+  const current = (PAGES.find((p) => p[4] === menu) || PAGES[2])[4]
   const pages = PAGES.map(([n, name, file, desc, key], i) => ({
     n, name, file, desc, style: '--i: ' + i + ((current === key) ? '; color: var(--accent)' : '')
   }))

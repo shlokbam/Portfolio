@@ -1,5 +1,5 @@
 // The drawings used in the articles, as data: ![alt](name) in an article shows ART[name]
-// (components/ArticleArt.jsx). `cover` is a project card with one big number; `flow` is steps in order.
+// (components/ArticleArt.jsx). `flow` is steps in order, `numbers` is results, `video` and `image` are files.
 export const ART = {
   'mockvue-architecture': {
     kind: 'flow', title: 'MockVue end to end', note: 'Browser to cloud',

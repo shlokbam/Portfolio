@@ -1158,7 +1158,7 @@
       "title": "DailyDiff: every sentence needs proof",
       "date": "Dec 2026",
       "topic": "Multi-agent AI",
-      "summary": "How a team of AI agents turns 50 to 60 developer headlines into five checked stories, what went wrong on the way, and the scores, weak ones included.",
+      "summary": "How a team of AI agents turns 50 to 60 developer headlines into up to five checked stories, what went wrong on the way, and the scores, weak ones included.",
       "url": "https://shlokbam.in/work/dailydiff"
     },
     {
@@ -1360,7 +1360,7 @@
       "emmabostian/developer-portfolios",
       "punkpeye/awesome-remote-mcp-servers"
     ],
-    "updated": "2026-12-25T15:09:04.573Z",
+    "updated": "2026-12-25T15:14:38.714Z",
     "merged": 22,
     "inReview": 12,
     "closed": 2,
@@ -1368,7 +1368,7 @@
       {
         "name": "yusufkaraaslan/Skill_Seekers",
         "url": "https://github.com/yusufkaraaslan/Skill_Seekers",
-        "stars": 15550,
+        "stars": 15551,
         "description": "Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection",
         "prs": [
           {
@@ -1488,7 +1488,7 @@
       {
         "name": "HKUDS/DeepTutor",
         "url": "https://github.com/HKUDS/DeepTutor",
-        "stars": 69183,
+        "stars": 69186,
         "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Home: https://deeptutor.info",
         "prs": [
           {
@@ -1606,7 +1606,7 @@
       {
         "name": "evalstate/fast-agent",
         "url": "https://github.com/evalstate/fast-agent",
-        "stars": 4019,
+        "stars": 4020,
         "description": "Code, Build and Evaluate agents - excellent Model and Skills/MCP/ACP/A2A Support",
         "prs": [
           {
@@ -1624,7 +1624,7 @@
       {
         "name": "docling-project/docling",
         "url": "https://github.com/docling-project/docling",
-        "stars": 72437,
+        "stars": 72438,
         "description": "Get your documents ready for gen AI",
         "prs": [
           {
@@ -1770,7 +1770,7 @@
       {
         "name": "oraios/serena",
         "url": "https://github.com/oraios/serena",
-        "stars": 32520,
+        "stars": 32521,
         "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
         "prs": [
           {
@@ -1896,7 +1896,7 @@
       {
         "name": "Unstructured-IO/unstructured",
         "url": "https://github.com/Unstructured-IO/unstructured",
-        "stars": 16029,
+        "stars": 16030,
         "description": "Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for transforming complex documents into clean, structured formats for language models.  Visit our website to learn more about our enterprise grade Platform product for production grade workflows, partitioning, enrichments, chunking and embedding.",
         "prs": [
           {
@@ -1942,7 +1942,7 @@
       {
         "name": "data-privacy-stack/presidio",
         "url": "https://github.com/data-privacy-stack/presidio",
-        "stars": 12553,
+        "stars": 12570,
         "description": "An open-source framework for detecting, redacting, masking, and anonymizing sensitive data (PII) across text, images, and structured data. Supports NLP, pattern matching, and customizable pipelines.",
         "prs": [
           {
