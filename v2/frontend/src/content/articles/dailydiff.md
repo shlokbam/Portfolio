@@ -4,7 +4,7 @@ Developer news is mostly press releases, small version updates and the same stor
 
 **DailyDiff** does that hour for you. Every Monday, Wednesday and Friday at 09:00 IST it collects 50 to 60 headlines, throws most of them away, checks the rest against their sources, and emails what survives: up to five short stories. So far that is **{{editions}} editions** and **{{briefs}} briefs**, at [dailydiff.in](https://dailydiff.in/).
 
-![A real recording of the live site. Red headlines were cut, green ones were kept, and any red line opens to show what didn't make it.](dailydiff-demo)
+![A real recording of the live site, with voice. Red headlines were cut, green ones were kept, and any red line opens to show what didn't make it.](dailydiff-demo)
 
 The site shows its work. Each edition reads like a code diff: cut headlines are struck out in red and the survivors open in green, so you can see what was rejected and not only what was chosen.
 

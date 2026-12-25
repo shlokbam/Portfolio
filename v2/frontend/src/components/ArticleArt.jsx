@@ -7,7 +7,9 @@ export default function ArticleArt({ name, alt }) {
     return (
       <figure className="a-art a-media">
         {a.kind === 'video'
-          ? <video src={a.src} poster={a.poster} width={a.width} height={a.height} controls muted playsInline preload="none" aria-label={alt} />
+          ? <video src={a.src} poster={a.poster} width={a.width} height={a.height} controls playsInline preload="none" aria-label={alt}>
+              {a.captions && <track kind="captions" src={a.captions} srcLang="en" label="English" />}
+            </video>
           : <img src={a.src} width={a.width} height={a.height} alt={alt} loading="lazy" decoding="async" />}
         <figcaption className="mono">{a.note}</figcaption>
       </figure>

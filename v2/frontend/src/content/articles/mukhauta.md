@@ -20,9 +20,9 @@ The AI can still do its job, because the same value keeps the same label for the
 
 ## Watch it stop a thief
 
-![A real recording with a live AI. A web page tricks it into emailing a PAN to a stranger. Mukhauta stops the email and asks the person, who refuses, and nothing is sent.](mukhauta-demo)
+![Demo video with voice. A web page tricks it into emailing a PAN to a stranger. Mukhauta stops the email and asks the person, who refuses, and nothing is sent.](mukhauta-demo)
 
-Mukhauta doesn't try to make the AI impossible to fool. The AI in this recording *is* fooled. The check sits outside the AI, in ordinary code, so a fooled AI can't approve its own request.
+Mukhauta doesn't try to make the AI impossible to fool. The AI in this demo *is* fooled. The check sits outside the AI, in ordinary code, so a fooled AI can't approve its own request.
 
 ![A box asks before the PAN is emailed to a stranger, with the choices Refuse and Allow once.](mukhauta-ask)
 

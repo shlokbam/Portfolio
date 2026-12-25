@@ -143,3 +143,21 @@ test('each result of the Mukhauta attack test says which run it is from', () => 
   assert.match(html, /<td>[^<]*first run[^<]*<\/td>\s*<td>(<strong>)?36 of 155/i)
   assert.match(html, /<td>[^<]*after fixes[^<]*<\/td>\s*<td>(<strong>)?16 of 155/i)
 })
+
+test('both demo videos have a voice, and captions for people who cannot hear it', () => {
+  for (const [route, note] of [['/work/mukhauta', /with voice/i], ['/work/dailydiff', /with voice/i]]) {
+    const html = page(route)
+    const src = html.match(/<video[^>]*src="([^"]+)"/)[1]
+    const mp4 = fs.readFileSync(path.join(dist, src))
+    assert.ok(mp4.includes('mp4a'), route + ' has no sound')
+    assert.match(text(html), note)
+    assert.doesNotMatch(text(html), /no sound/i)
+    const track = html.match(/<track[^>]*src="([^"]+)"/)
+    assert.ok(track, route + ' has no captions')
+    const vtt = fs.readFileSync(path.join(dist, track[1]), 'utf8')
+    assert.match(vtt, /^WEBVTT\n/)
+    const at = [...vtt.matchAll(/(\d\d):(\d\d\.\d{3}) --> (\d\d):(\d\d\.\d{3})/g)].map((m) => [m[1] * 60 + +m[2], m[3] * 60 + +m[4]])
+    assert.ok(at.length > 5)
+    at.forEach(([a, b], i) => assert.ok(a < b && (!i || at[i - 1][1] <= a), route + ' caption ' + i))
+  }
+})

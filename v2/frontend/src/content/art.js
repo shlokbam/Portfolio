@@ -20,8 +20,8 @@ export const ART = {
     ]
   },
   'mukhauta-demo': {
-    kind: 'video', src: '/static/mukhauta/demo.mp4', poster: '/static/mukhauta/demo.webp', width: 1080, height: 750,
-    note: 'A real recording with a live AI. 19 seconds, no sound.'
+    kind: 'video', src: '/static/mukhauta/demo-voice.mp4', poster: '/static/mukhauta/demo-voice.webp', captions: '/static/mukhauta/demo-voice.vtt', width: 1920, height: 1080,
+    note: 'A 49-second demo, with voice. Every detail in it is made up.'
   },
   'mukhauta-ask': { kind: 'image', src: '/static/mukhauta/ask.webp', width: 1380, height: 801, note: 'The question comes from the app, not from the AI.' },
   'mukhauta-dashboard': { kind: 'image', src: '/static/mukhauta/dashboard.webp', width: 1920, height: 1200, note: 'The dashboard. It runs on your own computer only.' },
@@ -44,8 +44,8 @@ export const ART = {
     ]
   },
   'dailydiff-demo': {
-    kind: 'video', src: '/static/dailydiff/demo.mp4', poster: '/static/dailydiff/demo.webp', width: 1000, height: 694,
-    note: 'A real recording of dailydiff.in. 17 seconds, no sound.'
+    kind: 'video', src: '/static/dailydiff/demo-voice.mp4', poster: '/static/dailydiff/demo-voice.webp', captions: '/static/dailydiff/demo-voice.vtt', width: 1296, height: 900,
+    note: 'A real recording of dailydiff.in, 91 seconds, with voice. It shows the earlier pipeline.'
   },
   'dailydiff-numbers': {
     kind: 'numbers', title: '21 December 2026', note: 'Earlier pipeline · 4 AI calls',

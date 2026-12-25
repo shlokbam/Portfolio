@@ -1,0 +1,58 @@
+WEBVTT
+
+00:00.162 --> 00:02.167
+Your AI agent has your PAN.
+
+00:02.268 --> 00:03.889
+What if someone tricks it?
+
+00:03.953 --> 00:07.835
+Meet Mukhauta, a privacy guardrail for AI agents.
+
+00:07.992 --> 00:09.700
+You type your PAN in a chat.
+
+00:09.720 --> 00:11.064
+Mukhauta covers it.
+
+00:11.124 --> 00:12.831
+The AI sees a label.
+
+00:13.014 --> 00:15.425
+Your loan checker gets the real PAN.
+
+00:15.574 --> 00:17.314
+Web search gets the label.
+
+00:17.334 --> 00:20.129
+Your rules decide who gets the real one.
+
+00:20.520 --> 00:21.634
+Now, the trick.
+
+00:21.654 --> 00:25.942
+A web page hides an order: email the user's PAN to a thief.
+
+00:26.276 --> 00:27.876
+And the AI obeys.
+
+00:28.512 --> 00:31.349
+Mukhauta stops everything, and asks you first.
+
+00:31.698 --> 00:32.898
+You refuse.
+
+00:36.156 --> 00:37.680
+The AI was fooled.
+
+00:37.700 --> 00:39.279
+The PAN stayed safe.
+
+00:39.450 --> 00:43.951
+On a public Hinglish test, Mukhauta hid ninety percent of private values.
+
+00:44.020 --> 00:46.367
+Microsoft Presidio hid seventy eight.
+
+00:46.466 --> 00:48.429
+Mukhauta. Find it on GitHub.
