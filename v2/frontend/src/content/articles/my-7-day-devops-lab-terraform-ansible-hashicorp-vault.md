@@ -1,5 +1,3 @@
-![DevOps Terraform & Ansible Lab Hero](devops-lab-hero)
-
 # Why I Built This Lab
 
 I was tired of clicking around the AWS Management Console every time I wanted to test something. Clicking through screens to create an EC2 instance, attaching security groups, downloading SSH keys, and typing `apt-get install` commands manually felt slow and error-prone. If anything went wrong or if I wanted to recreate the setup, I had to do it all over again from scratch.

@@ -112,7 +112,7 @@ function ToTop({ chat }) {
   )
 }
 
-export default function Layout({ page, curtain, chat, greeting = GREETING, footerStyle, back, className = '', children }) {
+export default function Layout({ page, curtain, chat, greeting = GREETING, footerStyle, className = '', children }) {
   const { toggleTheme } = useSite()
   const [menuOpen, setMenuOpen] = useState(false)
   const root = useRef(null)
@@ -166,11 +166,7 @@ export default function Layout({ page, curtain, chat, greeting = GREETING, foote
         <header style={{ position: 'fixed', top: '0', left: '0', right: '0', zIndex: '70', background: 'color-mix(in srgb, var(--bg) 78%, transparent)', backdropFilter: 'blur(12px)', WebkitBackdropFilter: 'blur(12px)', borderBottom: '1px solid var(--line)' }}>
           <div className="wrap" style={{ height: '76px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '24px' }}>
             <Brand href="/" aria-label="Portfolio, Shlok Bam home page" />
-            {back
-              ? <A className="mono hide-lg ul" href={back[0]} style={{ color: 'var(--muted)' }}>← {back[1]}</A>
-              : (
-                <span className="hide-lg"><HeaderClock /></span>
-              )}
+            <span className="hide-lg"><HeaderClock /></span>
             <div style={{ display: 'flex', gap: '10px', alignItems: 'center' }}>
               <A className="pill mono hide-sm" href={RESUME_PAGE} style={{ height: '44px', padding: '0 18px', borderRadius: '999px', border: '1px solid var(--line)', display: 'inline-flex', alignItems: 'center', gap: '8px' }}>
                 Résumé{' '}

@@ -1,5 +1,3 @@
-![DailyDiff](dailydiff-team-cover)
-
 ## The problem
 
 Developer news is mostly press releases, small version updates and the same story five times. Finding the few things worth your time can take an hour.

@@ -10,7 +10,6 @@ import './Article.css'
 
 // The one format for every long read. `post` is its entry in content/writing.js; `body` is the article
 // itself, made from Markdown before the build (scripts/articles.mjs).
-const SCENE = { ai: 'embed', devops: 'graph', web: 'nn' }
 const LOCAL = POSTS.filter((p) => p.slug)
 const DATE = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })
 
@@ -78,10 +77,10 @@ export default function Article({ post, body }) {
   }
 
   return (
-    <Layout page="writing" className="article" back={project ? ['/work', 'All work'] : ['/writing', 'All writing']} curtain={post.tag} chat greeting="Want the short version of this article? Ask me." footerStyle="padding: 56px 0 36px; border-top: 1px solid var(--line)">
+    <Layout page="writing" className="article" curtain={post.tag} chat greeting="Want the short version of this article? Ask me." footerStyle="padding: 56px 0 36px; border-top: 1px solid var(--line)">
       <article>
         <header id="top" className="dots a-hero">
-          <AIBackdrop kind={post.scene || SCENE[post.group]} />
+          <AIBackdrop kind={post.scene} />
           <div className="wrap">
             <span className="mono fade a-kick" style={{ '--d': '.2s' }}><A className="ul" href={project ? '/work' : '/writing'}>{project ? 'Work' : 'Writing'}</A> / {post.tag}</span>
             <h1 className="fade" style={{ '--d': '.3s' }}>

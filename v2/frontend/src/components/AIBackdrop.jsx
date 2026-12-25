@@ -15,6 +15,10 @@ const SCENES = {
   tokens: () => import('../lib/scenes/tokens.js'),
   attention: () => import('../lib/scenes/attention.js')
 }
+// the articles' backgrounds share one file, so only article pages download it
+for (const k of ['mask', 'chunks', 'trace', 'routes', 'hub', 'layers', 'fifo', 'diff', 'review', 'roster', 'interview', 'chart', 'pipeline']) {
+  SCENES[k] = () => import('../lib/scenes/articles.js').then((m) => ({ default: m[k] }))
+}
 
 const TOKENS = ['bg', 'surface', 'line', 'text', 'muted', 'muted2', 'accent']
 

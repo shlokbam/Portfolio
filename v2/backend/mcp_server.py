@@ -143,7 +143,7 @@ def build(get_content: Callable[[], Awaitable[dict]], fetch_activity: Callable[[
     ) -> dict:
         """Full details of one of Shlok's projects: what it does and how it is built, results and metrics,
         highlights, tech stack, rank, live GitHub details, and links (live demo, code, blog post, portfolio page,
-        and the case study for DailyDiff). The name is matched case-insensitively, ignoring punctuation: first
+        and caseStudy, the full page, for Mukhauta and DailyDiff). The name is matched case-insensitively, ignoring punctuation: first
         exactly against the project name, slug or GitHub repository name, then as part of a name ("workforce"
         finds the Enterprise Workforce Training Platform). If no featured project matches, his public GitHub
         repositories are tried and GitHub's details are returned with a note. If nothing matches, the result is
@@ -164,7 +164,7 @@ def build(get_content: Callable[[], Awaitable[dict]], fetch_activity: Callable[[
         p = found
         out = {**_project_card(p, repos), 'rank': p['rank'], 'badge': p['badge'], 'categories': p['categories'],
                'details': p['details'] or p['summary'], 'highlights': p['highlights'], 'links': p['links']}
-        if p['slug'] == 'dailydiff':
+        if '#' not in p['links']['page']:  # it has its own page (Mukhauta, DailyDiff)
             out['caseStudy'] = p['links']['page']
         return out
 
@@ -216,7 +216,7 @@ def build(get_content: Callable[[], Awaitable[dict]], fetch_activity: Callable[[
     async def get_writing(
         topic: Annotated[str, Field(description='Only posts about this: case-insensitive, matched as part of the topic tag, title or summary. Examples: "Agents", "RAG", "DevOps", "MCP". Empty for all posts.')] = '',
     ) -> dict:
-        """Shlok's writing, newest first: his technical blog posts (journal: title, date, topic tag, summary,
+        """Shlok's writing, newest first: his technical articles, all on this site (title, date, topic tag, summary,
         link) and his LinkedIn series "Not What You Think" (short posts on common misconceptions about LLMs,
         each with part, arc, date, topic, title, summary and link, plus the series' arcs and their status).
         The topic filter is case-insensitive and matches part of a post's topic, title or summary in both

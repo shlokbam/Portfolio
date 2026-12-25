@@ -1,6 +1,4 @@
-![Inventory System Hero Banner](inventory-hero)
-
-# Before We Start — The Problem with Traditional Inventory Software
+# The Problem with Traditional Inventory Software
 
 Managing inventory for small and medium retail businesses is deceptively complex. Most existing software solutions either fall into two extremes:
 1. **Overly bloated ERP systems**: Costing thousands of dollars with complex interfaces that require weeks of staff training.

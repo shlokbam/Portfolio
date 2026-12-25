@@ -126,3 +126,14 @@ test('Mukhauta and DailyDiff lead the five flagships', () => {
   assert.deepEqual(cards, flag.map((p) => p.title))
   assert.ok(page('/work').includes('id="enterprise-workforce-training-platform"'), 'the LMS keeps its row')
 })
+
+test('articles open with the text: no box on top, and the clock stays in the header', () => {
+  for (const w of onSite) {
+    const html = page(w.url.slice(data.site.length))
+    const header = html.match(/<header style[\s\S]*?<\/header>/)[0]
+    assert.doesNotMatch(html, /a-cover/, w.url)
+    assert.match(header, /IST/, w.url)
+    assert.doesNotMatch(header, /All w(riting|ork)/, w.url)
+    assert.match(html, /class="a-body">(<aside[\s\S]*?<\/aside>)?<div>/, w.url + ' starts with text')
+  }
+})

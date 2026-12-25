@@ -1,6 +1,4 @@
-![DataLens AI Data Analyst Banner](datalens-hero)
-
-# Before We Start — Why I Built This
+# Why I Built This
 
 I've been getting into AI APIs lately. And like most people who just discovered that you can call a language model from Python in three lines of code, I immediately wanted to do something actually useful with it.
 

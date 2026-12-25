@@ -26,8 +26,8 @@ test('headings become h2 and h3 with ids that never repeat', () => {
 })
 
 test('a drawing becomes its own part, and an unknown one stops the build', () => {
-  const { parts } = renderArticle('Hi\n\n![Drawing](mockvue-hero)\n\nBye')
-  assert.deepEqual(parts.map((p) => p.art || 'html'), ['html', 'mockvue-hero', 'html'])
+  const { parts } = renderArticle('Hi\n\n![Drawing](mockvue-architecture)\n\nBye')
+  assert.deepEqual(parts.map((p) => p.art || 'html'), ['html', 'mockvue-architecture', 'html'])
   assert.throws(() => renderArticle('![x](no-such-drawing)'), /no-such-drawing/)
 })
 
@@ -54,4 +54,16 @@ test('a "simple version" quote becomes a plain-words note', () => {
 test('a diagram drawn with lines is labelled as one', () => {
   assert.match(htmlOf('```\nA\n├─ B\n```'), />Diagram</)
   assert.match(htmlOf('```\nplain\n```'), />Text</)
+})
+
+test('article titles are short, and no two articles share a background', async () => {
+  const { POSTS } = await import('../src/content/writing.js')
+  for (const p of POSTS) {
+    assert.ok(p.title.length <= 50, `${p.title.length} characters: ${p.title}`)
+    assert.ok(p.title.split(':')[0].length <= 18, 'big part too long: ' + p.title)
+    assert.ok(p.scene, 'no background: ' + p.title)
+  }
+  assert.equal(new Set(POSTS.map((p) => p.scene)).size, POSTS.length)
+  const elsewhere = ['nn', 'embed', 'gd', 'train', 'cv', 'graph', 'tokens'] // the other pages' backgrounds
+  assert.deepEqual(POSTS.filter((p) => elsewhere.includes(p.scene)), [])
 })

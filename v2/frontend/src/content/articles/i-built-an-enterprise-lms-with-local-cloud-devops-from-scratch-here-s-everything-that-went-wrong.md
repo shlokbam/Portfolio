@@ -1,5 +1,3 @@
-![Building Eagle LMS Banner](eagle-lms-hero)
-
 **By Shlok Bam — Project Lead, Eagle LMS**  
 **Academic Guide:** Mrs. Pallavi Malji Khalde  
 **Industry Mentors:** Mr. Manish Godse & Mr. Shashikant Sir, Eagle Industrial Services Pvt. Ltd.  

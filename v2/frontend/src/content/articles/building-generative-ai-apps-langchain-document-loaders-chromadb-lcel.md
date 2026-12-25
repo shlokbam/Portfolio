@@ -1,5 +1,3 @@
-![Generative AI LCEL Hero](genai-hero)
-
 # Overview of My Practice Repository
 
 Generative AI is moving fast, and the best way to understand how document loaders, vector stores, and custom agents work is to build them yourself.

@@ -650,7 +650,7 @@ app.router.routes.insert(1, Route('/mcp', endpoint=_mcp_app.routes[0].endpoint, 
 # the old pages in returning visitors' browsers is replaced by one that removes itself.
 
 SITE_URL = os.getenv('SITE_URL', 'https://shlokbam.in').rstrip('/')
-V2_PAGES = {'about', 'work', 'work/dailydiff', 'journey', 'recognition', 'community', 'writing', 'contact', 'resume', 'ai'}
+V2_PAGES = {'about', 'work', 'work/dailydiff', 'work/mukhauta', 'journey', 'recognition', 'community', 'writing', 'contact', 'resume', 'ai'}
 V1_MOVED = {
     'download-resume': '/static/Resume/Shlok_Bam_Resume.pdf',
     'static/Resume/Shlok_Bam_VIT.pdf': '/static/Resume/Shlok_Bam_Resume.pdf',

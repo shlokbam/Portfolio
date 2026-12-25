@@ -1,5 +1,3 @@
-![Mukhauta](mukhauta-cover)
-
 ## The problem
 
 People type private things into AI chats: their name, their phone number, their PAN. An AI agent makes this riskier. It reads web pages, calls tools and sends emails, so a private detail can travel much further than the chat box.

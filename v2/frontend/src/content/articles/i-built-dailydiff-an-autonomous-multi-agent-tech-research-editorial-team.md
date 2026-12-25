@@ -1,6 +1,4 @@
-![DailyDiff Hero Banner](dailydiff-hero)
-
-# Before We Start — Why I Built This
+# Why I Built This
 
 Every morning as a software developer, I faced the same routine: opening Hacker News, GitHub Trending, Dev.to, and Twitter, wading through hundreds of clickbait articles, 15-minute AI wrappers, and rehashed marketing posts just to find 2 or 3 genuine engineering updates.
 

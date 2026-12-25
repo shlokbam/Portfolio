@@ -1,6 +1,4 @@
-![MockVue AI Powered Mock Interview Banner](mockvue-hero)
-
-# Before We Start — Why I Built This
+# Why I Built This
 
 I was preparing for campus placements. And I kept reading about companies like JPMorgan, Goldman Sachs, and TCS using AI-powered video assessment platforms for first-round interviews. You record yourself answering questions. An AI grades you. You never even speak to a human until the second round.
 

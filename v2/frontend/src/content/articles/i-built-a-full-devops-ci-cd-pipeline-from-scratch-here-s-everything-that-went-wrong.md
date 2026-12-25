@@ -1,6 +1,4 @@
-![DevOps Pipeline Hero Graphic](devops-hero)
-
-# Before We Start — Why I Built This
+# Why I Built This
 
 I'm learning DevOps. And like most people learning DevOps, I was drowning in theory. I knew what Docker *was*. I could explain CI/CD in an interview. But I hadn't actually built a full pipeline from scratch.
 

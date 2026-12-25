@@ -1,5 +1,3 @@
-![MCP Model Context Protocol Hero](mcp-hero)
-
 # Why MCP Caught My Attention
 
 Whenever I tried connecting AI models to local databases, API services, or custom scripts, I had to write custom function calling code for every single platform. If I wanted the same tool in Claude Desktop, Cursor IDE, or a custom Python chatbot, I had to rewrite the integration over and over again.

@@ -1,5 +1,3 @@
-![LangSmith LLM Observability Hero](langsmith-hero)
-
 # Why I Started Using LangSmith
 
 When an AI chain fails, hallucinates, or takes 10 seconds to respond, trying to guess what happened by reading console print statements is painful.

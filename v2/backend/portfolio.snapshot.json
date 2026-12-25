@@ -1148,98 +1148,98 @@
   ],
   "writing": [
     {
-      "title": "Mukhauta: a mask for your data before it meets the AI",
+      "title": "Mukhauta: your data wears a mask",
       "date": "Dec 2026",
       "topic": "AI privacy",
       "summary": "A privacy guardrail for AI chats and agents, built for India first: what it hides, how a web page fooled the AI, and honest test results.",
       "url": "https://shlokbam.in/work/mukhauta"
     },
     {
-      "title": "DailyDiff: a newsroom of agents that must prove every sentence",
+      "title": "DailyDiff: every sentence needs proof",
       "date": "Dec 2026",
       "topic": "Multi-agent AI",
       "summary": "How a team of AI agents turns 50 to 60 developer headlines into five checked stories, what went wrong on the way, and the scores, weak ones included.",
       "url": "https://shlokbam.in/work/dailydiff"
     },
     {
-      "title": "Building generative AI apps with LangChain: document loaders, text splitters, ChromaDB and LCEL",
+      "title": "LangChain basics: loaders, ChromaDB and LCEL",
       "date": "Sep 2026",
       "topic": "RAG",
       "summary": "Hands-on RAG practice: loaders, splitters, ChromaDB vector stores and LCEL runnables.",
       "url": "https://shlokbam.in/writing/building-generative-ai-apps-langchain-document-loaders-chromadb-lcel"
     },
     {
-      "title": "My LangSmith learning log: tracing, debugging and optimising LLM chains and RAG pipelines",
+      "title": "LangSmith: seeing inside LLM chains",
       "date": "Sep 2026",
       "topic": "LLMOps",
       "summary": "Tracking prompts, latency and token costs in LangSmith, and tuning a PDF RAG pipeline over 4 iterations.",
       "url": "https://shlokbam.in/writing/my-langsmith-learning-log-tracing-debugging-optimizing-llm-chains-rag"
     },
     {
-      "title": "Hands-on agentic AI with LangGraph: sequential, parallel and conditional state workflows",
+      "title": "LangGraph: three workflow patterns",
       "date": "Aug 2026",
       "topic": "Agents",
       "summary": "Stateful LangGraph workflows, from parallel essay graders to equation solvers and sentiment routers.",
       "url": "https://shlokbam.in/writing/hands-on-agentic-ai-langgraph-sequential-parallel-conditional-workflows"
     },
     {
-      "title": "Exploring the Model Context Protocol: AI tools, Streamlit clients and emailmd assistants",
+      "title": "MCP: one protocol for every AI tool",
       "date": "Aug 2026",
       "topic": "MCP",
       "summary": "Custom FastMCP servers, emailmd API tools and an interactive Streamlit chatbot client.",
       "url": "https://shlokbam.in/writing/exploring-model-context-protocol-mcp-ai-tools-streamlit-emailmd"
     },
     {
-      "title": "My 7-day DevOps lab: learning Terraform, Ansible and HashiCorp Vault by building real infrastructure",
+      "title": "7-day DevOps lab: Terraform, Ansible and Vault",
       "date": "Aug 2026",
       "topic": "DevOps",
       "summary": "From clicking around the AWS console to Terraform modules, S3 state locking, Ansible playbooks and Vault secrets.",
       "url": "https://shlokbam.in/writing/my-7-day-devops-lab-terraform-ansible-hashicorp-vault"
     },
     {
-      "title": "Designing a real-time inventory system with FIFO stock reduction, PDF invoicing and Telegram webhooks",
+      "title": "Inventory system: oldest stock goes first",
       "date": "Jul 2026",
       "topic": "Architecture",
       "summary": "FIFO batch allocation, concurrency-safe PostgreSQL transactions, ReportLab invoices and instant Telegram alerts.",
       "url": "https://shlokbam.in/writing/designing-a-real-time-enterprise-inventory-system-with-fifo-stock-reduction-automated-pdf-invoicing-and-telegram-webhooks"
     },
     {
-      "title": "I built DailyDiff: an autonomous multi-agent tech research and editorial team",
+      "title": "DailyDiff v1: how it began",
       "date": "Jun 2026",
       "topic": "Agents",
       "summary": "How the LangGraph editorial pipeline filters technical noise into sharp 5-point developer briefs.",
       "url": "https://shlokbam.in/writing/i-built-dailydiff-an-autonomous-multi-agent-tech-research-editorial-team"
     },
     {
-      "title": "Building an autonomous multi-agent research and fact-auditing system with LangChain, Mistral and RAG",
+      "title": "ResearchOS: agents that check each other",
       "date": "May 2026",
       "topic": "Agents",
       "summary": "An async pipeline that crawls the web, cleans pages, drafts reports, audits facts and indexes vectors in Pinecone.",
       "url": "https://shlokbam.in/writing/building-an-autonomous-multi-agent-ai-research-fact-auditing-system-with-langchain-mistral-and-rag"
     },
     {
-      "title": "Building Eagle LMS: leading an industry-sponsored full-stack project from napkin to production",
+      "title": "Eagle LMS: from napkin to production",
       "date": "Apr 2026",
       "topic": "Full-stack",
       "summary": "Leading a team of five on a dual-role web and React Native app with dynamic watermarking and phase-based unlocking.",
       "url": "https://shlokbam.in/writing/i-built-an-enterprise-lms-with-local-cloud-devops-from-scratch-here-s-everything-that-went-wrong"
     },
     {
-      "title": "I built an AI-powered mock interview platform: everything that went wrong",
+      "title": "MockVue: everything that went wrong",
       "date": "Apr 2026",
       "topic": "AI & React",
       "summary": "The story of MockVue: AI feedback, live code execution and analytics, and every wrong turn on the way.",
       "url": "https://shlokbam.in/writing/i-built-an-ai-powered-mock-interview-platform-from-scratch-here-s-everything-that-went-wrong"
     },
     {
-      "title": "I built an AI data analyst app from scratch: how I taught a Flask app to think",
+      "title": "DataLens: teaching a Flask app to think",
       "date": "Mar 2026",
       "topic": "AI & Flask",
       "summary": "The build log behind AI Data Analyst: turning raw datasets into LLM-generated insights, charts and summaries.",
       "url": "https://shlokbam.in/writing/i-built-an-ai-data-analyst-app-from-scratch-here-s-how-i-taught-a-flask-app-to-think"
     },
     {
-      "title": "I built a full DevOps CI/CD pipeline from scratch: everything that went wrong",
+      "title": "CI/CD pipeline: everything that went wrong",
       "date": "Mar 2026",
       "topic": "DevOps",
       "summary": "Docker, Jenkins, Terraform and AWS EC2: what it actually took to ship a Flask app end to end.",
@@ -1360,7 +1360,7 @@
       "emmabostian/developer-portfolios",
       "punkpeye/awesome-remote-mcp-servers"
     ],
-    "updated": "2026-12-25T14:46:53.417Z",
+    "updated": "2026-12-25T15:01:10.363Z",
     "merged": 22,
     "inReview": 12,
     "closed": 2,

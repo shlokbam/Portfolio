@@ -1,5 +1,3 @@
-![Agentic AI LangGraph Hero](agentic-hero)
-
 # Moving Beyond Simple AI Chains
 
 When I first started learning AI development, everything was a linear chain: `Input -> Prompt -> LLM -> Output`. 

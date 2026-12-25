@@ -1,6 +1,4 @@
-![Multi-Agent Research Hero Banner](multiagent-hero)
-
-# Before We Start — Why Single-Prompt LLMs Fail at Deep Research
+# Why Single-Prompt LLMs Fail at Deep Research
 
 Ask ChatGPT or any standard LLM to write a comprehensive technical research report on a complex topic like *"Advances in Fusion Reactor Core Containment"*.
 
