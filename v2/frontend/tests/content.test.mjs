@@ -15,3 +15,43 @@ test('the old CGPA is gone', () => {
     ...files(path.join(root, '../backend'), /\.py$/)]
   assert.deepEqual(all.filter((f) => /\b9\.01\b/.test(fs.readFileSync(f, 'utf8'))).map((f) => path.relative(root, f)), [])
 })
+
+// ---- articles
+const { renderArticle } = await import('../scripts/articles.mjs').catch(() => ({ renderArticle: () => ({ parts: [], headings: [] }) }))
+const htmlOf = (md) => renderArticle(md).parts.map((p) => p.html || '').join('')
+
+test('headings become h2 and h3 with ids that never repeat', () => {
+  const { headings } = renderArticle('# A\n\n## B\n\n### C\n\n## B')
+  assert.deepEqual(headings, [{ id: 'a', text: 'A', level: 2 }, { id: 'b', text: 'B', level: 2 }, { id: 'c', text: 'C', level: 3 }, { id: 'b-2', text: 'B', level: 2 }])
+})
+
+test('a drawing becomes its own part, and an unknown one stops the build', () => {
+  const { parts } = renderArticle('Hi\n\n![Drawing](mockvue-hero)\n\nBye')
+  assert.deepEqual(parts.map((p) => p.art || 'html'), ['html', 'mockvue-hero', 'html'])
+  assert.throws(() => renderArticle('![x](no-such-drawing)'), /no-such-drawing/)
+})
+
+test('wide tables scroll inside their own box', () => {
+  assert.match(htmlOf('| a | b |\n|---|---|\n| 1 | 2 |'), /<div class="a-scroll"[^>]*><table>/)
+})
+
+test('HTML written in an article is shown as text, never run', () => {
+  const html = htmlOf('Use `<script>` here\n\n<img src=x onerror=alert(1)>\n\n[x](javascript:alert(1))')
+  assert.doesNotMatch(html, /<script|<img|href="javascript/)
+  assert.match(html, /&lt;script&gt;/)
+})
+
+test('code keeps its exact text and gets a label', () => {
+  const html = htmlOf('```python\nx = "<b>" # hi\n```')
+  assert.match(html, />Python</)
+  assert.equal(html.match(/<code[^>]*>([\s\S]*?)<\/code>/)[1].replace(/<[^>]+>/g, '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"'), 'x = "<b>" # hi')
+})
+
+test('a "simple version" quote becomes a plain-words note', () => {
+  assert.match(htmlOf('> 💡 **Simple version:** like a bouncer.'), /class="a-note"[\s\S]*In plain words[\s\S]*like a bouncer\./)
+})
+
+test('a diagram drawn with lines is labelled as one', () => {
+  assert.match(htmlOf('```\nA\n├─ B\n```'), />Diagram</)
+  assert.match(htmlOf('```\nplain\n```'), />Text</)
+})

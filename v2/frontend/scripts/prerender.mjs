@@ -19,8 +19,10 @@ const manifestFile = path.join(dist, '.vite', 'manifest.json')
 const manifest = JSON.parse(fs.readFileSync(manifestFile, 'utf8'))
 fs.rmSync(path.join(dist, '.vite'), { recursive: true, force: true })
 const chunkFor = (route) => {
-  const entry = manifest['src/pages/' + pageFor(route).file + '.jsx']
-  return entry ? `<link rel="modulepreload" crossorigin href="/${entry.file}">` : ''
+  const P = pageFor(route)
+  // an article also needs its text
+  return ['src/pages/' + P.file + '.jsx', P.data && 'src/' + P.data].map((k) => manifest[k]).filter(Boolean)
+    .map((entry) => `<link rel="modulepreload" crossorigin href="/${entry.file}">`).join('')
 }
 const template = fs.readFileSync(path.join(dist, 'index.html'), 'utf8')
 if (!template.includes('<!--head:start-->') || !template.includes('<div id="root"></div>')) {

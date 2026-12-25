@@ -1182,7 +1182,7 @@
       "date": "Apr 2026",
       "topic": "AI & React",
       "summary": "The story of MockVue: AI feedback, live code execution and analytics, and every wrong turn on the way.",
-      "url": "https://journal-murex-three.vercel.app/journal/i-built-an-ai-powered-mock-interview-platform-from-scratch-here-s-everything-that-went-wrong"
+      "url": "https://shlokbam.in/writing/i-built-an-ai-powered-mock-interview-platform-from-scratch-here-s-everything-that-went-wrong"
     },
     {
       "title": "I built an AI data analyst app from scratch: how I taught a Flask app to think",
@@ -1313,7 +1313,7 @@
       "emmabostian/developer-portfolios",
       "punkpeye/awesome-remote-mcp-servers"
     ],
-    "updated": "2026-12-25T14:31:54.042Z",
+    "updated": "2026-12-25T14:35:35.800Z",
     "merged": 22,
     "inReview": 12,
     "closed": 2,

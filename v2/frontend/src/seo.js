@@ -2,6 +2,7 @@
 // and by the client to update tags on in-app navigation. No browser APIs here.
 import { PROJECTS } from './content/projects.js'
 import { DAILYDIFF } from './content/dailydiff.js'
+import { POSTS } from './content/writing.js'
 
 const PERSON_DESC = 'AI / Generative AI engineer from Pune, India shipping agentic and LLM-powered systems to production: multi-agent pipelines, LLM-as-judge evaluation, RAG and full-stack products. At PharmaACE Innovations (Associate AI Engineer from January 2027), B.Tech IT at VIT Pune (9.11 CGPA), co-inventor on three patents.'
 
@@ -71,6 +72,11 @@ export const PAGES = {
     name: 'Privacy',
     card: 'home'
   }
+}
+
+// the articles on this site (content/writing.js)
+for (const p of POSTS.filter((x) => x.slug)) {
+  PAGES[p.href] = { title: p.title + ' | Shlok Bam', description: p.blurb, name: p.title, parent: '/writing', card: 'writing', published: p.published }
 }
 
 export const NOT_FOUND = { title: 'Page not found | Shlok Bam', description: 'This page does not exist. Explore Shlok Bam’s work, journey and contact details instead.', noindex: true }
@@ -151,6 +157,18 @@ function jsonLd(pathname, site) {
       }))
     })
   }
+  if (meta.published) {
+    graph.push({
+      '@type': 'BlogPosting',
+      headline: meta.name,
+      description: meta.description,
+      datePublished: meta.published,
+      inLanguage: 'en',
+      image: site + '/og/' + meta.card + '.jpg',
+      author: { '@id': site + '/#person' },
+      mainEntityOfPage: { '@id': url + '#webpage' }
+    })
+  }
   if (pathname === '/work/dailydiff') {
     graph.push({
       '@type': 'SoftwareApplication',
@@ -184,7 +202,7 @@ export function headTags(pathname, site) {
   if (!meta.noindex) {
     tags.push(
       `<link rel="canonical" href="${url}" />`,
-      '<meta property="og:type" content="' + (pathname === '/' ? 'profile' : 'website') + '" />',
+      '<meta property="og:type" content="' + (pathname === '/' ? 'profile' : meta.published ? 'article' : 'website') + '" />',
       '<meta property="og:site_name" content="Shlok Bam" />',
       '<meta property="og:locale" content="en_IN" />',
       `<meta property="og:url" content="${url}" />`,

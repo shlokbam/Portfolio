@@ -79,7 +79,10 @@ export const POSTS = [
     group: 'ai',
     title: 'I built an AI-powered mock interview platform: everything that went wrong',
     blurb: 'The story of MockVue: AI feedback, live code execution and analytics, and every wrong turn on the way.',
-    href: 'https://journal-murex-three.vercel.app/journal/i-built-an-ai-powered-mock-interview-platform-from-scratch-here-s-everything-that-went-wrong'
+    published: '2026-04-05',
+    repo: 'shlokbam/MockVue',
+    slug: 'i-built-an-ai-powered-mock-interview-platform-from-scratch-here-s-everything-that-went-wrong',
+    href: '/writing/i-built-an-ai-powered-mock-interview-platform-from-scratch-here-s-everything-that-went-wrong'
   },
   {
     date: 'Mar 2026',

@@ -30,7 +30,7 @@ export default function CaseStudy() {
   ]
   const log = lines.map(([tag, msg], i) => ({ tag, msg, style: '--i: ' + i + '; --w: ' + (tag.length + msg.length + 2) + 'ch' }))
   return (
-    <Layout page="casestudy" back curtain="Case study" chat greeting="Curious how the DailyDiff agents hand off work? Ask me." footerStyle="padding: 56px 0 36px; border-top: 1px solid var(--line)">
+    <Layout page="casestudy" back={['/work', 'Back to all work']} curtain="Case study" chat greeting="Curious how the DailyDiff agents hand off work? Ask me." footerStyle="padding: 56px 0 36px; border-top: 1px solid var(--line)">
       <section id="top" className="dots" style={{ position: "relative", paddingTop: "168px", paddingBottom: "56px", borderBottom: "1px solid var(--line)" }}>
         <AIBackdrop kind="agents" />
         <div className="wrap">

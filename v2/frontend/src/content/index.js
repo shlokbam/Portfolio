@@ -60,7 +60,7 @@ export function portfolio(site) {
     certifications: CERTIFICATIONS.map((c) => ({ title: c.title, issuer: c.org, date: c.date, summary: c.desc, url: url(c.href) }))
       .concat(MORE_CERTIFICATIONS.map((c) => ({ title: c.title, issuer: 'Microsoft & LinkedIn Learning', date: 'Mar 2024', summary: c.desc, url: url(c.href) }))),
     community: STORIES.map((s) => ({ title: s.title, role: s.role, when: s.year, summary: s.desc, tags: s.tags, link: url(s.link) })),
-    writing: POSTS.map((p) => ({ title: p.title, date: p.date, topic: p.tag, summary: p.blurb, url: p.href })),
+    writing: POSTS.map((p) => ({ title: p.title, date: p.date, topic: p.tag, summary: p.blurb, url: url(p.href) })),
     series: { name: SERIES.name, tag: SERIES.tag, about: SERIES.about, where: 'LinkedIn', follow: SERIES.follow, page: url('/writing#series'),
       arcs: ARCS.map((a) => ({ number: a.n, name: a.name, status: a.status })),
       posts: SERIES_POSTS.map((p) => ({ part: p.part, arc: p.arc, date: p.date, topic: p.topic, title: p.title, summary: p.summary, url: p.url })) },

@@ -1,3 +1,5 @@
+import { POSTS } from './content/writing.js'
+
 // Every page is its own chunk, so a visitor downloads only the page they open. A page's module is
 // loaded before it renders: all of them before prerendering (entry-server preload), the current one
 // before hydration (main.jsx), the rest once the browser is idle. Links (components/A.jsx) also load
@@ -30,6 +32,19 @@ export const ROUTE_PAGES = [
   ['/ai', page('Ai', () => import('./pages/Ai'))],
   ['/privacy', page('Privacy', () => import('./pages/Privacy'))]
 ]
+
+// Articles share one page; each brings its own text, so opening one doesn't download the others.
+// The page counts as loaded only when both have arrived.
+const TEXTS = import.meta.glob('./generated/articles/*.json', { import: 'default' })
+const ARTICLES = POSTS.filter((p) => p.slug).map((post) => {
+  const file = `./generated/articles/${post.slug}.json`
+  const P = page('Article', () => Promise.all([import('./pages/Article'), TEXTS[file]()])
+    .then(([m, body]) => ({ default: () => <m.default key={post.slug} post={post} body={body} /> })))
+  P.data = file.slice(2)
+  return [post.href, P]
+})
+const MAIN = ROUTE_PAGES.map(([, P]) => P)
+ROUTE_PAGES.push(...ARTICLES)
 export const NotFound = page('NotFound', () => import('./pages/NotFound'))
 
 const ALL = ROUTE_PAGES.map(([, P]) => P).concat(NotFound)
@@ -41,3 +56,4 @@ export function pageFor(pathname) {
 }
 
 export const loadAllPages = () => Promise.all(ALL.map((P) => P.load()))
+export const loadMainPages = () => Promise.all(MAIN.concat(NotFound).map((P) => P.load())) // all but the articles

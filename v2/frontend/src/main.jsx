@@ -2,7 +2,7 @@ import { StrictMode } from 'react'
 import { createRoot, hydrateRoot } from 'react-dom/client'
 import { BrowserRouter } from 'react-router-dom'
 import App from './App'
-import { pageFor, loadAllPages } from './routes'
+import { pageFor, loadMainPages } from './routes'
 import { trackLinks } from './lib/track'
 import './styles/fonts.css'
 import 'lenis/dist/lenis.css'
@@ -23,6 +23,6 @@ const idle = window.requestIdleCallback || ((fn) => setTimeout(fn, 1500))
 pageFor(location.pathname).load().finally(() => {
   if (root.hasChildNodes()) hydrateRoot(root, app)
   else createRoot(root).render(app)
-  idle(() => loadAllPages().catch(() => {}))
+  idle(() => loadMainPages().catch(() => {}))
 })
 trackLinks()

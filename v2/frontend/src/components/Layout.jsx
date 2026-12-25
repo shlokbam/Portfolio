@@ -112,7 +112,7 @@ function ToTop({ chat }) {
   )
 }
 
-export default function Layout({ page, curtain, chat, greeting = GREETING, footerStyle, back, children }) {
+export default function Layout({ page, curtain, chat, greeting = GREETING, footerStyle, back, className = '', children }) {
   const { toggleTheme } = useSite()
   const [menuOpen, setMenuOpen] = useState(false)
   const root = useRef(null)
@@ -157,7 +157,7 @@ export default function Layout({ page, curtain, chat, greeting = GREETING, foote
   }))
 
   return (
-    <div className={'pg-' + page}>
+    <div className={'pg-' + page + (className && ' ' + className)}>
       <div className="sb" ref={root} onMouseMove={onMove}>
         <a className="skip mono" href="#main">Skip to content</a>
         <div className="prog" style={{ position: 'fixed', top: '0', left: '0', right: '0', height: '2px', background: 'var(--accent)', zIndex: '80' }} />
@@ -167,7 +167,7 @@ export default function Layout({ page, curtain, chat, greeting = GREETING, foote
           <div className="wrap" style={{ height: '76px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '24px' }}>
             <Brand href="/" aria-label="Portfolio, Shlok Bam home page" />
             {back
-              ? <A className="mono hide-lg ul" href="/work" style={{ color: 'var(--muted)' }}>← Back to all work</A>
+              ? <A className="mono hide-lg ul" href={back[0]} style={{ color: 'var(--muted)' }}>← {back[1]}</A>
               : (
                 <span className="hide-lg"><HeaderClock /></span>
               )}

@@ -50,3 +50,25 @@ test('the assistant and MCP data have the new CGPA', () => {
   assert.equal(profile.stats.cgpa, '9.11 / 10')
   assert.match(profile.education, /9\.11 \/ 10/)
 })
+
+// ---- articles
+const data = JSON.parse(read('portfolio.json'))
+const onSite = data.writing.filter((w) => w.url.startsWith(data.site + '/writing/'))
+
+test('every article on the site is a complete page', () => {
+  assert.ok(onSite.length >= 1, 'no articles on the site yet')
+  const map = read('sitemap.xml')
+  for (const w of onSite) {
+    const route = w.url.slice(data.site.length)
+    const html = page(route)
+    assert.equal((html.match(/<h1[ >]/g) || []).length, 1, route + ': one h1')
+    assert.ok(html.includes(`<link rel="canonical" href="${w.url}"`), route + ': canonical')
+    assert.match(html, /"@type":"BlogPosting"/, route)
+    assert.match(html, /"datePublished":"2026-\d\d-\d\d"/, route)
+    assert.ok(map.includes(`<loc>${w.url}</loc>`), route + ': sitemap')
+    const words = html.replace(/<script[\s\S]*?<\/script>|<[^>]+>/g, ' ').split(/\s+/).length
+    assert.ok(words > 500, route + ': text is in the page')
+    const ids = [...html.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1])
+    assert.equal(new Set(ids).size, ids.length, route + ': an id is used twice')
+  }
+})
