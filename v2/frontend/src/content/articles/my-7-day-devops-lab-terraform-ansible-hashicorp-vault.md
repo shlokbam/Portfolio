@@ -1,4 +1,4 @@
-![DevOps Terraform & Ansible Lab Hero](devops-hero)
+![DevOps Terraform & Ansible Lab Hero](devops-lab-hero)
 
 # Why I Built This Lab
 

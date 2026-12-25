@@ -72,3 +72,9 @@ test('every article on the site is a complete page', () => {
     assert.equal(new Set(ids).size, ids.length, route + ': an id is used twice')
   }
 })
+
+test('all 12 journal articles live here now, and nothing points at the old journal', () => {
+  assert.equal(onSite.filter((w) => w.url.includes('/writing/')).length, 12)
+  const old = fs.readdirSync(dist, { recursive: true }).filter((f) => /\.(html|js|json|txt|xml)$/.test(f) && read(f).includes('journal-murex'))
+  assert.deepEqual(old, [])
+})

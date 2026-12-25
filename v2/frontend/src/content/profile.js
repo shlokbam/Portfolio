@@ -36,6 +36,6 @@ export const PROFILE = {
     x: 'https://x.com/shlok_bam',
     leetcode: 'https://leetcode.com/u/shlokbam05/',
     codechef: 'https://www.codechef.com/users/shlokbam',
-    journal: 'https://journal-murex-three.vercel.app/journal'
+    journal: '/writing'
   }
 }

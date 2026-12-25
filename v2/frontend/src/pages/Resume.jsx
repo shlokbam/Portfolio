@@ -8,7 +8,7 @@ import './Resume.css'
 // search engines and applicant-tracking systems can read it; it prints as a clean page too.
 // When the PDF changes, change this to match it exactly.
 const PDF = '/static/Resume/Shlok_Bam_Resume.pdf'
-const JOURNAL = 'https://journal-murex-three.vercel.app/journal/'
+const JOURNAL = '/writing/'
 
 const EXPERIENCE = [
   {

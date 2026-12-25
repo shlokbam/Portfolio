@@ -112,7 +112,7 @@ Raw scraped links contain massive duplicates and low-effort promotional posts. T
   - `INTEGRATE`: Production-ready tool or critical security update.
   - `WATCH`: Promising technology worth tracking.
   - `READ`: Foundational architecture paper or engineering postmortem.
-- **Editor Agent**: Enforces **ELI5** (Explain Like I'm 5) readability standards, limits output to a maximum of $\le 5$ curated items, and prepends a bold 1-sentence **TL;DR** summary.
+- **Editor Agent**: Enforces **ELI5** (Explain Like I'm 5) readability standards, limits output to a maximum of 5 curated items, and prepends a bold 1-sentence **TL;DR** summary.
 
 ---
 

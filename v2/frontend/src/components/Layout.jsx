@@ -18,7 +18,7 @@ const PAGES = [
   ['03', 'Journey', '/journey', 'Work · lead · study', 'journey'],
   ['04', 'Recognition', '/recognition', 'Patents & awards', 'recognition'],
   ['05', 'Community', '/community', 'Beyond code', 'community'],
-  ['06', 'Writing', '/writing', 'Journal', 'writing'],
+  ['06', 'Writing', '/writing', 'Articles & build logs', 'writing'],
   ['07', 'Contact', '/contact', "Let's talk", 'contact']
 ]
 

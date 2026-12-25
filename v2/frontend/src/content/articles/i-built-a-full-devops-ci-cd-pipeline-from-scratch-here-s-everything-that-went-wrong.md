@@ -1,4 +1,4 @@
-![DevOps Pipeline Hero Graphic](hero-banner)
+![DevOps Pipeline Hero Graphic](devops-hero)
 
 # Before We Start — Why I Built This
 

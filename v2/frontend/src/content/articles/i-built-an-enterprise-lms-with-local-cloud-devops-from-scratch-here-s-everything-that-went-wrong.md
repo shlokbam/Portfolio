@@ -1,6 +1,4 @@
-![Building Eagle LMS Banner](hero-banner)
-
-# Building Eagle LMS: How I Led a Full-Stack Industry-Sponsored Project from Napkin to Production
+![Building Eagle LMS Banner](eagle-lms-hero)
 
 **By Shlok Bam — Project Lead, Eagle LMS**  
 **Academic Guide:** Mrs. Pallavi Malji Khalde  

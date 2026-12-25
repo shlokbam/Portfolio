@@ -59,7 +59,7 @@
       "x": "https://x.com/shlok_bam",
       "leetcode": "https://leetcode.com/u/shlokbam05/",
       "codechef": "https://www.codechef.com/users/shlokbam",
-      "journal": "https://journal-murex-three.vercel.app/journal"
+      "journal": "https://shlokbam.in/writing"
     }
   },
   "now": {
@@ -118,7 +118,7 @@
         "page": "https://shlokbam.in/work/dailydiff",
         "live": "https://dailydiff.in/",
         "code": "https://github.com/shlokbam/DailyDiff",
-        "blog": "https://journal-murex-three.vercel.app/journal/i-built-dailydiff-an-autonomous-multi-agent-tech-research-editorial-team"
+        "blog": "https://shlokbam.in/writing/i-built-dailydiff-an-autonomous-multi-agent-tech-research-editorial-team"
       }
     },
     {
@@ -149,7 +149,7 @@
         "page": "https://shlokbam.in/work#researchos",
         "live": "https://multi-agent-ai-research-system-six.vercel.app/",
         "code": "https://github.com/shlokbam/Multi_Agent_AI_Research_System",
-        "blog": "https://journal-murex-three.vercel.app/journal/building-an-autonomous-multi-agent-ai-research-fact-auditing-system-with-langchain-mistral-and-rag"
+        "blog": "https://shlokbam.in/writing/building-an-autonomous-multi-agent-ai-research-fact-auditing-system-with-langchain-mistral-and-rag"
       }
     },
     {
@@ -182,7 +182,7 @@
         "page": "https://shlokbam.in/work#enterprise-workforce-training-platform",
         "live": "",
         "code": "https://github.com/shlokbam/lms",
-        "blog": "https://journal-murex-three.vercel.app/journal/i-built-an-enterprise-lms-with-local-cloud-devops-from-scratch-here-s-everything-that-went-wrong"
+        "blog": "https://shlokbam.in/writing/i-built-an-enterprise-lms-with-local-cloud-devops-from-scratch-here-s-everything-that-went-wrong"
       }
     },
     {
@@ -277,7 +277,7 @@
         "page": "https://shlokbam.in/work#mockvue",
         "live": "https://mock-vue.vercel.app/",
         "code": "https://github.com/shlokbam/MockVue",
-        "blog": "https://journal-murex-three.vercel.app/journal/i-built-an-ai-powered-mock-interview-platform-from-scratch-here-s-everything-that-went-wrong"
+        "blog": "https://shlokbam.in/writing/i-built-an-ai-powered-mock-interview-platform-from-scratch-here-s-everything-that-went-wrong"
       }
     },
     {
@@ -469,7 +469,7 @@
       "highlights": [
         "LLM-generated insights from raw datasets",
         "Auto charts and summaries",
-        "Written up in the journal"
+        "Written up as an article"
       ],
       "tech": [
         "Flask",
@@ -481,7 +481,7 @@
         "page": "https://shlokbam.in/work#ai-data-analyst",
         "live": "",
         "code": "https://github.com/shlokbam/ai-data-analyst",
-        "blog": "https://journal-murex-three.vercel.app/journal/i-built-an-ai-data-analyst-app-from-scratch-here-s-how-i-taught-a-flask-app-to-think"
+        "blog": "https://shlokbam.in/writing/i-built-an-ai-data-analyst-app-from-scratch-here-s-how-i-taught-a-flask-app-to-think"
       }
     },
     {
@@ -512,7 +512,7 @@
         "page": "https://shlokbam.in/work#ci-cd-for-flask",
         "live": "",
         "code": "https://github.com/shlokbam/flask-todo-app",
-        "blog": "https://journal-murex-three.vercel.app/journal/i-built-a-full-devops-ci-cd-pipeline-from-scratch-here-s-everything-that-went-wrong"
+        "blog": "https://shlokbam.in/writing/i-built-a-full-devops-ci-cd-pipeline-from-scratch-here-s-everything-that-went-wrong"
       }
     },
     {
@@ -543,7 +543,7 @@
         "page": "https://shlokbam.in/work#7-day-devops-lab",
         "live": "",
         "code": "https://github.com/shlokbam/Devops-Terraform-Ansible-Lab",
-        "blog": "https://journal-murex-three.vercel.app/journal/my-7-day-devops-lab-terraform-ansible-hashicorp-vault"
+        "blog": "https://shlokbam.in/writing/my-7-day-devops-lab-terraform-ansible-hashicorp-vault"
       }
     },
     {
@@ -1119,63 +1119,63 @@
       "date": "Sep 2026",
       "topic": "RAG",
       "summary": "Hands-on RAG practice: loaders, splitters, ChromaDB vector stores and LCEL runnables.",
-      "url": "https://journal-murex-three.vercel.app/journal/building-generative-ai-apps-langchain-document-loaders-chromadb-lcel"
+      "url": "https://shlokbam.in/writing/building-generative-ai-apps-langchain-document-loaders-chromadb-lcel"
     },
     {
       "title": "My LangSmith learning log: tracing, debugging and optimising LLM chains and RAG pipelines",
       "date": "Sep 2026",
       "topic": "LLMOps",
       "summary": "Tracking prompts, latency and token costs in LangSmith, and tuning a PDF RAG pipeline over 4 iterations.",
-      "url": "https://journal-murex-three.vercel.app/journal/my-langsmith-learning-log-tracing-debugging-optimizing-llm-chains-rag"
+      "url": "https://shlokbam.in/writing/my-langsmith-learning-log-tracing-debugging-optimizing-llm-chains-rag"
     },
     {
       "title": "Hands-on agentic AI with LangGraph: sequential, parallel and conditional state workflows",
       "date": "Aug 2026",
       "topic": "Agents",
       "summary": "Stateful LangGraph workflows, from parallel essay graders to equation solvers and sentiment routers.",
-      "url": "https://journal-murex-three.vercel.app/journal/hands-on-agentic-ai-langgraph-sequential-parallel-conditional-workflows"
+      "url": "https://shlokbam.in/writing/hands-on-agentic-ai-langgraph-sequential-parallel-conditional-workflows"
     },
     {
       "title": "Exploring the Model Context Protocol: AI tools, Streamlit clients and emailmd assistants",
       "date": "Aug 2026",
       "topic": "MCP",
       "summary": "Custom FastMCP servers, emailmd API tools and an interactive Streamlit chatbot client.",
-      "url": "https://journal-murex-three.vercel.app/journal/exploring-model-context-protocol-mcp-ai-tools-streamlit-emailmd"
+      "url": "https://shlokbam.in/writing/exploring-model-context-protocol-mcp-ai-tools-streamlit-emailmd"
     },
     {
       "title": "My 7-day DevOps lab: learning Terraform, Ansible and HashiCorp Vault by building real infrastructure",
       "date": "Aug 2026",
       "topic": "DevOps",
       "summary": "From clicking around the AWS console to Terraform modules, S3 state locking, Ansible playbooks and Vault secrets.",
-      "url": "https://journal-murex-three.vercel.app/journal/my-7-day-devops-lab-terraform-ansible-hashicorp-vault"
+      "url": "https://shlokbam.in/writing/my-7-day-devops-lab-terraform-ansible-hashicorp-vault"
     },
     {
       "title": "Designing a real-time inventory system with FIFO stock reduction, PDF invoicing and Telegram webhooks",
       "date": "Jul 2026",
       "topic": "Architecture",
       "summary": "FIFO batch allocation, concurrency-safe PostgreSQL transactions, ReportLab invoices and instant Telegram alerts.",
-      "url": "https://journal-murex-three.vercel.app/journal/designing-a-real-time-enterprise-inventory-system-with-fifo-stock-reduction-automated-pdf-invoicing-and-telegram-webhooks"
+      "url": "https://shlokbam.in/writing/designing-a-real-time-enterprise-inventory-system-with-fifo-stock-reduction-automated-pdf-invoicing-and-telegram-webhooks"
     },
     {
       "title": "I built DailyDiff: an autonomous multi-agent tech research and editorial team",
       "date": "Jun 2026",
       "topic": "Agents",
       "summary": "How the LangGraph editorial pipeline filters technical noise into sharp 5-point developer briefs.",
-      "url": "https://journal-murex-three.vercel.app/journal/i-built-dailydiff-an-autonomous-multi-agent-tech-research-editorial-team"
+      "url": "https://shlokbam.in/writing/i-built-dailydiff-an-autonomous-multi-agent-tech-research-editorial-team"
     },
     {
       "title": "Building an autonomous multi-agent research and fact-auditing system with LangChain, Mistral and RAG",
       "date": "May 2026",
       "topic": "Agents",
       "summary": "An async pipeline that crawls the web, cleans pages, drafts reports, audits facts and indexes vectors in Pinecone.",
-      "url": "https://journal-murex-three.vercel.app/journal/building-an-autonomous-multi-agent-ai-research-fact-auditing-system-with-langchain-mistral-and-rag"
+      "url": "https://shlokbam.in/writing/building-an-autonomous-multi-agent-ai-research-fact-auditing-system-with-langchain-mistral-and-rag"
     },
     {
       "title": "Building Eagle LMS: leading an industry-sponsored full-stack project from napkin to production",
       "date": "Apr 2026",
       "topic": "Full-stack",
       "summary": "Leading a team of five on a dual-role web and React Native app with dynamic watermarking and phase-based unlocking.",
-      "url": "https://journal-murex-three.vercel.app/journal/i-built-an-enterprise-lms-with-local-cloud-devops-from-scratch-here-s-everything-that-went-wrong"
+      "url": "https://shlokbam.in/writing/i-built-an-enterprise-lms-with-local-cloud-devops-from-scratch-here-s-everything-that-went-wrong"
     },
     {
       "title": "I built an AI-powered mock interview platform: everything that went wrong",
@@ -1189,14 +1189,14 @@
       "date": "Mar 2026",
       "topic": "AI & Flask",
       "summary": "The build log behind AI Data Analyst: turning raw datasets into LLM-generated insights, charts and summaries.",
-      "url": "https://journal-murex-three.vercel.app/journal/i-built-an-ai-data-analyst-app-from-scratch-here-s-how-i-taught-a-flask-app-to-think"
+      "url": "https://shlokbam.in/writing/i-built-an-ai-data-analyst-app-from-scratch-here-s-how-i-taught-a-flask-app-to-think"
     },
     {
       "title": "I built a full DevOps CI/CD pipeline from scratch: everything that went wrong",
       "date": "Mar 2026",
       "topic": "DevOps",
       "summary": "Docker, Jenkins, Terraform and AWS EC2: what it actually took to ship a Flask app end to end.",
-      "url": "https://journal-murex-three.vercel.app/journal/i-built-a-full-devops-ci-cd-pipeline-from-scratch-here-s-everything-that-went-wrong"
+      "url": "https://shlokbam.in/writing/i-built-a-full-devops-ci-cd-pipeline-from-scratch-here-s-everything-that-went-wrong"
     }
   ],
   "series": {
@@ -1313,7 +1313,7 @@
       "emmabostian/developer-portfolios",
       "punkpeye/awesome-remote-mcp-servers"
     ],
-    "updated": "2026-12-25T14:35:35.800Z",
+    "updated": "2026-12-25T14:39:39.506Z",
     "merged": 22,
     "inReview": 12,
     "closed": 2,

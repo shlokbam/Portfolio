@@ -49,7 +49,7 @@ export function portfolio(site) {
         page: site + (slug(p.title) === 'dailydiff' ? '/work/dailydiff' : '/work#' + slug(p.title)),
         live: p.live,
         code: p.code,
-        blog: p.blog || ''
+        blog: url(p.blog)
       }
     })),
     experience: chapter('ch-work'),
