@@ -78,6 +78,30 @@ export default function Work() {
             <article className="hcard" style={{ width: "400px", minHeight: "500px", border: "1px solid var(--line)", borderRadius: "26px", background: "var(--surface)", padding: "24px", display: "flex", flexDirection: "column", position: "relative", overflow: "hidden" }}>
               <div className="disp" aria-hidden="true" style={{ position: "absolute", right: "18px", top: "8px", fontSize: "112px", color: "transparent", WebkitTextStroke: "1px var(--line)" }}>01</div>
               <div className="mono" style={{ display: "flex", gap: "10px", alignItems: "center" }}>
+                Open source · AI privacy
+              </div>
+              <div className="motif" style={{ flex: "1", display: "flex", alignItems: "center", justifyContent: "center", color: "var(--muted)", minHeight: "150px" }}>
+                <svg width="150" height="150" viewBox="0 0 220 220" fill="none" aria-hidden="true">
+                  <path d="M110 40 C84 22 58 20 34 26 C30 98 50 166 110 198 Z" fill="var(--accent)" />
+                  <path d="M110 40 C136 22 162 20 186 26 C190 98 170 166 110 198 Z" fill="currentColor" />
+                  <path className="blinkdot" style={{ "--d": "0s" }} d="M52 92 C66 76 84 78 96 92 C82 104 64 104 52 92 Z" fill="var(--surface)" />
+                  <path className="blinkdot" style={{ "--d": ".5s" }} d="M168 92 C154 76 136 78 124 92 C138 104 156 104 168 92 Z" fill="var(--surface)" />
+                </svg>
+              </div>
+              <h3 className="disp" style={{ margin: "0", fontSize: "42px" }}>Mukhauta</h3>
+              <p style={{ margin: "12px 0 0", color: "var(--muted)", fontSize: "15px", lineHeight: "1.55" }}>
+                A privacy guardrail for AI agents, built for India first. It hides Aadhaar, PAN and names before the AI reads them, and asks before anything private goes to someone new. 90.3% hidden on a public test, first run; Presidio: 77.9%.
+              </p>
+              <div className="mono" style={{ marginTop: "16px", color: "var(--muted)", lineHeight: "1.8" }}>Python · FastAPI · React · TypeScript · Groq · Pytest</div>
+              <div style={{ display: "flex", gap: "10px", flexWrap: "wrap", marginTop: "20px" }}>
+                <A className="pill mono" href="/work/mukhauta" style={{ height: "44px", padding: "0 18px", borderRadius: "999px", background: "var(--accent)", color: "var(--onaccent)", display: "inline-flex", alignItems: "center" }}>Read more →</A>
+                <A className="pill mono" href="https://pypi.org/project/mukhauta/" style={{ height: "44px", padding: "0 18px", borderRadius: "999px", border: "1px solid var(--text)", display: "inline-flex", alignItems: "center" }}>PyPI ↗</A>
+                <A className="pill mono" href="https://github.com/shlokbam/mukhauta" style={{ height: "44px", padding: "0 18px", borderRadius: "999px", border: "1px solid var(--line)", display: "inline-flex", alignItems: "center" }}>Code ↗</A>
+              </div>
+            </article>
+            <article className="hcard" style={{ width: "400px", minHeight: "500px", border: "1px solid var(--line)", borderRadius: "26px", background: "var(--surface)", padding: "24px", display: "flex", flexDirection: "column", position: "relative", overflow: "hidden" }}>
+              <div className="disp" aria-hidden="true" style={{ position: "absolute", right: "18px", top: "8px", fontSize: "112px", color: "transparent", WebkitTextStroke: "1px var(--line)" }}>02</div>
+              <div className="mono" style={{ display: "flex", gap: "10px", alignItems: "center" }}>
                 <span style={{ width: "6px", height: "6px", borderRadius: "50%", background: "#2fd47a" }} />
                 Live · Agents
               </div>
@@ -93,11 +117,11 @@ export default function Work() {
               </div>
               <h3 className="disp" style={{ margin: "0", fontSize: "42px" }}>DailyDiff</h3>
               <p style={{ margin: "12px 0 0", color: "var(--muted)", fontSize: "15px", lineHeight: "1.55" }}>
-                A live LangGraph pipeline over 7 sources that emails a fact-checked brief three times a week: {DAILYDIFF.briefs} briefs, {DAILYDIFF.editions} editions. LLM calls cut from up to 22 to 4, behind a fail-closed publish gate.
+                A newsroom of AI agents that turns 50 to 60 developer headlines into five checked stories, three times a week: {DAILYDIFF.briefs} briefs, {DAILYDIFF.editions} editions. Its new team needs an exact quote behind every sentence.
               </p>
               <div className="mono" style={{ marginTop: "16px", color: "var(--muted)", lineHeight: "1.8" }}>LangGraph · LangChain · FastAPI · Groq · Mistral · Neon Postgres · React · GitHub Actions</div>
               <div style={{ display: "flex", gap: "10px", flexWrap: "wrap", marginTop: "20px" }}>
-                <A className="pill mono" href="/work/dailydiff" style={{ height: "44px", padding: "0 18px", borderRadius: "999px", background: "var(--accent)", color: "var(--onaccent)", display: "inline-flex", alignItems: "center" }}>Case study →</A>
+                <A className="pill mono" href="/work/dailydiff" style={{ height: "44px", padding: "0 18px", borderRadius: "999px", background: "var(--accent)", color: "var(--onaccent)", display: "inline-flex", alignItems: "center" }}>Read more →</A>
                 {demoState(avail, "https://dailydiff.in/") === 'down'
                   ? <span className="pill mono" title={DEMO_NOTE.down} style={{ height: "44px", padding: "0 18px", borderRadius: "999px", border: "1px dashed var(--line)", color: "var(--muted)", display: "inline-flex", alignItems: "center" }}>Offline</span>
                   : <A className="pill mono" href="https://dailydiff.in/" title={DEMO_NOTE[demoState(avail, "https://dailydiff.in/")]} style={{ height: "44px", padding: "0 18px", borderRadius: "999px", border: "1px solid var(--text)", display: "inline-flex", alignItems: "center" }}>{DEMO_LABEL[demoState(avail, "https://dailydiff.in/")]} ↗</A>}
@@ -105,7 +129,7 @@ export default function Work() {
               </div>
             </article>
             <article className="hcard" style={{ width: "400px", minHeight: "500px", border: "1px solid var(--line)", borderRadius: "26px", background: "var(--surface)", padding: "24px", display: "flex", flexDirection: "column", position: "relative", overflow: "hidden" }}>
-              <div className="disp" aria-hidden="true" style={{ position: "absolute", right: "18px", top: "8px", fontSize: "112px", color: "transparent", WebkitTextStroke: "1px var(--line)" }}>02</div>
+              <div className="disp" aria-hidden="true" style={{ position: "absolute", right: "18px", top: "8px", fontSize: "112px", color: "transparent", WebkitTextStroke: "1px var(--line)" }}>03</div>
               <div className="mono" style={{ display: "flex", gap: "10px", alignItems: "center" }}>
                 <span style={{ width: "6px", height: "6px", borderRadius: "50%", background: "#2fd47a" }} />
                 Live · Research
@@ -134,28 +158,6 @@ export default function Work() {
                   ? <span className="pill mono" title={DEMO_NOTE.down} style={{ height: "44px", padding: "0 18px", borderRadius: "999px", border: "1px dashed var(--line)", color: "var(--muted)", display: "inline-flex", alignItems: "center" }}>Offline</span>
                   : <A className="pill mono" href="https://multi-agent-ai-research-system-six.vercel.app/" title={DEMO_NOTE[demoState(avail, "https://multi-agent-ai-research-system-six.vercel.app/")]} style={{ height: "44px", padding: "0 18px", borderRadius: "999px", background: "var(--text)", color: "var(--bg)", display: "inline-flex", alignItems: "center" }}>{DEMO_LABEL[demoState(avail, "https://multi-agent-ai-research-system-six.vercel.app/")]} ↗</A>}
                 <A className="pill mono" href="https://github.com/shlokbam/Multi_Agent_AI_Research_System" style={{ height: "44px", padding: "0 18px", borderRadius: "999px", border: "1px solid var(--line)", display: "inline-flex", alignItems: "center" }}>Code ↗</A>
-              </div>
-            </article>
-            <article className="hcard" style={{ width: "400px", minHeight: "500px", border: "1px solid var(--line)", borderRadius: "26px", background: "var(--surface)", padding: "24px", display: "flex", flexDirection: "column", position: "relative", overflow: "hidden" }}>
-              <div className="disp" aria-hidden="true" style={{ position: "absolute", right: "18px", top: "8px", fontSize: "112px", color: "transparent", WebkitTextStroke: "1px var(--line)" }}>03</div>
-              <div className="mono" style={{ display: "flex", gap: "10px", alignItems: "center" }}>
-                <span style={{ padding: "4px 10px", borderRadius: "999px", background: "var(--text)", color: "var(--bg)" }}>Industry sponsored</span>
-              </div>
-              <div className="motif" style={{ flex: "1", display: "flex", alignItems: "center", justifyContent: "center", color: "var(--muted)", minHeight: "150px" }}>
-                <svg width="150" height="150" viewBox="0 0 220 220" fill="none" aria-hidden="true">
-                  <circle className="spin" style={{ "--dur": "14s" }} cx="110" cy="110" r="96" stroke="currentColor" strokeWidth="10" strokeDasharray="120 482" strokeLinecap="round" />
-                  <circle className="spin rev" style={{ "--dur": "9s" }} cx="110" cy="110" r="70" stroke="var(--accent)" strokeWidth="10" strokeDasharray="90 350" strokeLinecap="round" />
-                  <circle className="spin" style={{ "--dur": "6s" }} cx="110" cy="110" r="44" stroke="currentColor" strokeWidth="10" strokeDasharray="50 226" strokeLinecap="round" />
-                  <circle cx="110" cy="110" r="10" fill="var(--accent)" />
-                </svg>
-              </div>
-              <h3 className="disp" style={{ margin: "0", fontSize: "30px", lineHeight: ".92" }}>Enterprise Workforce Training Platform</h3>
-              <p style={{ margin: "12px 0 0", color: "var(--muted)", fontSize: "15px", lineHeight: "1.55" }}>
-                Cross-platform LMS with role-based dashboards for trainers and trainees, server-side PDF/video watermarking per trainee, JWT/bcrypt-secured routes, Terraform-provisioned S3 and a Jenkins CI/CD pipeline.
-              </p>
-              <div className="mono" style={{ marginTop: "16px", color: "var(--muted)", lineHeight: "1.8" }}>FastAPI · SQLAlchemy · MySQL · React · React Native · Docker · Terraform · AWS S3 · Jenkins</div>
-              <div style={{ display: "flex", gap: "10px", flexWrap: "wrap", marginTop: "20px" }}>
-                <A className="pill mono" href="https://github.com/shlokbam/lms" style={{ height: "44px", padding: "0 18px", borderRadius: "999px", background: "var(--text)", color: "var(--bg)", display: "inline-flex", alignItems: "center" }}>Code ↗</A>
               </div>
             </article>
             <article className="hcard" style={{ width: "400px", minHeight: "500px", border: "1px solid var(--line)", borderRadius: "26px", background: "var(--surface)", padding: "24px", display: "flex", flexDirection: "column", position: "relative", overflow: "hidden" }}>

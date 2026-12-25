@@ -3,7 +3,7 @@
 // content change goes live everywhere with one push. Paths become full URLs so an AI can open them.
 // Change the shape only together with backend/content.py, and bump `version` when you do.
 import { PROFILE } from './profile.js'
-import { PROJECTS, slug } from './projects.js'
+import { PROJECTS, slug, pageOf } from './projects.js'
 import { JOURNEY } from './journey.js'
 import { PATENTS, AWARDS, CERTIFICATIONS, MORE_CERTIFICATIONS } from './recognition.js'
 import { STORIES } from './community.js'
@@ -46,7 +46,7 @@ export function portfolio(site) {
       highlights: p.more,
       tech: p.tags.split(' · '),
       links: {
-        page: site + (slug(p.title) === 'dailydiff' ? '/work/dailydiff' : '/work#' + slug(p.title)),
+        page: site + pageOf(p),
         live: p.live,
         code: p.code,
         blog: url(p.blog)

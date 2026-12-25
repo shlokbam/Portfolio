@@ -1,9 +1,9 @@
 import A from './A'
 import { track } from '../lib/track'
-import { PROJECTS, slug } from '../content/projects'
+import { PROJECTS, pageOf } from '../content/projects'
 
 // Home "Selected work": the five flagship projects (the first five in content/projects.js) as rows that open
-// their place on the Work page (DailyDiff: its case study), so visitors who land on Home reach the work.
+// their own page or their place on the Work page, so visitors who land on Home reach the work.
 const FLAGSHIPS = 5
 
 export default function Flagships() {
@@ -23,7 +23,7 @@ export default function Flagships() {
         </div>
         <ol className="flag-list">
           {items.map((p, i) => {
-            const href = p.title === 'DailyDiff' ? '/work/dailydiff' : '/work#' + slug(p.title)
+            const href = pageOf(p)
             return (
               <li key={p.title}>
                 <A className="flag-row" href={href} onClick={() => track('home_project_click', { project: p.title })}>

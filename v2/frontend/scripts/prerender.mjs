@@ -64,7 +64,7 @@ fs.writeFileSync(path.join(dist, 'llms.txt'), `# Shlok Bam
 - Currently: at PharmaACE Innovations (intern from June 2026, Associate AI Engineer from January 2027), building healthcare-data and agentic AI pipelines for pharma clients.
 - Education: B.Tech in Information Technology, Vishwakarma Institute of Technology (VIT), Pune, 2023 to 2027 (expected). CGPA 9.11 / 10.
 - Leadership: Founding Chairperson of ITSA (Information Technology Students' Association), VIT Pune, July 2025 to June 2026.
-- ${portfolio(SITE).projects.length} projects. Flagships: DailyDiff (autonomous multi-agent tech curation, live at https://dailydiff.in), ResearchOS (multi-agent research), the Enterprise Workforce Training Platform (industry-sponsored), PaisaWise (personal finance from bank SMS) and PromptVault (prompt version control).
+- ${portfolio(SITE).projects.length} projects. Flagships: Mukhauta (a privacy guardrail for AI agents, built for India first, on PyPI), DailyDiff (a newsroom of AI agents, live at https://dailydiff.in), ResearchOS (multi-agent research), PaisaWise (personal finance from bank SMS) and PromptVault (prompt version control).
 - Patents: three as co-inventor. A YOLO-based wildlife-protection system (granted, CIPC South Africa), a fruit and vegetable quality classifier (filed, CIPC South Africa) and a TKPH tyre-health system (published, IPO India).
 - Awards: winner of INDOvateAI Sprint 2025 among 200+ teams; Google Arcade Diamond League.
 - Skills: Python, LangGraph, LangChain, RAG, multi-agent systems, LLM evaluation (DeepEval, LangSmith), FastAPI, React, PostgreSQL, AWS, Docker, Terraform.

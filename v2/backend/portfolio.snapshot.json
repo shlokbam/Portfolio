@@ -36,7 +36,7 @@
       ],
       [
         "Build",
-        "At PharmaACE Innovations he builds healthcare-data and agentic AI pipelines for pharma clients. Outside work: 24 projects across agents, evals, full-stack apps and cloud, and three patents as co-inventor."
+        "At PharmaACE Innovations he builds healthcare-data and agentic AI pipelines for pharma clients. Outside work: 25 projects across agents, evals, full-stack apps and cloud, and three patents as co-inventor."
       ]
     ],
     "stats": {
@@ -89,9 +89,42 @@
   },
   "projects": [
     {
+      "slug": "mukhauta",
+      "title": "Mukhauta",
+      "rank": 1,
+      "flagship": true,
+      "badge": "Flagship",
+      "field": "AI privacy",
+      "categories": [
+        "ai",
+        "web"
+      ],
+      "summary": "Privacy guardrail for AI agents, built for India first: hides Aadhaar, PAN and names before the AI reads them, and asks before private data goes to someone new.",
+      "details": "Open-source privacy guardrail for AI chats and agents, built for India first (the name is Hindi for mask). It finds private details in English, Hinglish and Hindi, swaps them for labels before the AI reads them, and swaps them back for the user. Rules outside the AI decide which tools and which receivers may get the real values, and it asks the person before sending private data to someone new, so a fooled AI can't approve its own request. Public Hinglish benchmark (598 values): 90.3% hidden on the first run vs 77.9% for Microsoft Presidio with its India IDs; 96.2% after fixes, which is not a blind score. On 17 AgentDojo data-theft attacks, assuming the AI is completely fooled, 36 of 155 private values were stolen on the first run and 16 after fixes, against all 155 with no guard. Known gaps: home addresses and some single first names. On PyPI: pip install mukhauta. Stack: Python, FastAPI, React, TypeScript, Groq, Pytest, GitHub Actions. Has its own page on the site.",
+      "highlights": [
+        "pip install mukhauta",
+        "90.3% of private values hidden vs 77.9% for Presidio (public Hinglish set, first run)",
+        "Rules decide which tool and which receiver get real values",
+        "Works with OpenAI, Claude, LangChain, LangGraph and Pydantic AI"
+      ],
+      "tech": [
+        "Python",
+        "FastAPI",
+        "React",
+        "TypeScript",
+        "Groq"
+      ],
+      "links": {
+        "page": "https://shlokbam.in/work/mukhauta",
+        "live": "",
+        "code": "https://github.com/shlokbam/mukhauta",
+        "blog": "https://shlokbam.in/work/mukhauta"
+      }
+    },
+    {
       "slug": "dailydiff",
       "title": "DailyDiff",
-      "rank": 1,
+      "rank": 2,
       "flagship": true,
       "badge": "Flagship",
       "field": "Agents",
@@ -99,13 +132,13 @@
         "ai",
         "web"
       ],
-      "summary": "Live LangGraph pipeline over 7 sources that emails a fact-checked brief 3× a week: 320 briefs, 71 editions.",
-      "details": "Autonomous multi-agent tech curation: a live LangGraph pipeline over 7 sources (including GitHub, Hacker News and Dev.to) that emails a fact-checked brief three times a week, 320 briefs across 71 editions so far. Cut LLM calls per run from up to 22 to 4 and added a fail-closed publish gate. Per-agent evals over 3 runs on 25 golden cases: the Skeptic rejected 6-7 of 7 noise items (3 of 7 before the fix), the Verifier caught 14-15 of 16 bad items, the Analyst matched 13-14 of 15 verdicts, and the Editor's 5 of 5 briefs passed structure checks. Stack: Python, LangGraph, LangChain, FastAPI, Groq, Mistral AI, PostgreSQL (Neon), React, Vite, GitHub Actions, Brevo. Has a full case study on the site.",
+      "summary": "A newsroom of AI agents that emails up to five checked developer stories 3× a week: 320 briefs, 71 editions.",
+      "details": "Autonomous multi-agent tech curation: LangGraph agents collect 50 to 60 developer headlines from 8 sources (including GitHub, Hacker News and Dev.to), check them and email up to five stories three times a week, 320 briefs across 71 editions so far, behind a fail-closed publish gate. From 28 December 2026 a team writes the scheduled editions: the Filter scores headlines, the Checker accepts stories and corrects every sentence, the Boss picks the final five and can send work back, and the Writer needs an exact quote for each sentence; at most 20 AI calls a run. The earlier pipeline was a straight line that had cut AI calls from up to 22 to 4 a run. Its evals of October 2026 (25 golden cases, 13 traps): 14 of 16 bad items caught, 13 of 15 verdicts matched, but 2 of 5 prompt injections got through. The new team has no scores from that suite yet. Stack: Python, LangGraph, LangChain, FastAPI, Groq, Mistral AI, PostgreSQL (Neon), React, Vite, GitHub Actions, Brevo. Has its own page on the site.",
       "highlights": [
-        "7 sources incl. GitHub, Hacker News, Dev.to",
+        "8 sources incl. GitHub, Hacker News, Dev.to",
         "320 briefs across 71 editions",
-        "LLM calls per run cut from 22 to 4",
-        "Per-agent evals on 25 golden cases"
+        "New team: an exact quote behind every sentence",
+        "Tested on 25 golden cases and 13 traps"
       ],
       "tech": [
         "LangGraph",
@@ -118,13 +151,13 @@
         "page": "https://shlokbam.in/work/dailydiff",
         "live": "https://dailydiff.in/",
         "code": "https://github.com/shlokbam/DailyDiff",
-        "blog": "https://shlokbam.in/writing/i-built-dailydiff-an-autonomous-multi-agent-tech-research-editorial-team"
+        "blog": "https://shlokbam.in/work/dailydiff"
       }
     },
     {
       "slug": "researchos",
       "title": "ResearchOS",
-      "rank": 2,
+      "rank": 3,
       "flagship": true,
       "badge": "Flagship",
       "field": "Agents",
@@ -150,39 +183,6 @@
         "live": "https://multi-agent-ai-research-system-six.vercel.app/",
         "code": "https://github.com/shlokbam/Multi_Agent_AI_Research_System",
         "blog": "https://shlokbam.in/writing/building-an-autonomous-multi-agent-ai-research-fact-auditing-system-with-langchain-mistral-and-rag"
-      }
-    },
-    {
-      "slug": "enterprise-workforce-training-platform",
-      "title": "Enterprise Workforce Training Platform",
-      "rank": 3,
-      "flagship": true,
-      "badge": "Industry-sponsored",
-      "field": "Full-stack",
-      "categories": [
-        "web",
-        "devops"
-      ],
-      "summary": "Industry-sponsored LMS: role-based trainer/trainee dashboards, per-trainee PDF/video watermarking, Terraform + Jenkins delivery.",
-      "details": "Industry-sponsored cross-platform LMS (also called Eagle LMS) with role-based dashboards for trainers and trainees (module creation, scheduling, assessments, progress tracking), delivered as a containerised React web app (Docker Compose) and a React Native app; Terraform-provisioned AWS S3 storage, JWT/bcrypt-secured routes, server-side PDF/video watermarking per trainee, and a Jenkins CI/CD pipeline. Shlok led a team of five. Has a project completion letter. Stack: Python, FastAPI, SQLAlchemy, MySQL, React, React Native, Docker, Terraform, AWS S3, Jenkins.",
-      "highlights": [
-        "Trainer & trainee role-based dashboards",
-        "Per-trainee PDF/video watermarking",
-        "Terraform AWS S3 + Jenkins CI/CD",
-        "Web (Docker Compose) + React Native app"
-      ],
-      "tech": [
-        "FastAPI",
-        "React",
-        "React Native",
-        "Terraform",
-        "Jenkins"
-      ],
-      "links": {
-        "page": "https://shlokbam.in/work#enterprise-workforce-training-platform",
-        "live": "",
-        "code": "https://github.com/shlokbam/lms",
-        "blog": "https://shlokbam.in/writing/i-built-an-enterprise-lms-with-local-cloud-devops-from-scratch-here-s-everything-that-went-wrong"
       }
     },
     {
@@ -250,9 +250,42 @@
       }
     },
     {
+      "slug": "enterprise-workforce-training-platform",
+      "title": "Enterprise Workforce Training Platform",
+      "rank": 6,
+      "flagship": false,
+      "badge": "Industry-sponsored",
+      "field": "Full-stack",
+      "categories": [
+        "web",
+        "devops"
+      ],
+      "summary": "Industry-sponsored LMS: role-based trainer/trainee dashboards, per-trainee PDF/video watermarking, Terraform + Jenkins delivery.",
+      "details": "Industry-sponsored cross-platform LMS (also called Eagle LMS) with role-based dashboards for trainers and trainees (module creation, scheduling, assessments, progress tracking), delivered as a containerised React web app (Docker Compose) and a React Native app; Terraform-provisioned AWS S3 storage, JWT/bcrypt-secured routes, server-side PDF/video watermarking per trainee, and a Jenkins CI/CD pipeline. Shlok led a team of five. Has a project completion letter. Stack: Python, FastAPI, SQLAlchemy, MySQL, React, React Native, Docker, Terraform, AWS S3, Jenkins.",
+      "highlights": [
+        "Trainer & trainee role-based dashboards",
+        "Per-trainee PDF/video watermarking",
+        "Terraform AWS S3 + Jenkins CI/CD",
+        "Web (Docker Compose) + React Native app"
+      ],
+      "tech": [
+        "FastAPI",
+        "React",
+        "React Native",
+        "Terraform",
+        "Jenkins"
+      ],
+      "links": {
+        "page": "https://shlokbam.in/work#enterprise-workforce-training-platform",
+        "live": "",
+        "code": "https://github.com/shlokbam/lms",
+        "blog": "https://shlokbam.in/writing/i-built-an-enterprise-lms-with-local-cloud-devops-from-scratch-here-s-everything-that-went-wrong"
+      }
+    },
+    {
       "slug": "mockvue",
       "title": "MockVue",
-      "rank": 6,
+      "rank": 7,
       "flagship": false,
       "badge": "Live",
       "field": "Full-stack",
@@ -283,7 +316,7 @@
     {
       "slug": "rag-evaluation-suite",
       "title": "RAG Evaluation Suite",
-      "rank": 7,
+      "rank": 8,
       "flagship": false,
       "badge": "Evals",
       "field": "Evals",
@@ -314,7 +347,7 @@
     {
       "slug": "agent-skills",
       "title": "Agent Skills",
-      "rank": 8,
+      "rank": 9,
       "flagship": false,
       "badge": "New",
       "field": "Agents",
@@ -343,7 +376,7 @@
     {
       "slug": "rag-pdf-hub",
       "title": "RAG PDF Hub",
-      "rank": 9,
+      "rank": 10,
       "flagship": false,
       "badge": "Live",
       "field": "Retrieval",
@@ -372,7 +405,7 @@
     {
       "slug": "genetic-seating-optimiser",
       "title": "Genetic Seating Optimiser",
-      "rank": 10,
+      "rank": 11,
       "flagship": false,
       "badge": "Live",
       "field": "Optimisation",
@@ -399,7 +432,7 @@
     {
       "slug": "predictive-maintenance",
       "title": "Predictive Maintenance",
-      "rank": 11,
+      "rank": 12,
       "flagship": false,
       "badge": "Live",
       "field": "ML",
@@ -427,7 +460,7 @@
     {
       "slug": "inventory-management",
       "title": "Inventory Management",
-      "rank": 12,
+      "rank": 13,
       "flagship": false,
       "badge": "Live",
       "field": "Full-stack",
@@ -457,7 +490,7 @@
     {
       "slug": "ai-data-analyst",
       "title": "AI Data Analyst",
-      "rank": 13,
+      "rank": 14,
       "flagship": false,
       "badge": "Build log",
       "field": "Analytics",
@@ -487,7 +520,7 @@
     {
       "slug": "ci-cd-for-flask",
       "title": "CI/CD for Flask",
-      "rank": 14,
+      "rank": 15,
       "flagship": false,
       "badge": "Build log",
       "field": "DevOps",
@@ -518,7 +551,7 @@
     {
       "slug": "7-day-devops-lab",
       "title": "7-Day DevOps Lab",
-      "rank": 15,
+      "rank": 16,
       "flagship": false,
       "badge": "Build log",
       "field": "DevOps",
@@ -549,7 +582,7 @@
     {
       "slug": "autovault",
       "title": "AutoVault",
-      "rank": 16,
+      "rank": 17,
       "flagship": false,
       "badge": "Serverless",
       "field": "Serverless",
@@ -579,7 +612,7 @@
     {
       "slug": "smart-tkph-monitor",
       "title": "Smart TKPH Monitor",
-      "rank": 17,
+      "rank": 18,
       "flagship": false,
       "badge": "IoT · ML",
       "field": "IoT · ML",
@@ -607,7 +640,7 @@
     {
       "slug": "formmate-ai",
       "title": "FormMate AI",
-      "rank": 18,
+      "rank": 19,
       "flagship": false,
       "badge": "Extension",
       "field": "Extension",
@@ -636,7 +669,7 @@
     {
       "slug": "indovate",
       "title": "Indovate",
-      "rank": 19,
+      "rank": 20,
       "flagship": false,
       "badge": "Fintech",
       "field": "Fintech",
@@ -665,7 +698,7 @@
     {
       "slug": "poaching-detection",
       "title": "Poaching Detection",
-      "rank": 20,
+      "rank": 21,
       "flagship": false,
       "badge": "Vision",
       "field": "Vision",
@@ -692,7 +725,7 @@
     {
       "slug": "notesvault",
       "title": "NotesVault",
-      "rank": 21,
+      "rank": 22,
       "flagship": false,
       "badge": "Web",
       "field": "Web",
@@ -720,7 +753,7 @@
     {
       "slug": "library-management",
       "title": "Library Management",
-      "rank": 22,
+      "rank": 23,
       "flagship": false,
       "badge": "Web",
       "field": "Web",
@@ -748,7 +781,7 @@
     {
       "slug": "sharelist",
       "title": "Sharelist",
-      "rank": 23,
+      "rank": 24,
       "flagship": false,
       "badge": "Web",
       "field": "Web",
@@ -775,7 +808,7 @@
     {
       "slug": "event-ticketing",
       "title": "Event Ticketing",
-      "rank": 24,
+      "rank": 25,
       "flagship": false,
       "badge": "Web",
       "field": "Web",
@@ -1327,7 +1360,7 @@
       "emmabostian/developer-portfolios",
       "punkpeye/awesome-remote-mcp-servers"
     ],
-    "updated": "2026-12-25T14:44:01.786Z",
+    "updated": "2026-12-25T14:46:06.898Z",
     "merged": 22,
     "inReview": 12,
     "closed": 2,

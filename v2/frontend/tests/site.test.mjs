@@ -113,3 +113,16 @@ test('the résumé page blog links open the two project pages', () => {
   assert.match(html, /href="\/work\/mukhauta"/)
   assert.match(html, /href="\/work\/dailydiff"/)
 })
+
+test('Mukhauta and DailyDiff lead the five flagships', () => {
+  const flag = data.projects.filter((p) => p.flagship)
+  assert.deepEqual(flag.map((p) => p.title), ['Mukhauta', 'DailyDiff', 'ResearchOS', 'PaisaWise', 'PromptVault'])
+  assert.equal(flag[0].links.page, data.site + '/work/mukhauta')
+  assert.equal(flag[1].links.page, data.site + '/work/dailydiff')
+  const home = page('/')
+  const at = ['/work/mukhauta', '/work/dailydiff', '/work#researchos'].map((h) => home.indexOf(`class="flag-row" href="${h}"`))
+  assert.ok(at[0] > 0 && at[0] < at[1] && at[1] < at[2], 'order on Home: ' + at)
+  const cards = [...page('/work').matchAll(/<article class="hcard"[\s\S]*?<h3[^>]*>([^<]+)</g)].map((m) => m[1])
+  assert.deepEqual(cards, flag.map((p) => p.title))
+  assert.ok(page('/work').includes('id="enterprise-workforce-training-platform"'), 'the LMS keeps its row')
+})

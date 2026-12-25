@@ -9,7 +9,7 @@ const PERSON_DESC = 'AI / Generative AI engineer from Pune, India shipping agent
 export const PAGES = {
   '/': {
     title: 'Shlok Bam | AI / Generative AI Engineer in Pune, India',
-    description: 'AI / Generative AI engineer in Pune shipping agentic and LLM-powered systems to production. Builder of DailyDiff, co-inventor on three patents.',
+    description: 'AI / Generative AI engineer in Pune shipping agentic and LLM-powered systems to production. Builder of Mukhauta and DailyDiff.',
     name: 'Home'
   },
   '/about': {
@@ -19,7 +19,7 @@ export const PAGES = {
   },
   '/work': {
     title: `Projects by Shlok Bam | ${PROJECTS.length} AI & Full-Stack Builds`,
-    description: `${PROJECTS.length} projects by Shlok Bam across AI agents, RAG, full-stack web, cloud and DevOps, including DailyDiff, ResearchOS and PaisaWise, with demos and code.`,
+    description: `${PROJECTS.length} projects by Shlok Bam across AI agents, RAG, full-stack web, cloud and DevOps, including Mukhauta, DailyDiff and ResearchOS, with code.`,
     name: 'Work'
   },
   '/journey': {
