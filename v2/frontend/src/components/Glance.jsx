@@ -46,7 +46,7 @@ function Projects() {
 
 // ring redraws and the number counts up again on hover
 function Cgpa() {
-  const [v, setV] = useState(9.01)
+  const [v, setV] = useState(9.11)
   const [k, setK] = useState(0)
   const raf = useRef(0)
   useEffect(() => () => cancelAnimationFrame(raf.current), [])
@@ -57,7 +57,7 @@ function Cgpa() {
     const t0 = performance.now()
     const step = (t) => {
       const p = Math.min(1, (t - t0) / 1100)
-      setV(9.01 * (1 - Math.pow(1 - p, 3)))
+      setV(9.11 * (1 - Math.pow(1 - p, 3)))
       if (p < 1) raf.current = requestAnimationFrame(step)
     }
     raf.current = requestAnimationFrame(step)
@@ -68,7 +68,7 @@ function Cgpa() {
         <svg viewBox="0 0 120 120">
           <circle className="ringdash" cx="60" cy="60" r="58" fill="none" stroke="var(--muted2)" strokeWidth="1" strokeDasharray="1 4.2" />
           <circle cx="60" cy="60" r="50" fill="none" stroke="var(--line)" strokeWidth="8" />
-          <circle key={k} className={'ringfill' + (k ? ' redraw' : '')} cx="60" cy="60" r="50" fill="none" stroke="var(--accent)" strokeWidth="8" strokeLinecap="round" pathLength="100" strokeDasharray="90.1 100" transform="rotate(-90 60 60)" />
+          <circle key={k} className={'ringfill' + (k ? ' redraw' : '')} cx="60" cy="60" r="50" fill="none" stroke="var(--accent)" strokeWidth="8" strokeLinecap="round" pathLength="100" strokeDasharray="91.1 100" transform="rotate(-90 60 60)" />
         </svg>
         <div className="disp ringnum">{v.toFixed(2)}</div>
         <div className="mono ringof">out of 10</div>

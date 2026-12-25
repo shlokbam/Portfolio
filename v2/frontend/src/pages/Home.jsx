@@ -102,7 +102,7 @@ export default function Home() {
             </div>
             <div style={{ padding: "20px 20px 0", borderLeft: "1px solid var(--line)" }}>
               <div className="mono" style={{ color: "var(--muted)" }}>Education</div>
-              <div style={{ marginTop: "8px", fontSize: "17px", fontWeight: "600" }}>B.Tech IT, VIT Pune · 9.01 CGPA</div>
+              <div style={{ marginTop: "8px", fontSize: "17px", fontWeight: "600" }}>B.Tech IT, VIT Pune · 9.11 CGPA</div>
             </div>
             <div style={{ padding: "20px 20px 0", borderLeft: "1px solid var(--line)" }}>
               <div className="mono" style={{ color: "var(--muted)" }}>Focus</div>

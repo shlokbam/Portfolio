@@ -119,7 +119,7 @@ export const JOURNEY = [
         role: 'B.Tech, Information Technology',
         org: 'Vishwakarma Institute of Technology, Pune',
         points: [
-          '9.01 / 10 CGPA, graduating May 2027.',
+          '9.11 / 10 CGPA, graduating May 2027.',
           'Active member of multiple technical and soft-skills clubs.',
           'Taking part in coding competitions and hackathons.'
         ],

@@ -19,7 +19,7 @@ const EXPERIENCE = [
     role: 'Intern', org: 'PharmaACE Innovations', when: 'June 2026 – December 2026',
     points: [
       'Engineered an NPI matching pilot (Python, Streamlit, Snowpark, rapidfuzz) for a Fortune 500 pharma client; auto-accepted 94% (163 of 174) of a real test batch and sent 11 records for review or rejection.',
-      'Built two brand-specific NL-to-SQL agents end to end, covering workflow design, domain-config prompts on live PostgreSQL/Redshift databases.',
+      'Built two brand-specific NL-to-SQL agents end to end, covering workflow design and domain-config prompts on live PostgreSQL/Redshift databases.',
       'Designed and built Agent Builder (Python, FastAPI), now used by the team to generate NL-to-SQL agent prompts in under 40 minutes instead of weeks, at ~85% accuracy vs 87% for hand-written prompts.'
     ]
   }
@@ -28,19 +28,19 @@ const EXPERIENCE = [
 const LEADERSHIP = [
   {
     role: 'Chairperson', org: 'Information Technology Student’s Association (ITSA), VIT Pune', when: 'July 2025 – June 2026',
-    points: ['Led a 50+ member student team as Chairperson; organized a department-wide AI workshop (500+ attendees), mock GD/PIs and an INR 1 lakh-budget event; built a QR attendance system used at an event with 750+ attendees.']
+    points: ['Led a 50+ member student team as Chairperson; organized a department-wide AI workshop (500+ attendees), mock GD/PIs and an INR 1 lakh budget event; built a QR attendance system used at an event with 750+ attendees.']
   }
 ]
 
 const PROJECTS = [
   {
-    name: 'Enterprise Workforce Training Platform',
-    links: [['Project Completion Letter', 'https://drive.google.com/file/d/1zk8QMcyoz0oRE8DoGNU6u3xcyiPSbhfa/view?usp=sharing'], ['GitHub', 'https://github.com/shlokbam/lms'], ['Blog', JOURNAL + 'i-built-an-enterprise-lms-with-local-cloud-devops-from-scratch-here-s-everything-that-went-wrong']],
+    name: 'Mukhauta: Privacy Guardrail for AI Agents',
+    links: [['GitHub', 'https://github.com/shlokbam/mukhauta']],
     points: [
-      'Developed a cross-platform LMS with role-based dashboards for trainers and trainees (module creation, scheduling, assessments, progress tracking), delivered as a containerized React web app (Docker Compose).',
-      'Provisioned cloud storage with Terraform, secured routes with JWT/bcrypt, added server-side PDF/video watermarking per trainee, and configured a Jenkins CI/CD pipeline.'
+      'Built a guardrail that replaces detected Aadhaar, PAN and names with labels before the LLM reads them, while rules outside the LLM decide which tools and receivers get the real values.',
+      'Hid 90% of supported private values on a public Hinglish benchmark (300 messages, first run) vs 78% for Microsoft Presidio; asks the user before sending private data to an unapproved receiver.'
     ],
-    tech: 'Python, FastAPI, SQLAlchemy, MySQL, ReactJS, React Native, Docker, Terraform, AWS S3, Jenkins'
+    tech: 'Python, FastAPI, React, TypeScript, Groq API, Pytest, GitHub Actions'
   },
   {
     name: 'DailyDiff: Autonomous Multi-Agent Tech Curation Platform',
@@ -138,7 +138,7 @@ export default function Resume() {
                 <span className="rs-when">(Sept 2023 – May 2027)</span>
               </div>
               <div className="rs-line">
-                <ul><li>CGPA: 9.01/10</li></ul>
+                <ul><li>CGPA: 9.11/10</li></ul>
                 <span className="rs-when">(Expected)</span>
               </div>
             </div>

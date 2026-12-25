@@ -26,7 +26,7 @@ const FACTS = [
   [PROJECTS.length + ' projects shipped, 5 of them flagships', 'Browse the work', '/work'],
   ['Founding Chair of ITSA: a 500+ attendee AI workshop', 'See the journey', '/journey'],
   ['100+ first-year students mentored', 'Meet the community', '/community'],
-  ['9.01 CGPA in IT at VIT Pune', 'See the journey', '/journey']
+  ['9.11 CGPA in IT at VIT Pune', 'See the journey', '/journey']
 ]
 
 // honest-ish: linear to 90% over the usual wait, then creeps towards 98%

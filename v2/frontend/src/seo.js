@@ -3,7 +3,7 @@
 import { PROJECTS } from './content/projects.js'
 import { DAILYDIFF } from './content/dailydiff.js'
 
-const PERSON_DESC = 'AI / Generative AI engineer from Pune, India shipping agentic and LLM-powered systems to production: multi-agent pipelines, LLM-as-judge evaluation, RAG and full-stack products. At PharmaACE Innovations (Associate AI Engineer from January 2027), B.Tech IT at VIT Pune (9.01 CGPA), co-inventor on three patents.'
+const PERSON_DESC = 'AI / Generative AI engineer from Pune, India shipping agentic and LLM-powered systems to production: multi-agent pipelines, LLM-as-judge evaluation, RAG and full-stack products. At PharmaACE Innovations (Associate AI Engineer from January 2027), B.Tech IT at VIT Pune (9.11 CGPA), co-inventor on three patents.'
 
 // Keep each description under 160 characters: search results cut off the rest.
 export const PAGES = {

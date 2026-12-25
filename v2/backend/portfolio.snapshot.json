@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-25",
   "site": "https://shlokbam.in",
   "profile": {
     "name": "Shlok Bam",
@@ -8,7 +8,7 @@
     "tagline": "I'm an IT student at VIT Pune who turns messy, real-world problems into systems that think, and ships them end to end: agents, retrieval, APIs, interfaces and the pipelines that deploy them.",
     "summary": "AI/Generative AI engineer with hands-on experience shipping agentic and LLM-powered systems to production, from multi-agent pipelines to LLM-as-judge evaluation frameworks, alongside full-stack (React/FastAPI) and DevOps (Docker/Terraform) delivery.",
     "current": "Associate AI Engineer at PharmaACE Innovations (from January 2027, after interning there since June 2026), on healthcare data and agentic AI pipelines for pharma clients.",
-    "education": "B.Tech in Information Technology, Vishwakarma Institute of Technology (VIT), Pune, Sept 2023 to May 2027 (expected). CGPA 9.01 / 10.",
+    "education": "B.Tech in Information Technology, Vishwakarma Institute of Technology (VIT), Pune, Sept 2023 to May 2027 (expected). CGPA 9.11 / 10.",
     "focus": [
       "Agentic AI",
       "LLM evaluation",
@@ -28,7 +28,7 @@
     "story": [
       [
         "Learn",
-        "Information Technology at VIT Pune: 9.01 / 10 CGPA, graduating May 2027. Programming, data-driven applications and cloud are where most of his curiosity goes."
+        "Information Technology at VIT Pune: 9.11 / 10 CGPA, graduating May 2027. Programming, data-driven applications and cloud are where most of his curiosity goes."
       ],
       [
         "Lead",
@@ -42,7 +42,7 @@
     "stats": {
       "googleArcadeBadges": "90+",
       "studentsMentored": "100+",
-      "cgpa": "9.01 / 10"
+      "cgpa": "9.11 / 10"
     },
     "contact": {
       "email": "shlokbam19103@gmail.com",
@@ -99,11 +99,11 @@
         "ai",
         "web"
       ],
-      "summary": "Live LangGraph pipeline over 7 sources that emails a fact-checked brief 3× a week: 311 briefs, 69 editions.",
-      "details": "Autonomous multi-agent tech curation: a live LangGraph pipeline over 7 sources (including GitHub, Hacker News and Dev.to) that emails a fact-checked brief three times a week, 311 briefs across 69 editions so far. Cut LLM calls per run from up to 22 to 4 and added a fail-closed publish gate. Per-agent evals over 3 runs on 25 golden cases: the Skeptic rejected 6-7 of 7 noise items (3 of 7 before the fix), the Verifier caught 14-15 of 16 bad items, the Analyst matched 13-14 of 15 verdicts, and the Editor's 5 of 5 briefs passed structure checks. Stack: Python, LangGraph, LangChain, FastAPI, Groq, Mistral AI, PostgreSQL (Neon), React, Vite, GitHub Actions, Brevo. Has a full case study on the site.",
+      "summary": "Live LangGraph pipeline over 7 sources that emails a fact-checked brief 3× a week: 320 briefs, 71 editions.",
+      "details": "Autonomous multi-agent tech curation: a live LangGraph pipeline over 7 sources (including GitHub, Hacker News and Dev.to) that emails a fact-checked brief three times a week, 320 briefs across 71 editions so far. Cut LLM calls per run from up to 22 to 4 and added a fail-closed publish gate. Per-agent evals over 3 runs on 25 golden cases: the Skeptic rejected 6-7 of 7 noise items (3 of 7 before the fix), the Verifier caught 14-15 of 16 bad items, the Analyst matched 13-14 of 15 verdicts, and the Editor's 5 of 5 briefs passed structure checks. Stack: Python, LangGraph, LangChain, FastAPI, Groq, Mistral AI, PostgreSQL (Neon), React, Vite, GitHub Actions, Brevo. Has a full case study on the site.",
       "highlights": [
         "7 sources incl. GitHub, Hacker News, Dev.to",
-        "311 briefs across 69 editions",
+        "320 briefs across 71 editions",
         "LLM calls per run cut from 22 to 4",
         "Per-agent evals on 25 golden cases"
       ],
@@ -915,7 +915,7 @@
       "when": "2023 → Now",
       "type": "Undergraduate",
       "points": [
-        "9.01 / 10 CGPA, graduating May 2027.",
+        "9.11 / 10 CGPA, graduating May 2027.",
         "Active member of multiple technical and soft-skills clubs.",
         "Taking part in coding competitions and hackathons."
       ],
@@ -1313,7 +1313,7 @@
       "emmabostian/developer-portfolios",
       "punkpeye/awesome-remote-mcp-servers"
     ],
-    "updated": "2026-12-22T07:51:11.956Z",
+    "updated": "2026-12-25T14:31:54.042Z",
     "merged": 22,
     "inReview": 12,
     "closed": 2,
@@ -1321,7 +1321,7 @@
       {
         "name": "yusufkaraaslan/Skill_Seekers",
         "url": "https://github.com/yusufkaraaslan/Skill_Seekers",
-        "stars": 15541,
+        "stars": 15550,
         "description": "Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection",
         "prs": [
           {
@@ -1339,7 +1339,7 @@
       {
         "name": "taylorwilsdon/google_workspace_mcp",
         "url": "https://github.com/taylorwilsdon/google_workspace_mcp",
-        "stars": 3687,
+        "stars": 3697,
         "description": "Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search & Drive with AI - Comprehensive Google Workspace MCP Server & CLI Tool",
         "prs": [
           {
@@ -1367,7 +1367,7 @@
       {
         "name": "mozilla-ai/any-llm",
         "url": "https://github.com/mozilla-ai/any-llm",
-        "stars": 2287,
+        "stars": 2289,
         "description": "Communicate with an LLM provider using a single interface",
         "prs": [
           {
@@ -1423,7 +1423,7 @@
       {
         "name": "pixeltable/pixeltable",
         "url": "https://github.com/pixeltable/pixeltable",
-        "stars": 1674,
+        "stars": 1677,
         "description": "Database and orchestration system for AI applications",
         "prs": [
           {
@@ -1441,8 +1441,8 @@
       {
         "name": "HKUDS/DeepTutor",
         "url": "https://github.com/HKUDS/DeepTutor",
-        "stars": 68658,
-        "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info",
+        "stars": 69183,
+        "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Home: https://deeptutor.info",
         "prs": [
           {
             "title": "fix: keep a code fence inside a fenced JSON string value",
@@ -1459,7 +1459,7 @@
       {
         "name": "trustgraph-ai/trustgraph",
         "url": "https://github.com/trustgraph-ai/trustgraph",
-        "stars": 3617,
+        "stars": 3635,
         "description": "Ontology native AI infrastructure with sovereign model harness. Context, governance, agents, open standards, and UI in one open source stack.",
         "prs": [
           {
@@ -1477,7 +1477,7 @@
       {
         "name": "openlit/openlit",
         "url": "https://github.com/openlit/openlit",
-        "stars": 3176,
+        "stars": 3182,
         "description": "Open-source intelligence layer for AI ROI: OpenTelemetry-native AI agent & LLM observability with evals, guardrails, prompt management, cost & GPU monitoring. Self-host free.",
         "prs": [
           {
@@ -1513,7 +1513,7 @@
       {
         "name": "apify/crawlee-python",
         "url": "https://github.com/apify/crawlee-python",
-        "stars": 9734,
+        "stars": 9739,
         "description": "Crawlee—A web scraping and browser automation library for Python to build reliable crawlers. Extract structured data with LLMs via Pydantic AI, or control the browser in natural language with Stagehand. Works with BeautifulSoup, Parsel, Playwright, and raw HTTP. Download HTML, PDF, images, and other files. Proxy rotation included.",
         "prs": [
           {
@@ -1541,7 +1541,7 @@
       {
         "name": "i-am-bee/beeai-framework",
         "url": "https://github.com/i-am-bee/beeai-framework",
-        "stars": 3469,
+        "stars": 3471,
         "description": "Build production-ready AI agents in both Python and Typescript.",
         "prs": [
           {
@@ -1559,7 +1559,7 @@
       {
         "name": "evalstate/fast-agent",
         "url": "https://github.com/evalstate/fast-agent",
-        "stars": 4009,
+        "stars": 4019,
         "description": "Code, Build and Evaluate agents - excellent Model and Skills/MCP/ACP/A2A Support",
         "prs": [
           {
@@ -1577,7 +1577,7 @@
       {
         "name": "docling-project/docling",
         "url": "https://github.com/docling-project/docling",
-        "stars": 72271,
+        "stars": 72437,
         "description": "Get your documents ready for gen AI",
         "prs": [
           {
@@ -1613,7 +1613,7 @@
       {
         "name": "open-compass/VLMEvalKit",
         "url": "https://github.com/open-compass/VLMEvalKit",
-        "stars": 4524,
+        "stars": 4528,
         "description": "Open-source evaluation toolkit of large multi-modality models (LMMs), support 220+ LMMs, 80+ benchmarks",
         "prs": [
           {
@@ -1631,7 +1631,7 @@
       {
         "name": "modelscope/evalscope",
         "url": "https://github.com/modelscope/evalscope",
-        "stars": 3844,
+        "stars": 3862,
         "description": "A streamlined and customizable framework for efficient large model (LLM, VLM, AIGC) evaluation and performance benchmarking.",
         "prs": [
           {
@@ -1669,7 +1669,7 @@
       {
         "name": "eosphoros-ai/DB-GPT",
         "url": "https://github.com/eosphoros-ai/DB-GPT",
-        "stars": 20435,
+        "stars": 20452,
         "description": "Open-Source Product for Controlled Data Agents",
         "prs": [
           {
@@ -1687,7 +1687,7 @@
       {
         "name": "headroomlabs-ai/headroom",
         "url": "https://github.com/headroomlabs-ai/headroom",
-        "stars": 82444,
+        "stars": 82582,
         "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
         "prs": [
           {
@@ -1705,7 +1705,7 @@
       {
         "name": "opensearch-project/opensearch-py",
         "url": "https://github.com/opensearch-project/opensearch-py",
-        "stars": 475,
+        "stars": 476,
         "description": "Python Client for OpenSearch",
         "prs": [
           {
@@ -1723,7 +1723,7 @@
       {
         "name": "oraios/serena",
         "url": "https://github.com/oraios/serena",
-        "stars": 32441,
+        "stars": 32520,
         "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
         "prs": [
           {
@@ -1741,7 +1741,7 @@
       {
         "name": "open-webui/mcpo",
         "url": "https://github.com/open-webui/mcpo",
-        "stars": 4448,
+        "stars": 4451,
         "description": "A simple, secure MCP-to-OpenAPI proxy server",
         "prs": [
           {
@@ -1759,7 +1759,7 @@
       {
         "name": "strands-agents/harness-sdk",
         "url": "https://github.com/strands-agents/harness-sdk",
-        "stars": 9559,
+        "stars": 9565,
         "description": "Build an agent harness and control it end-to-end. Open-source SDK for production AI agents in Python & TypeScript - any model, any cloud.",
         "prs": [
           {
@@ -1777,7 +1777,7 @@
       {
         "name": "isaacus-dev/semchunk",
         "url": "https://github.com/isaacus-dev/semchunk",
-        "stars": 674,
+        "stars": 675,
         "description": "A fast, lightweight and easy-to-use Python library for splitting text into semantically meaningful chunks.",
         "prs": [
           {
@@ -1795,7 +1795,7 @@
       {
         "name": "run-llama/llama_index",
         "url": "https://github.com/run-llama/llama_index",
-        "stars": 53349,
+        "stars": 53381,
         "description": "LlamaIndex is the document processing platform for AI",
         "prs": [
           {
@@ -1813,7 +1813,7 @@
       {
         "name": "truera/trulens",
         "url": "https://github.com/truera/trulens",
-        "stars": 3731,
+        "stars": 3734,
         "description": "Evaluation and Tracking for LLM Experiments and AI Agents",
         "prs": [
           {
@@ -1831,7 +1831,7 @@
       {
         "name": "open-compass/opencompass",
         "url": "https://github.com/open-compass/opencompass",
-        "stars": 7710,
+        "stars": 7720,
         "description": "OpenCompass is an LLM evaluation platform, supporting a wide range of models from OpenAI, Anthropic, Gemini, Qwen, GLM, DeepSeek, etc, across 100+ datasets covering knowledge, reasoning, coding, science, language, long-context, and safety.",
         "prs": [
           {
@@ -1849,7 +1849,7 @@
       {
         "name": "Unstructured-IO/unstructured",
         "url": "https://github.com/Unstructured-IO/unstructured",
-        "stars": 16018,
+        "stars": 16029,
         "description": "Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for transforming complex documents into clean, structured formats for language models.  Visit our website to learn more about our enterprise grade Platform product for production grade workflows, partitioning, enrichments, chunking and embedding.",
         "prs": [
           {
@@ -1895,7 +1895,7 @@
       {
         "name": "data-privacy-stack/presidio",
         "url": "https://github.com/data-privacy-stack/presidio",
-        "stars": 12440,
+        "stars": 12553,
         "description": "An open-source framework for detecting, redacting, masking, and anonymizing sensitive data (PII) across text, images, and structured data. Supports NLP, pattern matching, and customizable pipelines.",
         "prs": [
           {

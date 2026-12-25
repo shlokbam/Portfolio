@@ -146,7 +146,7 @@ export default function About() {
                 <div>
                   <h2 style={{ margin: "0", fontSize: "28px", letterSpacing: "-.02em", fontWeight: "700" }}>Learn</h2>
                   <p style={{ margin: "12px 0 0", color: "var(--muted)", fontSize: "18px", lineHeight: "1.65" }}>
-                    Information Technology at Vishwakarma Institute of Technology, Pune: 9.01 / 10 CGPA, graduating May 2027. Programming, data-driven applications and cloud are where I spend most of my curiosity.
+                    Information Technology at Vishwakarma Institute of Technology, Pune: 9.11 / 10 CGPA, graduating May 2027. Programming, data-driven applications and cloud are where I spend most of my curiosity.
                   </p>
                 </div>
               </div>
@@ -180,7 +180,7 @@ export default function About() {
               </FlipTile>
               <FlipTile label="Studying" front={<>B.Tech IT,<br />VIT Pune</>}>
                 <div className="fb-top mono">Sept 2023 → May 2027</div>
-                <div className="fb-title"><span className="disp" style={{ fontSize: "44px" }}>9.01</span> CGPA</div>
+                <div className="fb-title"><span className="disp" style={{ fontSize: "44px" }}>9.11</span> CGPA</div>
                 <div className="fb-bar" aria-hidden="true"><span style={{ width: degree + "%" }} /></div>
                 <div className="fb-lines"><span suppressHydrationWarning>{degree}% of the degree done</span></div>
               </FlipTile>
