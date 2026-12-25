@@ -15,6 +15,7 @@ Approved in conversation on 2026-12-25.
 7. **Journal:** its address only forwards to the matching page here. Site, server and database go last.
 
 ## Rules
+- All 14 long reads (12 articles, Mukhauta, DailyDiff) share one page format that matches the portfolio's theme.
 - Mukhauta scores always say "first run" or "after fixes". Nothing from its private notes file is quoted as such.
 - No number appears that the project's own files don't support.
 - Every page is prerendered, with its own title, description and sitemap entry.

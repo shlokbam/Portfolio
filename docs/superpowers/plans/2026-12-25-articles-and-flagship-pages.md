@@ -20,6 +20,16 @@
 - No new runtime dependency. Colours, type and spacing come from `src/styles/global.css` variables; light and dark both work.
 - Work on `feat/articles-and-flagship-pages`. No push, deploy or deletion without Shlok's yes.
 
+## Change agreed 2026-12-25: one format for all 14
+
+- The 12 articles, Mukhauta and DailyDiff share one page design: `src/pages/Article.jsx` + `Article.css`, fed by Markdown.
+- Mukhauta and DailyDiff are therefore `src/content/articles/{mukhauta,dailydiff}.md` at `/work/mukhauta` and `/work/dailydiff`,
+  not separate React pages. `Mukhauta.jsx`/`Mukhauta.css` are not created and `CaseStudy.jsx`/`CaseStudy.css` are removed in Task 4.
+  Where Tasks 3 and 4 say otherwise, this wins. Both are also listed first on the Writing page.
+- Demo video, result tables and diagrams are article parts any article can use.
+- **Checkpoint in Task 2:** build the format on one article, show Shlok, and convert the rest after his yes.
+- More résumé changes are coming; `/resume` and the PDF are updated now and again when he sends them.
+
 ## Review Focus
 
 1. An old journal link with a trailing slash, query or unknown slug: lands on the article or on `/writing`, never an error. (Task 7)
