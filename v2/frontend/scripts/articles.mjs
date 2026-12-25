@@ -85,10 +85,13 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const { POSTS } = await import('../src/content/writing.js')
   fs.rmSync(to, { recursive: true, force: true })
   fs.mkdirSync(to, { recursive: true })
+  // {{briefs}} and {{editions}} in a text become DailyDiff's totals (scripts/dailydiff.mjs refreshes them first)
+  const totals = JSON.parse(fs.readFileSync(path.join(root, 'src/content/dailydiff.snapshot.json'), 'utf8'))
+  const read = (slug) => fs.readFileSync(path.join(from, slug + '.md'), 'utf8').replace(/\{\{(briefs|editions)\}\}/g, (_, k) => totals[k])
   const slugs = POSTS.filter((p) => p.slug).map((p) => p.slug)
   for (const slug of slugs) {
     try {
-      fs.writeFileSync(path.join(to, slug + '.json'), JSON.stringify(renderArticle(fs.readFileSync(path.join(from, slug + '.md'), 'utf8'))))
+      fs.writeFileSync(path.join(to, slug + '.json'), JSON.stringify(renderArticle(read(slug))))
     } catch (e) { throw new Error(slug + ': ' + e.message) }
   }
   console.log(`articles: ${slugs.length}`)

@@ -1,6 +1,35 @@
 // The Writing page (pages/Writing.jsx): articles, newest first. `group` drives the topic filter
-// (ai, devops, web). `slug` names its text, content/articles/<slug>.md, shown by pages/Article.jsx. Part of the site's content: the build publishes it in /portfolio.json.
+// (ai, devops, web). `slug` names its text, content/articles/<slug>.md, shown by pages/Article.jsx.
+// The two flagship projects are posts too, at /work/... Optional: `live` (a second link at the top), `card` (its own
+// share image in public/og/), `scene` (the background), `update` (a note above the text). Part of the site's content: the build publishes it in /portfolio.json.
 export const POSTS = [
+  {
+    date: 'Dec 2026',
+    tag: 'AI privacy',
+    group: 'ai',
+    title: 'Mukhauta: a mask for your data before it meets the AI',
+    blurb: 'A privacy guardrail for AI chats and agents, built for India first: what it hides, how a web page fooled the AI, and honest test results.',
+    published: '2026-12-25',
+    repo: 'shlokbam/mukhauta',
+    live: ['On PyPI', 'https://pypi.org/project/mukhauta/'],
+    card: 'mukhauta',
+    slug: 'mukhauta',
+    href: '/work/mukhauta'
+  },
+  {
+    date: 'Dec 2026',
+    tag: 'Multi-agent AI',
+    group: 'ai',
+    title: 'DailyDiff: a newsroom of agents that must prove every sentence',
+    blurb: 'How a team of AI agents turns 50 to 60 developer headlines into five checked stories, what went wrong on the way, and the scores, weak ones included.',
+    published: '2026-12-25',
+    repo: 'shlokbam/DailyDiff',
+    live: ['Live site', 'https://dailydiff.in/'],
+    card: 'dailydiff',
+    scene: 'agents',
+    slug: 'dailydiff',
+    href: '/work/dailydiff'
+  },
   {
     date: 'Sep 2026',
     tag: 'RAG',
@@ -75,6 +104,7 @@ export const POSTS = [
     blurb: 'How the LangGraph editorial pipeline filters technical noise into sharp 5-point developer briefs.',
     published: '2026-06-12',
     repo: 'shlokbam/DailyDiff',
+    update: { text: 'This is how DailyDiff began in June 2026. It has been rebuilt since then.', link: 'Read how it works now →', href: '/work/dailydiff' },
     slug: 'i-built-dailydiff-an-autonomous-multi-agent-tech-research-editorial-team',
     href: '/writing/i-built-dailydiff-an-autonomous-multi-agent-tech-research-editorial-team'
   },

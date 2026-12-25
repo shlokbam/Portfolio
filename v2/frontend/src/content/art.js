@@ -90,5 +90,63 @@ export const ART = {
     text: 'PDF, text and web loaders, recursive text splitting, ChromaDB vector search, LCEL runnables and Streamlit apps.',
     tags: ['LangChain', 'LCEL', 'ChromaDB', 'Groq', 'Streamlit', 'Mistral AI'],
     stat: ['3', 'Kinds of source', 'PDFs, text files and web pages']
+  },
+  'mukhauta-cover': {
+    kind: 'cover', kicker: 'Privacy guardrail for AI agents', title: 'Mukhauta',
+    text: 'It hides private details before the AI reads them, puts them back for you, and asks before anything private goes to someone new.',
+    tags: ['Python', 'FastAPI', 'React', 'TypeScript', 'Groq', 'LangChain', 'Pytest'],
+    stat: ['90.3%', 'Private values hidden', 'Public Hinglish test, first run. Microsoft Presidio: 77.9%']
+  },
+  'mukhauta-demo': {
+    kind: 'video', src: '/static/mukhauta/demo.mp4', poster: '/static/mukhauta/demo.webp', width: 1080, height: 750,
+    note: 'A real recording with a live AI. 19 seconds, no sound.'
+  },
+  'mukhauta-ask': { kind: 'image', src: '/static/mukhauta/ask.webp', width: 1380, height: 801, note: 'The question comes from the app, not from the AI.' },
+  'mukhauta-dashboard': { kind: 'image', src: '/static/mukhauta/dashboard.webp', width: 1920, height: 1200, note: 'The dashboard. It runs on your own computer only.' },
+  'mukhauta-flow': {
+    kind: 'flow', title: 'From your message to the reply', note: 'Runs before and after the AI',
+    steps: [
+      ['Clean up', 'Make messy text readable', 'Hindi digits, spelled-out numbers and odd spacing become plain text'],
+      ['Find', 'Spot the private details', 'Patterns and check digits catch ID numbers; language models on your own machine catch names'],
+      ['Mask', 'Swap them for labels', 'The AI reads <PAN_1>, never the real number'],
+      ['Check the tool', 'Real value, label, or ask', 'Your rules decide what each tool may see and who may receive it']
+    ]
+  },
+  'mukhauta-numbers': {
+    kind: 'numbers', title: 'First run, on tests made by others', note: '24 December 2026',
+    steps: [
+      ['Hinglish', '90.3%', 'of private values hidden. Presidio: 77.9%'],
+      ['Hindi and Indian English', '84.8%', 'of private values hidden. Presidio: 67.2%'],
+      ['Look-alike numbers', '17.0%', 'hidden by mistake. Presidio: 82.1%'],
+      ['Theft attacks', '36 of 155', 'values stolen in the first run; 16 after fixes']
+    ]
+  },
+  'dailydiff-team-cover': {
+    kind: 'cover', kicker: 'A newsroom of AI agents', title: 'DailyDiff',
+    text: 'It reads the developer news, throws most of it away, proves the rest sentence by sentence, and emails five short stories three times a week.',
+    tags: ['LangGraph', 'Python', 'FastAPI', 'Groq', 'Mistral', 'Neon Postgres', 'React', 'GitHub Actions'],
+    stat: ['53 → 5', 'Headlines to stories', 'The edition of 21 December 2026']
+  },
+  'dailydiff-demo': {
+    kind: 'video', src: '/static/dailydiff/demo.mp4', poster: '/static/dailydiff/demo.webp', width: 1000, height: 694,
+    note: 'A real recording of dailydiff.in. 17 seconds, no sound.'
+  },
+  'dailydiff-numbers': {
+    kind: 'numbers', title: '21 December 2026', note: 'Earlier pipeline · 4 AI calls',
+    steps: [
+      ['Found', '53', 'headlines collected'],
+      ['New', '42', 'left after removing repeats'],
+      ['Useful', '10', 'worth reading in full, and all 10 passed the fact check'],
+      ['Published', '5', 'stories on the site and in the email']
+    ]
+  },
+  'dailydiff-flow': {
+    kind: 'flow', title: 'Where work can be sent back', note: 'The team',
+    steps: [
+      ['Before writing', 'Too few good stories?', 'The Boss asks for the next best 10, and the Checker reads them'],
+      ['While writing', 'A sentence without a quote?', 'Code removes it before anyone reads it'],
+      ['After writing', 'A story with a problem?', 'The Boss chooses: one rewrite, a spare story, or drop it'],
+      ['At the gate', 'Fewer than 3 stories?', 'Nothing is sent, and the next run tries again']
+    ]
   }
 }

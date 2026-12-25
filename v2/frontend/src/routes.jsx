@@ -22,7 +22,6 @@ export const ROUTE_PAGES = [
   ['/', page('Home', () => import('./pages/Home'))],
   ['/about', page('About', () => import('./pages/About'))],
   ['/work', page('Work', () => import('./pages/Work'))],
-  ['/work/dailydiff', page('CaseStudy', () => import('./pages/CaseStudy'))],
   ['/journey', page('Journey', () => import('./pages/Journey'))],
   ['/recognition', page('Recognition', () => import('./pages/Recognition'))],
   ['/community', page('Community', () => import('./pages/Community'))],

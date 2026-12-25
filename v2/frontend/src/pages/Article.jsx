@@ -55,6 +55,7 @@ export default function Article({ post, body }) {
   const sections = body.sections || (body.sections = body.headings.filter((h) => h.level === 2))
   const now = useSection(sections)
   const [head, tail] = post.title.split(/:\s+(.*)/)
+  const project = post.href.startsWith('/work/')
   const at = LOCAL.indexOf(post)
   const near = [['Newer', LOCAL[at - 1]], ['Older', LOCAL[at + 1]]].filter(([, p]) => p)
 
@@ -77,15 +78,15 @@ export default function Article({ post, body }) {
   }
 
   return (
-    <Layout page="writing" className="article" back={['/writing', 'All writing']} curtain={post.tag} chat greeting="Want the short version of this article? Ask me." footerStyle="padding: 56px 0 36px; border-top: 1px solid var(--line)">
+    <Layout page="writing" className="article" back={project ? ['/work', 'All work'] : ['/writing', 'All writing']} curtain={post.tag} chat greeting="Want the short version of this article? Ask me." footerStyle="padding: 56px 0 36px; border-top: 1px solid var(--line)">
       <article>
         <header id="top" className="dots a-hero">
-          <AIBackdrop kind={SCENE[post.group]} />
+          <AIBackdrop kind={post.scene || SCENE[post.group]} />
           <div className="wrap">
-            <span className="mono fade a-kick" style={{ '--d': '.2s' }}><A className="ul" href="/writing">Writing</A> / {post.tag}</span>
+            <span className="mono fade a-kick" style={{ '--d': '.2s' }}><A className="ul" href={project ? '/work' : '/writing'}>{project ? 'Work' : 'Writing'}</A> / {post.tag}</span>
             <h1 className="fade" style={{ '--d': '.3s' }}>
               <span className="disp">{whole(head)}{tail ? <span className="sr-only">: </span> : <span className="a-dot">.</span>}</span>
-              {tail && <span className="serif">{tail}</span>}
+              {tail && <span className="serif">{whole(tail)}</span>}
             </h1>
             <p className="fade a-blurb" style={{ '--d': '.45s' }}>{post.blurb}</p>
             <div className="rule" />
@@ -93,6 +94,7 @@ export default function Article({ post, body }) {
               <span>Shlok Bam</span>
               <time dateTime={post.published}>{DATE.format(new Date(post.published))}</time>
               <span>{body.minutes} min read</span>
+              {post.live && <A className="ul a-src" href={post.live[1]}>{post.live[0]} ↗</A>}
               {post.repo && <A className="ul a-src" href={'https://github.com/' + post.repo}>Source code ↗</A>}
             </div>
           </div>
@@ -109,6 +111,7 @@ export default function Article({ post, body }) {
               <Contents sections={sections} now={now} onPick={() => { mobile.current.open = false }} />
             </details>
             <div className="a-body" onClick={onClick}>
+              {post.update && <aside className="a-note"><span className="mono">Update</span><p>{post.update.text} <A href={post.update.href}>{post.update.link}</A></p></aside>}
               {body.parts.map((p, i) => p.art
                 ? <ArticleArt key={i} name={p.art} alt={p.alt} />
                 : <div key={i} dangerouslySetInnerHTML={{ __html: p.html }} />)}

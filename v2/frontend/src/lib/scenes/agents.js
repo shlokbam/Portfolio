@@ -1,13 +1,13 @@
-// Case study: DailyDiff's agent pipeline as a live message graph. Items stream in from the
-// sources; the Skeptic and Verifier reject some (they drop away); the Editor batches the
+// DailyDiff's team as a live message graph. Items stream in from the sources; the Filter and
+// the Checker reject some (they drop away); the Writer batches the
 // survivors into a brief that goes out to the inbox.
 import { DAILYDIFF } from '../../content/dailydiff.js'
 import { rng, rgba, MONO, band } from './util.js'
 
 export default function create(env) {
   const R = rng(185)
-  const names = ['Skeptic', 'Verifier', 'Analyst', 'Editor', 'Inbox']
-  const sources = ['GitHub', 'HN', 'Dev.to', '+4']
+  const names = ['Filter', 'Checker', 'Boss', 'Writer', 'Inbox']
+  const sources = ['GitHub', 'HN', 'Dev.to', '+5']
   let src = [], stages = [], items = [], nextSpawn = 0, batch = 0, briefs = DAILYDIFF.briefs, flash = 0, region = null
 
   function resize(e) {
@@ -52,8 +52,8 @@ export default function create(env) {
       it.y = a.y + (target.y - a.y) * Math.min(1, it.u)
       if (it.u >= 1) {
         const stage = names[it.to]
-        if ((stage === 'Skeptic' && R() < 0.3) || (stage === 'Verifier' && R() < 0.12)) { it.dead = true; continue }
-        if (stage === 'Editor') { batch++; if (batch >= 5) { batch = 0; items.push({ x: target.x, y: target.y, from: target, to: it.to + 1, u: 0, brief: true }) } items.splice(i, 1); continue }
+        if ((stage === 'Filter' && R() < 0.3) || (stage === 'Checker' && R() < 0.12)) { it.dead = true; continue }
+        if (stage === 'Writer') { batch++; if (batch >= 5) { batch = 0; items.push({ x: target.x, y: target.y, from: target, to: it.to + 1, u: 0, brief: true }) } items.splice(i, 1); continue }
         if (stage === 'Inbox') { briefs++; flash = t; items.splice(i, 1); continue }
         it.from = target; it.to++; it.u = 0
       }

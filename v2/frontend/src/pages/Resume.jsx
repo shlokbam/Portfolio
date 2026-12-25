@@ -8,7 +8,6 @@ import './Resume.css'
 // search engines and applicant-tracking systems can read it; it prints as a clean page too.
 // When the PDF changes, change this to match it exactly.
 const PDF = '/static/Resume/Shlok_Bam_Resume.pdf'
-const JOURNAL = '/writing/'
 
 const EXPERIENCE = [
   {
@@ -35,7 +34,7 @@ const LEADERSHIP = [
 const PROJECTS = [
   {
     name: 'Mukhauta: Privacy Guardrail for AI Agents',
-    links: [['GitHub', 'https://github.com/shlokbam/mukhauta']],
+    links: [['GitHub', 'https://github.com/shlokbam/mukhauta'], ['Blog', '/work/mukhauta']],
     points: [
       'Built a guardrail that replaces detected Aadhaar, PAN and names with labels before the LLM reads them, while rules outside the LLM decide which tools and receivers get the real values.',
       'Hid 90% of supported private values on a public Hinglish benchmark (300 messages, first run) vs 78% for Microsoft Presidio; asks the user before sending private data to an unapproved receiver.'
@@ -44,7 +43,7 @@ const PROJECTS = [
   },
   {
     name: 'DailyDiff: Autonomous Multi-Agent Tech Curation Platform',
-    links: [['Live Link', 'https://www.dailydiff.in/'], ['GitHub', 'https://github.com/shlokbam/DailyDiff'], ['Blog', JOURNAL + 'i-built-dailydiff-an-autonomous-multi-agent-tech-research-editorial-team']],
+    links: [['Live Link', 'https://www.dailydiff.in/'], ['GitHub', 'https://github.com/shlokbam/DailyDiff'], ['Blog', '/work/dailydiff']],
     points: [
       'Built DailyDiff (dailydiff.in), a live LangGraph pipeline over 7 sources that emails a fact-checked brief 3x/week (185 briefs, 42 editions); cut LLM calls from up to 22 to 4, added a fail-closed publish gate.',
       'Per-agent evals, 3 runs (25 golden cases): Skeptic rejected 6-7/7 noise items (3/7 pre-fix), Verifier caught 14-15/16 bad items, Analyst matched 13-14/15 verdicts, Editor 5/5 briefs passed structure checks.'

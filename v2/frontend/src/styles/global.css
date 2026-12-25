@@ -87,6 +87,7 @@ section#top > .wrap, .ai-host > .wrap { position: relative; z-index: 1; }
 .sb .brand-name { font-size: 15px !important; font-weight: 700 !important; letter-spacing: .14em !important; white-space: nowrap; display: inline-flex; align-items: center; min-width: 10.4ch; }
 .sb .brand-caret { display: inline-block; width: .55em; height: 1.05em; margin-left: .3em; background: var(--accent); animation: sb-caret 1.1s steps(1) infinite; }
 @keyframes sb-caret { 50% { opacity: 0; } }
+@media (max-width: 400px) { .sb header > .wrap { gap: 8px !important; } }
 @media (max-width: 370px) { .sb header .brand-name { display: none; } }
 @media (prefers-reduced-motion: reduce) { .sb .orb-core, .sb .brand-caret { animation: none; } .sb .brand .orb { transition: none; } }
 

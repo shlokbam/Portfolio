@@ -153,7 +153,7 @@ export default function Layout({ page, curtain, chat, greeting = GREETING, foote
   const closeMenu = () => setMenuOpen(false)
   const current = (PAGES.find((p) => p[4] === page) || PAGES[2])[4]
   const pages = PAGES.map(([n, name, file, desc, key], i) => ({
-    n, name, file, desc, style: '--i: ' + i + ((current === key || (page === 'casestudy' && key === 'work')) ? '; color: var(--accent)' : '')
+    n, name, file, desc, style: '--i: ' + i + ((current === key) ? '; color: var(--accent)' : '')
   }))
 
   return (

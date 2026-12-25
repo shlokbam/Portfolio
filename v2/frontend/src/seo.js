@@ -1,7 +1,6 @@
 // Search & social metadata for every route. Used by the prerender script (full <head> per page)
 // and by the client to update tags on in-app navigation. No browser APIs here.
 import { PROJECTS } from './content/projects.js'
-import { DAILYDIFF } from './content/dailydiff.js'
 import { POSTS } from './content/writing.js'
 
 const PERSON_DESC = 'AI / Generative AI engineer from Pune, India shipping agentic and LLM-powered systems to production: multi-agent pipelines, LLM-as-judge evaluation, RAG and full-stack products. At PharmaACE Innovations (Associate AI Engineer from January 2027), B.Tech IT at VIT Pune (9.11 CGPA), co-inventor on three patents.'
@@ -22,12 +21,6 @@ export const PAGES = {
     title: `Projects by Shlok Bam | ${PROJECTS.length} AI & Full-Stack Builds`,
     description: `${PROJECTS.length} projects by Shlok Bam across AI agents, RAG, full-stack web, cloud and DevOps, including DailyDiff, ResearchOS and PaisaWise, with demos and code.`,
     name: 'Work'
-  },
-  '/work/dailydiff': {
-    title: 'DailyDiff Case Study | Multi-Agent AI Newsroom by Shlok Bam',
-    description: `How DailyDiff works: a LangGraph pipeline that emails a fact-checked tech brief three times a week. ${DAILYDIFF.briefs} briefs, ${DAILYDIFF.editions} editions, with per-agent evals.`,
-    name: 'DailyDiff case study',
-    parent: '/work'
   },
   '/journey': {
     title: 'Experience & Education | Shlok Bam',
@@ -76,7 +69,7 @@ export const PAGES = {
 
 // the articles on this site (content/writing.js)
 for (const p of POSTS.filter((x) => x.slug)) {
-  PAGES[p.href] = { title: p.title + ' | Shlok Bam', description: p.blurb, name: p.title, parent: '/writing', card: 'writing', published: p.published }
+  PAGES[p.href] = { title: p.title + ' | Shlok Bam', description: p.blurb, name: p.title, parent: p.href.startsWith('/work/') ? '/work' : '/writing', card: p.card || 'writing', published: p.published }
 }
 
 export const NOT_FOUND = { title: 'Page not found | Shlok Bam', description: 'This page does not exist. Explore Shlok Bam’s work, journey and contact details instead.', noindex: true }

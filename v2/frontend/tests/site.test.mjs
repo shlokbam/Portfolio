@@ -53,7 +53,7 @@ test('the assistant and MCP data have the new CGPA', () => {
 
 // ---- articles
 const data = JSON.parse(read('portfolio.json'))
-const onSite = data.writing.filter((w) => w.url.startsWith(data.site + '/writing/'))
+const onSite = data.writing.filter((w) => w.url.startsWith(data.site + '/'))
 
 test('every article on the site is a complete page', () => {
   assert.ok(onSite.length >= 1, 'no articles on the site yet')
@@ -77,4 +77,39 @@ test('all 12 journal articles live here now, and nothing points at the old journ
   assert.equal(onSite.filter((w) => w.url.includes('/writing/')).length, 12)
   const old = fs.readdirSync(dist, { recursive: true }).filter((f) => /\.(html|js|json|txt|xml)$/.test(f) && read(f).includes('journal-murex'))
   assert.deepEqual(old, [])
+})
+
+// ---- the two project pages, in the same format as the articles
+const text = (html) => decode(html.replace(/<script[\s\S]*?<\/script>/g, ' ').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ')
+
+test('the Mukhauta page tells both scores and links to the code', () => {
+  const html = page('/work/mukhauta')
+  const t = text(html)
+  for (const s of ['90.3%', '77.9%', '84.8%', '67.2%', '36 of 155', '16 of 155', 'pip install']) assert.ok(t.includes(s), s)
+  assert.match(t, /first run/i)
+  assert.match(t, /after fixes/i)
+  assert.match(html, /href="https:\/\/github\.com\/shlokbam\/mukhauta"/)
+  assert.match(html, /<video[^>]*controls/)
+  assert.match(html, /<video[^>]*poster="/)
+  assert.match(html, /<video[^>]*aria-label="[^"]{20,}/)
+  assert.doesNotMatch(html, /<video[^>]*autoplay/i)
+})
+
+test('the DailyDiff page is about the new team, with old scores dated', () => {
+  const html = page('/work/dailydiff')
+  const t = text(html)
+  for (const s of ['Checker', 'Boss', 'Writer', '28 December 2026', 'October 2026', '2 of 5', '0.49']) assert.ok(t.includes(s), s)
+  const { editions, briefs } = JSON.parse(fs.readFileSync(path.resolve(dist, '../src/content/dailydiff.snapshot.json'), 'utf8'))
+  assert.ok(t.includes(`${editions} editions`) && t.includes(`${briefs} briefs`), 'live totals')
+  assert.doesNotMatch(t, /Gemini|Four agents|Curator|\{\{/)
+})
+
+test('the June DailyDiff article points to the new page', () => {
+  assert.match(page('/writing/i-built-dailydiff-an-autonomous-multi-agent-tech-research-editorial-team'), /class="a-note"[\s\S]{0,400}href="\/work\/dailydiff"/)
+})
+
+test('the résumé page blog links open the two project pages', () => {
+  const html = page('/resume')
+  assert.match(html, /href="\/work\/mukhauta"/)
+  assert.match(html, /href="\/work\/dailydiff"/)
 })

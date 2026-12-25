@@ -1115,6 +1115,20 @@
   ],
   "writing": [
     {
+      "title": "Mukhauta: a mask for your data before it meets the AI",
+      "date": "Dec 2026",
+      "topic": "AI privacy",
+      "summary": "A privacy guardrail for AI chats and agents, built for India first: what it hides, how a web page fooled the AI, and honest test results.",
+      "url": "https://shlokbam.in/work/mukhauta"
+    },
+    {
+      "title": "DailyDiff: a newsroom of agents that must prove every sentence",
+      "date": "Dec 2026",
+      "topic": "Multi-agent AI",
+      "summary": "How a team of AI agents turns 50 to 60 developer headlines into five checked stories, what went wrong on the way, and the scores, weak ones included.",
+      "url": "https://shlokbam.in/work/dailydiff"
+    },
+    {
       "title": "Building generative AI apps with LangChain: document loaders, text splitters, ChromaDB and LCEL",
       "date": "Sep 2026",
       "topic": "RAG",
@@ -1313,7 +1327,7 @@
       "emmabostian/developer-portfolios",
       "punkpeye/awesome-remote-mcp-servers"
     ],
-    "updated": "2026-12-25T14:39:39.506Z",
+    "updated": "2026-12-25T14:44:01.786Z",
     "merged": 22,
     "inReview": 12,
     "closed": 2,
