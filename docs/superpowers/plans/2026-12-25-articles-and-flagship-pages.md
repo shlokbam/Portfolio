@@ -62,7 +62,7 @@
 - [ ] **Step 2:** Both commands fail.
 - [ ] **Step 3:** Export the 12 articles from `~/Documents/Code/Journal/frontend/src/services/journalData.js`, taking the live version for the two that differ. Text unchanged.
 - [ ] **Step 4:** Add `marked` as a dev dependency and write `renderArticle`. Body headings move down one level because the title is the `h1`.
-- [ ] **Step 5:** `ArticleArt({ name, alt })` redraws the 14 drawings the articles use in this site's style: `devops-hero datalens-hero datalens-flow mockvue-hero mockvue-architecture eagle-lms-hero dailydiff-hero multiagent-hero inventory-hero agentic-hero mcp-hero langsmith-hero genai-hero` plus any the script reports. Same words and numbers as the originals, no icon library.
+- [ ] **Step 5:** `ArticleArt({ name, alt })` redraws the 13 drawings the articles use in this site's style: `devops-hero datalens-hero datalens-flow mockvue-hero mockvue-architecture eagle-lms-hero dailydiff-hero multiagent-hero inventory-hero agentic-hero mcp-hero langsmith-hero genai-hero`. Same words and numbers as the originals, no icon library.
 - [ ] **Step 6:** `Article.jsx`: title, date, minutes, tag, contents list, body, GitHub link when `repo` is set, previous and next article, back to Writing. `routes.jsx` registers one route per post; its loader fetches the page and that article's JSON together, so hydration has the text.
 - [ ] **Step 7:** Point every journal link at the new pages; remove "Open the journal"; `index.js` makes `writing[].url` and `links.blog` absolute.
 - [ ] **Step 8:** Build; both test commands pass. In the browser at 1280px and 375px, light and dark: open the longest article (MockVue) directly and by link; no sideways page scroll, no console errors.
@@ -87,7 +87,7 @@
 ### Task 4: DailyDiff page
 
 **Files:**
-- Modify: `src/pages/CaseStudy.jsx`, `src/pages/CaseStudy.css`, `src/seo.js`, `src/pages/Resume.jsx`, `src/components/ArticleArt.jsx` (no change to words), `src/pages/Article.jsx`, `src/content/writing.js`, `tests/site.test.mjs`
+- Modify: `src/pages/CaseStudy.jsx`, `src/pages/CaseStudy.css`, `src/seo.js`, `src/pages/Resume.jsx`, `src/pages/Article.jsx`, `src/content/writing.js`, `tests/site.test.mjs`
 
 **Interfaces:**
 - Consumes: `POSTS` items from Task 2. Produces: optional `POSTS[].update = { text, href }`, shown as a note above an article.
